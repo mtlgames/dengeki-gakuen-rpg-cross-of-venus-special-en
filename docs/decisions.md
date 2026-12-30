@@ -37,6 +37,7 @@ Chosen by the agent, not asked. The owner can overrule any of them. T1 to T11 fo
 | T11 | 2026-12-31 | Names too long for a list | One full name everywhere (D4). Where a list is too narrow, the name is drawn in letters 4 or 3 pixels wide (`tools/narrow.py`) instead of being shortened. |
 | T12 | 2026-12-31 | Fourth difficulty | 電撃 is "Dengeki", like the game's name, not "Electric Shock" (that is an attack). |
 | T13 | 2026-12-31 | Developer menu, short-story pages | Not translated: `Main_Debug.pack` and the reader's pages can't be opened in Special. |
+| T14 | 2026-12-31 | Slips in the Japanese original | Corrected in English where the game's own data proves them: battle item 216 (B00117) says "Inukami!" but is the card D.H.A.; the encyclopedia's *Legion* volume (M00506, M02203) is II, not I; the password screen's error (I11650) says "name". |
 
 Not a ruling: pictures of the Japanese books, the Core and Unit cards made from their covers, and posters of published
 artwork on the maps are still as printed. D5 says to translate cards, so this needs the owner's word. It is listed as

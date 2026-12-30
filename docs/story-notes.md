@@ -800,7 +800,7 @@ The final academy departure deliberately reuses the familiar choice dialogue fro
 
 Lines the base game doesn't have. `work/idmap.tsv` (rebuilt by `tools/reuse.py`) says which rows came from it.
 
-- **Three errands at the school**, each asked for by a character there, played in an earlier world and rewarded: Holo's Wheat (a monkey in Lulunerg stole her bag of wheat, `I20237–I20267`), Firo's Hat (Domino took it to Misaki City, `I23776–I23797`; before that nobody knows who the thief is, `I14111`), Yoko's Necklace (in the mouth of one of the lost cats, `I15398–I15417`, `I29341–I29344`). Domino speaks in doubled phrases: "no there is not, sir!", "yes I shall, sir!".
+- **Three errands at the school**, each asked for by a character there, played in an earlier world and rewarded: Holo's Wheat Sheaf (ホロの麦穂; not the healing item ホロの小麦, Holo's Wheat; a monkey in Lulunerg stole her bag of wheat, `I20237–I20267`), Firo's Hat (Domino took it to Misaki City, `I23776–I23797`; before that nobody knows who the thief is, `I14111`), Yoko's Necklace (in the mouth of one of the lost cats, `I15398–I15417`, `I29341–I29344`). Domino speaks in doubled phrases: "no there is not, sir!", "yes I shall, sir!".
 - **Editorial Office** (編集部, `I13581–I13750`), open after the ending: Hallo Wintaro (a penguin-like pun name, head of the office) offers a boss rush, and the people there are the real staff and authors in jest. Each hands over a card.
 - **Dump** (ダンプ, `I13290–I13420`), the fourth casino game, against Firo: name a character to discard those cards, call a Dump Card with a hand of all different characters, and Dump Counter when both hands are the same.
 - **Endings**: one ending has the hero survive. Don't let the farewell lines promise that he is gone for good.

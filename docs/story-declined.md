@@ -10,3 +10,4 @@ and say why.
   people outside the family and the lines must make clear who is meant.
 - M03619, M10248: "Embodies Masato Togami's ability..." is the fixed first sentence of every ability card, as in Japanese.
 - I10703: "Aid/Summon" stays; "Support/Summon" is wider than its cell.
+- I10426: "Pipirupirupirupipirupi~" stays run together in the save slot; with spaces it is 38 letters and the slot holds 35.

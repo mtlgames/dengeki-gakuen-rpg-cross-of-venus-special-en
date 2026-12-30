@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics redraws pending. Phase 5 passed 2026-12-31. Diagnostic marker ROM only.
+- **Phase:** 7. Insert, fit, check, not started (phase 6 passed 2026-12-31). In `build/dengeki_sp_en.nds` the script, name entry, menus, signs and word-tunnel videos are English; 372 pictures of Japanese book covers and 12 map posters are not (see Open work).
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, DeSmuME QA fork qa-6), `emu.py --selfcheck` ok, `tools/doctor_check.py` 10/10 PASS, in-session guard canary blocked. Boot route `tools/routes/boot.txt` reaches first dialogue.
   - Phase 1 (recon): full ROM, ARM9/OV0, archive, text, font, overlap, and graphics-text survey documented in `docs/re/` (`rom_map.md`, `text.md`, `graphics.md`, `README.md`):
@@ -22,10 +22,25 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 4 (extract) passed. `python -X utf8 tools/extract.py --check` verified 58,850 byte-exact slots (1,182,184 payload bytes) across five TSVs and two tables. The scan of 19,763 blocks found no unexplained kana or name matches. `python -X utf8 tools/check.py --slow` passed all 28 tests. See [re/extraction.md](re/extraction.md) for protected keys, Special's shifted slot ranges and coverage limits.
   - Phase 5 (engine and markers) passed. `python -X utf8 tools/marker.py --check` built `build/marker.nds` (SHA-1 `3da0d33c1f7f5dfccc98dfe7daf3be24877243e8`). 13,095 in-game probes across 61 measured groups plus six firmware titles. All 58 scenes, normal boot smoke, full probe line and ASCII comparisons passed. `boxes.py` reported 0 problems. `tools/check.py --slow` passed all 31 tests.
     - Native 6 px ASCII, backslash and literal less-than fixes, third autoload after OV0 and 320 KiB script pool. The stock pool overflowed on transitions. The lowest free total in the marker checkpoints was 59,236 bytes at battle_select. See [re/marker.md](re/marker.md) for the insertion API, exclusions, joined lines and measurement limits. Evidence is under `work/qa/marker/`.
-- **Next:** Phase 6. Use `tools/marker.py` group(row) and windows() with [boxes.tsv](boxes.tsv) for translation limits. Reuse matching Base translations by source and context, retaining Special IDs. Respect tags, protected keys and the orphaned reader exclusions. Check the 177 JP overages and joined components, especially Dump bets, growth, shop and battle results. Handle the Special keyboard, glossary, graphics survey and independent Codex reviews per skill and decisions. Marker proof covers layouts, not every line in play.
+  - Phase 6 (translate) passed. Proof: `python -X utf8 tools/translation_check.py` (text lint, story pass, pictures; under a minute).
+    - Text: 10,654 rows, 0 problems. Rows that match the base game were taken over with their Special ids (`tools/reuse.py`); 914 new or changed ones were translated here and reviewed by codex (`tools/batch_review.py`, reports in `work/review/`).
+    - Story pass by codex over all 25 chapters (`tools/story_review.py`, reports in `work/qa/story/reports/`). Each verdict is the report's own assessment of the exact text it read. After any script edit: `story_review.py export`, then `run --jobs 8` (about 4 minutes a chapter; more at once ran the machine out of memory).
+    - Pictures: `gfx/survey.tsv` lists 1,107, of which 690 are redrawn and 417 kept with a reason (384 of those are the covers and posters below). Recipes in `gfx/*.tsv`, drawn on the player's ROM by the build ([re/graphics.md](re/graphics.md) §4).
+    - Keyboard: names of 8 letters, passwords of 13, ported to Special's code (`tools/keyboard.py`, [re/keyboard.md](re/keyboard.md)). In the game a name past the old 5-letter limit was typed, and a 4-letter one was confirmed and started the story.
+    - `python -X utf8 tools/build.py` makes the English ROM in about 30 s (the first build also draws the 18 videos). It boots to the first dialogue; title, name entry, settings, casino, boss select, Scene Replay and chapter 1 were looked at once.
+- **Open work from phase 6** (`translation_check.py` doesn't fail on these: it accepts any survey row with a reason):
+  - Book covers: 258 encyclopedia covers (`Main_Zukan_book*`), 114 Core and Unit cards made from covers (`Main_Zukan_card2`, `card3`) and 12 map posters of published artwork still show Japanese titles. D5 says to translate cards, and nobody has granted an exception. `cover:` in `tools/redraw.py` copies a cover's redraw onto its card.
+  - Small lettering: six card names on a tutorial picture (`gfx/guide2.tsv`) are under 5 px and smudge, as in the base game.
+- **Next:** phase 7. Set its `check` in `docs/status.json`. Suggested parts: `tools/check.py`, `tools/translation_check.py`, a `romdiff.py` run that allows only the packs, the font, the `warp*.mods`, `arm9.bin` and the file table to change, and `docs/polish.md` ticked. After that phase 8, the QA tour.
+- **To look at in phase 8** (not checked in the emulator yet):
+  - an 8-letter name typed, saved and reloaded, and in dialogue; the chapter 7 passwords typed at their doors (Special's keyboard code is a port; saving, loading and the password screen have not been tried);
+  - the lettering inside the 3D maps (`gfx/signs.tsv`), above all the chapter 5 plates and the chapter 6 floor puzzle;
+  - the three errands, the Editorial Office boss rush, a full round of Dump, all four difficulty cells lit;
+  - the word tunnels, and lists with their longest names in narrow letters.
+- **Known limits of the tools:** `tools/ifb_asm.py` can't decode classes that use Special's opcodes `0x82..0xa2`. The build copies their code unchanged. Touch input can't be scripted in `emu.py`.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - non-blocking: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`) is not checked, since this ran unattended; scripted input works.
-  - non-blocking: Dengeki Bunko light novel cover art thumbnails (`Main_Zukan_book{,2,3}.pack`, 258 covers) and Core/Unit card cover art (`Main_Zukan_card{2,3}.pack`, 114 cards) — default is to keep original Japanese book cover artwork.
-  - non-blocking: `.mods` FMVs (18 `warp*.mods` have baked-in Japanese keyword phrases; `opening.mods` has brief battle UI clips; no spoken dialogue) — default is to keep original `.mods` files (re-encoding requires a proprietary Mobiclip encoder).
+  - non-blocking: may the 372 pictures of published Japanese book covers (258 in the encyclopedia, 114 Core and Unit cards) and 12 map posters stay as printed? Without a yes they are to be lettered in English (Open work).
+  - non-blocking: the project's own choices are listed as T1 to T14 in `docs/decisions.md`; any of them can be overruled.
 - **Machine load:** other projects' jobs can starve the emulator, which runs at idle priority (`docs/skill-gotchas.md`). `tools/doctor_check.py` therefore smokes through `tools/smoke_run.py` at normal priority. Use it only for a single short gate run; everything else stays on `emu.py`.

@@ -396,7 +396,7 @@ I00394	CardMenu	script.ifb	0:CardMenu	241	0xf90	10		CardMenu	コアカード	Cor
 I00395	CardMenu	script.ifb	0:CardMenu	242	0xf9c	14		CardMenu	ユニットカード	Unit Cards	text
 I00396	CardMenu	script.ifb	0:CardMenu	243	0xfac	16		CardMenu	アビリティカード	Ability Cards	text
 I00397	CardMenu	script.ifb	0:CardMenu	244	0xfbe	8			calcSort		data
-I00398	CardMenu	script.ifb	0:CardMenu	245	0xfc8	45		CardMenu	指定されたカードは<BR>1枚も所持しておりません	You don't have a single one of the specified card.	text
+I00398	CardMenu	script.ifb	0:CardMenu	245	0xfc8	45		CardMenu	指定されたカードは<BR>1枚も所持しておりません	You don't have any matching cards.	text
 I00399	CardMenu	script.ifb	0:CardMenu	246	0xff7	16			prepareEquipIcon		data
 I00400	CardMenu	script.ifb	0:CardMenu	247	0x1009	14			mn_e_index.iba		data
 I00401	CardMenu	script.ifb	0:CardMenu	248	0x1019	15			mn_e_haruka.iba		data
@@ -11648,7 +11648,7 @@ I11646	Main_Walk	script.ifb	0:Rpg_Password	41	0x20e	10			MojiReader		data
 I11647	Main_Walk	script.ifb	0:Rpg_Password	42	0x21a	10			transMoji8		data
 I11648	Main_Walk	script.ifb	0:Rpg_Password	43	0x226	2			NG		data
 I11649	Main_Walk	script.ifb	0:Rpg_Password	44	0x22a	12			Menu_Warning		data
-I11650	Main_Walk	script.ifb	0:Rpg_Password	45	0x238	28		Rpg_Password	名前を正しく入力してください	Please enter a valid name.	text
+I11650	Main_Walk	script.ifb	0:Rpg_Password	45	0x238	28		Rpg_Password	名前を正しく入力してください	Please enter a valid password.	text
 I11651	Main_Walk	script.ifb	0:Rpg_Password	46	0x256	2		Rpg_Password	「	"	text
 I11652	Main_Walk	script.ifb	0:Rpg_Password	47	0x25a	24		Rpg_Password	」<BR>でよろしいですか？	" - is this OK?	text
 I11653	Main_Walk	script.ifb	0:Rpg_Password	48	0x274	11			getKeyState		data
@@ -14352,7 +14352,7 @@ I14350	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	259	0x2dce	107		dialogue	<SE0
 I14351	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	260	0x2e3b	19			data/vo_yus_014.ahx		data
 I14352	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	261	0x2e50	77		dialogue	<SE0>そういう人間に　対して<BR>なにかをいう資格は<BR>誰にもないと　俺は思うぞ	To someone like that, I don't think anyone has the right to say a thing.	text
 I14353	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	262	0x2e9f	64		dialogue	俺には　この世界のことに対して<BR>なにかをいう　資格はないだろう	I don't suppose I have any right to speak up about this world.	text
-I14354	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	263	0x2ee1	68		dialogue	これからのことは<BR>この世界のあんたが<BR>決めることだと　俺は思うぞ	What happens from here is for you, the one this world belongs to, to decide. That's what I think.	text
+I14354	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	263	0x2ee1	68		dialogue	これからのことは<BR>この世界のあんたが<BR>決めることだと　俺は思うぞ	It's your world. I think what happens next is for you to decide.	text
 I14355	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	264	0x2f27	11			KAIWA_KOMOE		data
 I14356	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	265	0x2f34	19			data/vo_tuk_001.ahx		data
 I14357	Rpg_Ep00_Area1	script.ifb	0:Event_Map000_01	266	0x2f49	93		dialogue	<SE0>はわー　上条ちゃん！<BR>ここは　いったい　どこですかー？<BR>先生　気がついたら　ここに…	Hawaa, Kamijou-chan! Where in the world are weee? Sensei just sort of woke up here...	text
@@ -14541,7 +14541,7 @@ I14539	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	117	0x11dd	71		dialogue	<SE0>
 I14540	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	118	0x1226	81		dialogue	<SE0>じゃあ　これから先<BR>絶夢は　どんどん成長して<BR>敵も　強くなるってことか…	So from here on, Zetsumu's going to keep growing, and our enemies will get stronger too...	text
 I14541	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	119	0x1279	22			syujinkou_sinken_kaiwa		data
 I14542	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	120	0x1291	19			data/vo_sya_207.ahx		data
-I14543	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	121	0x12a6	87		dialogue	<SE0>心配しなくて　いいわ<BR>絶夢が成長しても　その分<BR>%NAME%が　強くなればいいだけよ	There's no need to worry. However much Zetsumu grows, %NAME% just has to get that much stronger.	text
+I14543	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	121	0x12a6	87		dialogue	<SE0>心配しなくて　いいわ<BR>絶夢が成長しても　その分<BR>%NAME%が　強くなればいいだけよ	Don't worry, %NAME%. However much stronger Zetsumu gets, you just have to keep up.	text
 I14544	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	122	0x12ff	15			syana_emi_kaiwa		data
 I14545	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	123	0x1310	55		dialogue	<SE0>そういうセリフ<BR>さらっと　いってくれるなよなぁ…	Don't make it sound so easy...	text
 I14546	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	124	0x1349	22			syujinkou_komari_kaiwa		data
@@ -14578,7 +14578,7 @@ I14576	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	154	0x199c	19			data/vo_ara_0
 I14577	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	155	0x19b1	95		dialogue	<SE0>絶夢だけでも　手に余るというのに<BR>その上　このふたりのお守とは…<BR>頭痛の種が　増えたな	Zetsumu alone is more than enough, and now we must mind these two as well... Another headache.	text
 I14578	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	156	0x1a12	89		dialogue	<SE0>アラストールに　そこまで<BR>いわれるなんて　あのふたり<BR>どんだけ　厄介者なんだよ…	If even Alastor talks about them that way, just how much trouble are those two...?	text
 I14579	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	157	0x1a6d	84		dialogue	わざわざ　トラブルに<BR>首を　突っ込んでくるなんて<BR>あのふたりにも　あきれたものね	Going out of their way to stick their noses into trouble... Those two are unbelievable.	text
-I14580	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	158	0x1ac3	90		dialogue	絶夢だけでも　手に余るというのに<BR>弔詞の詠み手たちの　お守とは…<BR>頭痛の種が　増えたな	Zetsumu was trouble enough. Now we must mind the Chanter of Elegies and her partner too...	text
+I14580	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	158	0x1ac3	90		dialogue	絶夢だけでも　手に余るというのに<BR>弔詞の詠み手たちの　お守とは…<BR>頭痛の種が　増えたな	Zetsumu is trouble enough. Minding the Chanter of Elegies and her partner is another headache.	text
 I14581	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	159	0x1b1f	19			data/vo_sya_216.ahx		data
 I14582	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	160	0x1b34	85		dialogue	<SE0>この世界は　初めから<BR>%NAME%と　絶夢のためだけに<BR>「創られた」世界だったのよ	From the very start, this world was "created" for %NAME% and Zetsumu alone.	text
 I14583	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	161	0x1b8b	19			data/vo_sya_217.ahx		data
@@ -14751,7 +14751,7 @@ I14749	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	327	0x3fdc	85		dialogue	<SE0>
 I14750	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	328	0x4033	19			data/vo_tom_024.ahx		data
 I14751	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	329	0x4048	95		dialogue	<SE0>この世界で　操緒に　友だちが<BR>できたのが　うれしかったんだ<BR>操緒も　すごく喜んでたしね	So I was glad she made friends in this world. Misao was really happy about it, too.	text
 I14752	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	330	0x40a9	19			data/vo_tom_025.ahx		data
-I14753	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	331	0x40be	81		dialogue	<SE0>でもキミも　春日井さんも<BR>この思い出も　消えてしまう<BR>本当に　残念だよ…	But you, and Kasugai-san, and these memories are all going to disappear. It's such a shame...	text
+I14753	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	331	0x40be	81		dialogue	<SE0>でもキミも　春日井さんも<BR>この思い出も　消えてしまう<BR>本当に　残念だよ…	But to lose you and Kasugai-san, and even these memories... I wish it didn't have to be this way...	text
 I14754	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	332	0x4111	104		dialogue	この世界で　操緒に　友だちが<BR>できたのが　うれしかったんだけど…<BR>せめて思い出くらい　残ればいいのに	I was glad Misao made friends in this world... I wish we could at least keep the memories.	text
 I14755	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	333	0x417b	12			KAIWA_MIKOTO		data
 I14756	Rpg_Ep00_Area2	script.ifb	0:Event_Map000_02	334	0x4189	19			data/vo_mik_010.ahx		data
@@ -20262,7 +20262,7 @@ I20260	Rpg_Ep05	script.ifb	8:Map005_07	46	0x850f	9			it_01.iba		data
 I20261	Rpg_Ep05	script.ifb	8:Map005_07	47	0x851a	11			it_base.iba		data
 I20262	Rpg_Ep05	script.ifb	8:Map005_07	48	0x8527	15			show_itemWindow		data
 I20263	Rpg_Ep05	script.ifb	8:Map005_07	49	0x8538	15			m_aryKityouFlag		data
-I20264	Rpg_Ep05	script.ifb	8:Map005_07	50	0x8549	24		dialogue	ホロの麦穂を手に入れた！	You got Holo's Wheat!	text
+I20264	Rpg_Ep05	script.ifb	8:Map005_07	50	0x8549	24		dialogue	ホロの麦穂を手に入れた！	You got Holo's Wheat Sheaf!	text
 I20265	Rpg_Ep05	script.ifb	8:Map005_07	51	0x8563	15			hide_itemWindow		data
 I20266	Rpg_Ep05	script.ifb	8:Map005_07	52	0x8574	30		dialogue	ふう<BR>手間かけさせやがって…	Phew. What a pain in the neck...	text
 I20267	Rpg_Ep05	script.ifb	8:Map005_07	53	0x8594	40		dialogue	ともかく　ホロさんの所に<BR>戻りましょう	Anyway, let's go back to Holo-san.	text
@@ -31724,7 +31724,7 @@ I31722	Rpg_Ep16	script.ifb	17:MIRROR_EVENT	150	0x1168c	12		dialogue	い…　い
 I31723	Rpg_Ep16	script.ifb	17:MIRROR_EVENT	151	0x1169a	15			OBJ_ANIME_FORCE		data
 I31724	Rpg_Ep16	script.ifb	17:MIRROR_EVENT	152	0x116ab	15			OBJ_MOVE_NOANIM		data
 I31725	Rpg_Ep16	script.ifb	17:MIRROR_EVENT	153	0x116bc	30		dialogue	いや！<BR>そんなの　いらない！	No! I don't want that thing!	text
-I31726	Rpg_Ep16	script.ifb	17:MIRROR_EVENT	154	0x116dc	82		dialogue	いらないって　いってるでしょ！<BR>だって　受け取ったら…<BR>受け取ったら　竜児も…	I said I don't want it! If I take it... if I take it, Ryuji, you'll...	text
+I31726	Rpg_Ep16	script.ifb	17:MIRROR_EVENT	154	0x116dc	82		dialogue	いらないって　いってるでしょ！<BR>だって　受け取ったら…<BR>受け取ったら　竜児も…	I said I don't want it! If I take it... if I take it, Ryuji... then you, too...	text
 I31727	Rpg_Ep16	script.ifb	17:MIRROR_EVENT	155	0x11730	80		dialogue	そう聞き分けのないこと　いうなよ<BR>おまえに　これを受け取って<BR>もらえないとさ	Don't be so stubborn. If you won't take this from me...	text
 I31728	Rpg_Ep16	script.ifb	17:MIRROR_EVENT	156	0x11782	86		dialogue	俺　この世界に　生まれてきた<BR>意味が　なくなっちまうんだぜ…<BR>なあ　大河　頼むよ…	Then there was no point in me being born into this world... Come on, Taiga. Please...	text
 I31729	Rpg_Ep16	script.ifb	17:MIRROR_EVENT	157	0x117da	42		dialogue	大河は　竜児から<BR>魂の石盤を　受け取った	Taiga received the Soul Tablet from Ryuji.	text
@@ -46196,14 +46196,14 @@ I46194	System	script.ifb	16:GameData	269	0x135a5	22		GameData	「灼眼のシャ
 I46195	System	script.ifb	16:GameData	270	0x135bd	14		GameData	ようこの首飾り	Yoko's Necklace	text
 I46196	System	script.ifb	16:GameData	271	0x135cd	62		GameData	改ざんを守った小説世界から一瞬で<BR>電撃学園へ戻ることができる	Instantly returns you to Dengeki Gakuen from a saved novel world.	text
 I46197	System	script.ifb	16:GameData	272	0x1360d	12		GameData	バッカーノ！	Baccano!	text
-I46198	System	script.ifb	16:GameData	273	0x1361b	58		GameData	絶夢が改ざんした本<BR>バッカーノ！の世界へ行けるようになる	A book altered by Zetsumu. Opens the way to the world of Baccano!	text
+I46198	System	script.ifb	16:GameData	273	0x1361b	58		GameData	絶夢が改ざんした本<BR>バッカーノ！の世界へ行けるようになる	A book Zetsumu tampered with. Opens the way to the world of Baccano!	text
 I46199	System	script.ifb	16:GameData	274	0x13657	12		GameData	いぬかみっ！	Inukami!	text
-I46200	System	script.ifb	16:GameData	275	0x13665	58		GameData	絶夢が改ざんした本<BR>いぬかみっ！の世界へ行けるようになる	A book altered by Zetsumu. Opens the way to the world of Inukami!	text
+I46200	System	script.ifb	16:GameData	275	0x13665	58		GameData	絶夢が改ざんした本<BR>いぬかみっ！の世界へ行けるようになる	A book Zetsumu tampered with. Opens the way to the world of Inukami!	text
 I46201	System	script.ifb	16:GameData	276	0x136a1	16		GameData	ブルートザオガー	Blutsauger	text
 I46202	System	script.ifb	16:GameData	277	0x136b3	62		GameData	%NAME%がシャナに手渡された武器<BR>とても重量のある大剣型の宝具	The weapon Shana gave %NAME%. A very heavy greatsword Treasure Tool.	text
 I46203	System	script.ifb	16:GameData	278	0x136f3	10		GameData	モデルガン	Model Gun	text
 I46204	System	script.ifb	16:GameData	279	0x136ff	34		GameData	キノが学園キノへ変身するための道具	A tool Kino uses to transform into Gakuen Kino.	text
-I46205	System	script.ifb	16:GameData	280	0x13723	10		GameData	ホロの麦穂	Holo's Wheat	text
+I46205	System	script.ifb	16:GameData	280	0x13723	10		GameData	ホロの麦穂	Holo's Wheat Sheaf	text
 I46206	System	script.ifb	16:GameData	281	0x1372f	50		GameData	ホロに依頼されていた品<BR>ホロが首からさげている袋	What Holo asked you to find.\nThe bag she wears around her neck.	text
 I46207	System	script.ifb	16:GameData	282	0x13763	14		GameData	フィーロの帽子	Firo's Hat	text
 I46208	System	script.ifb	16:GameData	283	0x13773	44		GameData	フィーロに依頼されていた品<BR>かっこいい帽子	What Firo asked you to find.\nA very cool hat.	text

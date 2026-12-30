@@ -504,7 +504,7 @@ M00502	Main_Zukan	BookList.bin		494	0x232e	15	0x7c0	BookList	りんぐ&りんく
 M00503	Main_Zukan	BookList.bin		495	0x233e	10	0x7c4		BK_301.bin		data
 M00504	Main_Zukan	BookList.bin		496	0x2349	4	0x7c8	BookList	ルカ	Luca	text
 M00505	Main_Zukan	BookList.bin		497	0x234e	10	0x7cc		BK_128.bin		data
-M00506	Main_Zukan	BookList.bin		498	0x2359	10	0x7d0	BookList	レギオンι	Legion I	text
+M00506	Main_Zukan	BookList.bin		498	0x2359	10	0x7d0	BookList	レギオンι	Legion II	text
 M00507	Main_Zukan	BookList.bin		499	0x2364	10	0x7d4		BK_130.bin		data
 M00508	Main_Zukan	BookList.bin		500	0x236f	20	0x7d8	BookList	レジンキャストミルク	Resin Cast Milk	text
 M00509	Main_Zukan	BookList.bin		501	0x2384	10	0x7dc		BK_131.bin		data
@@ -1360,7 +1360,7 @@ M01358	Main_Zukan	CH_50.bin		4	0xbf	6	0x18		NODATA		data
 M01359	Main_Zukan	CH_50.bin		5	0xc6	6	0x1c		NODATA		data
 M01360	Main_Zukan	CH_51.bin		0	0x20	6	0x8	character	ようこ	Yoko	text
 M01361	Main_Zukan	CH_51.bin		1	0x27	12	0xc	series	いぬかみっ！	Inukami!	text
-M01362	Main_Zukan	CH_51.bin		2	0x34	114	0x10	profile	絶大な戦闘力を持ち、<BR>川平啓太と契約を交わ<BR>した犬神。犬神の中の<BR>問題児で破壊好きで好<BR>奇心旺盛な美少女。	Mighty inugami bound to Keita Kawahira. A pretty problem child, curious and fond of breaking things.	text
+M01362	Main_Zukan	CH_51.bin		2	0x34	114	0x10	profile	絶大な戦闘力を持ち、<BR>川平啓太と契約を交わ<BR>した犬神。犬神の中の<BR>問題児で破壊好きで好<BR>奇心旺盛な美少女。	Mighty inukami bound to Keita Kawahira. A pretty problem child, curious and fond of breaking things.	text
 M01363	Main_Zukan	CH_51.bin		3	0xa7	12	0x14		ik01_zkn.iba		data
 M01364	Main_Zukan	CH_51.bin		4	0xb4	6	0x18		NODATA		data
 M01365	Main_Zukan	CH_51.bin		5	0xbb	6	0x1c		NODATA		data
@@ -1584,7 +1584,7 @@ M01582	Main_Zukan	Scene_31.bin		3	0x49	14	0x14	scene-title	絶夢討伐決死隊
 M01583	Main_Zukan	Scene_31.bin		4	0x58	10	0x18	scene-title	未来の世界	The World of the Future	text
 M01584	Main_Zukan	Scene_32.bin		0	0x18	10	0x8	scene-title	草壁桜登場	Sakura Kusakabe Appears	text
 M01585	Main_Zukan	Scene_32.bin		1	0x23	14	0xc	scene-title	大暴露コーナー	Exposing All the Secrets!	text
-M01586	Main_Zukan	Scene_32.bin		2	0x32	12	0x10	scene-title	ケダモノ！？	A Beast?!	text
+M01586	Main_Zukan	Scene_32.bin		2	0x32	12	0x10	scene-title	ケダモノ！？	A Beast!?	text
 M01587	Main_Zukan	Scene_32.bin		3	0x3f	8	0x14	scene-title	哀れな桜	Poor Sakura	text
 M01588	Main_Zukan	Scene_33.bin		0	0x18	16	0x8	scene-title	サバトちゃん登場	Sabato-chan Appears	text
 M01589	Main_Zukan	Scene_33.bin		1	0x29	8	0xc	scene-title	不幸勝負	Misfortune Contest	text
@@ -1609,7 +1609,7 @@ M01607	Main_Zukan	Scene_37.bin		2	0x30	12	0x10	scene-title	ヤキモチ大河	Je
 M01608	Main_Zukan	Scene_37.bin		3	0x3d	4	0x14	scene-title	助言	Advice	text
 M01609	Main_Zukan	Scene_38.bin		0	0x18	12	0x8	scene-title	高須泰子登場	Yasuko Takasu Appears	text
 M01610	Main_Zukan	Scene_38.bin		1	0x25	6	0xc	scene-title	父親似	Just Like His Father	text
-M01611	Main_Zukan	Scene_38.bin		2	0x2c	18	0x10	scene-title	酔っ払い最強説！？	Drunks Are the Strongest?!	text
+M01611	Main_Zukan	Scene_38.bin		2	0x2c	18	0x10	scene-title	酔っ払い最強説！？	Drunks Are the Strongest!?	text
 M01612	Main_Zukan	Scene_38.bin		3	0x3f	10	0x14	scene-title	小萌の秘密	Komoe's Secret	text
 M01613	Main_Zukan	Scene_39.bin		0	0x1c	14	0x8	scene-title	水無神操緒登場	Misao Minakami Appears	text
 M01614	Main_Zukan	Scene_39.bin		1	0x2b	4	0xc	scene-title	本音	True Feelings	text
@@ -1824,7 +1824,7 @@ M01822	Main_Zukan_book	BK_031.bin		4	0xe6	11	0x18		koimati.iba		data
 M01823	Main_Zukan_book	BK_032.bin		0	0x1c	12	0x8	book-title	いぬかみっ！	Inukami!	text
 M01824	Main_Zukan_book	BK_032.bin		1	0x29	10	0xc	author	有沢まみず	Mamizu Arisawa	text
 M01825	Main_Zukan_book	BK_032.bin		2	0x34	8	0x10	illustrator	若月神無	Kanna Wakatsuki	text
-M01826	Main_Zukan_book	BK_032.bin		3	0x3d	134	0x14	synopsis	かわいいけど破壊好きで嫉妬深い<BR>犬神の少女ようこと、欲望と煩悩の<BR>高校生、犬神使いの啓太が繰り広げる<BR>ハイテンション・コメディ！	Yoko, a cute inugami girl who loves breaking things and gets very jealous. Keita, a high school inugami tamer full of greed and lust. Together they star in a high-energy comedy!	text
+M01826	Main_Zukan_book	BK_032.bin		3	0x3d	134	0x14	synopsis	かわいいけど破壊好きで嫉妬深い<BR>犬神の少女ようこと、欲望と煩悩の<BR>高校生、犬神使いの啓太が繰り広げる<BR>ハイテンション・コメディ！	Yoko, a cute inukami girl who loves breaking things and gets very jealous. Keita, a high school inukami tamer full of greed and lust. Together they star in a high-energy comedy!	text
 M01827	Main_Zukan_book	BK_032.bin		4	0xc4	11	0x18		inukami.iba		data
 M01828	Main_Zukan_book	BK_034.bin		0	0x1c	19	0x8	book-title	イリヤの空、UFOの夏	Iriya no Sora, UFO no Natsu	text
 M01829	Main_Zukan_book	BK_034.bin		1	0x30	8	0xc	author	秋山瑞人	Mizuhito Akiyama	text
@@ -1894,7 +1894,7 @@ M01892	Main_Zukan_book	BK_051.bin		4	0xed	9	0x18		kiiri.iba		data
 M01893	Main_Zukan_book	BK_052.bin		0	0x1c	31	0x8	book-title	キノの旅<BR>the Beautiful World	Kino's Journey\nthe Beautiful World	text
 M01894	Main_Zukan_book	BK_052.bin		1	0x3c	10	0xc	author	時雨沢恵一	Keiichi Sigsawa	text
 M01895	Main_Zukan_book	BK_052.bin		2	0x47	8	0x10	illustrator	黒星紅白	Kouhaku Kuroboshi	text
-M01896	Main_Zukan_book	BK_052.bin		3	0x50	161	0x14	synopsis	『世界は美しくなんかない。そしてそれ<BR>故に、美しい』<BR>――短編連作の形で綴られる人間キノと<BR>言葉を話す二輪車エルメスの旅の話。<BR>話題の新感覚ノベル第1弾！	"The world is not beautiful. And that is why it's beautiful." --Linked short stories of the travels of Kino, a human, and Hermes, a talking motorrad. Volume 1 of the fresh new novel everyone's talking about!	text
+M01896	Main_Zukan_book	BK_052.bin		3	0x50	161	0x14	synopsis	『世界は美しくなんかない。そしてそれ<BR>故に、美しい』<BR>――短編連作の形で綴られる人間キノと<BR>言葉を話す二輪車エルメスの旅の話。<BR>話題の新感覚ノベル第1弾！	"The world is not beautiful. Therefore, it is." --Linked short stories of the travels of Kino, a human, and Hermes, a talking motorrad. Volume 1 of the fresh new novel everyone's talking about!	text
 M01897	Main_Zukan_book	BK_052.bin		4	0xf2	13	0x18		kinonotai.iba		data
 M01898	Main_Zukan_book	BK_053.bin		0	0x1c	20	0x8	book-title	きみと歩くひだまりを	Walking the Sunlight with You	text
 M01899	Main_Zukan_book	BK_053.bin		1	0x31	8	0xc	author	志村一矢	Kazuya Shimura	text
@@ -2114,7 +2114,7 @@ M02112	Main_Zukan_book2	BK_107.bin		4	0xf4	18	0x18		bokunoimoutoga.iba		data
 M02113	Main_Zukan_book2	BK_108.bin		0	0x1c	24	0x8	book-title	ボクのセカイをまもるヒト	The One Who Protects My World	text
 M02114	Main_Zukan_book2	BK_108.bin		1	0x35	7	0xc	author	谷川 流	Nagaru Tanigawa	text
 M02115	Main_Zukan_book2	BK_108.bin		2	0x3d	12	0x10	illustrator	織澤あきふみ	Akifumi Orizawa	text
-M02116	Main_Zukan_book2	BK_108.bin		3	0x4a	147	0x14	synopsis	津門綾羽紬。<BR>読みは“ツトアヤハツムギ”。彼女はい<BR>きなりやってきて、「僕を守る」とか言<BR>い出した。<BR>谷川流が放つ、大注目のシリーズ第1弾！	Her name is read "Tsuto Ayaha Tsumugi." She showed up out of nowhere and started saying she'd "protect me." Volume 1 of the hotly anticipated series from Nagaru Tanigawa!	text
+M02116	Main_Zukan_book2	BK_108.bin		3	0x4a	147	0x14	synopsis	津門綾羽紬。<BR>読みは“ツトアヤハツムギ”。彼女はい<BR>きなりやってきて、「僕を守る」とか言<BR>い出した。<BR>谷川流が放つ、大注目のシリーズ第1弾！	Tsuto Ayaha Tsumugi. That's how you say her name. She showed up out of nowhere and said she'd protect me. Volume 1 of the hotly anticipated series from Nagaru Tanigawa!	text
 M02117	Main_Zukan_book2	BK_108.bin		4	0xde	12	0x18		bokuseka.iba		data
 M02118	Main_Zukan_book2	BK_109.bin		0	0x1c	15	0x8	book-title	僕は彼女の9番目	I'm Her Number Nine	text
 M02119	Main_Zukan_book2	BK_109.bin		1	0x2c	10	0xc	author	佐野しなの	Shinano Sano	text
@@ -2169,7 +2169,7 @@ M02167	Main_Zukan_book2	BK_118.bin		4	0xdc	14	0x18		yurayurato.iba		data
 M02168	Main_Zukan_book2	BK_121.bin		0	0x1c	18	0x8	book-title	ラッキーチャンス！	Lucky Chance!	text
 M02169	Main_Zukan_book2	BK_121.bin		1	0x2f	10	0xc	author	有沢まみず	Mamizu Arisawa	text
 M02170	Main_Zukan_book2	BK_121.bin		2	0x3a	11	0x10	illustrator	QP:ｆlapper	QP:flapper	text
-M02171	Main_Zukan_book2	BK_121.bin		3	0x46	156	0x14	synopsis	疫病神から転職したばっかりのかわいい<BR>福の神・キチと、日本一不運な“ごえん”<BR>使いの高校生・外神雅人が贈る、問題<BR>いっぱいの学園ハッピーラブコメディ！	Kichi, a cute god of fortune who only just switched jobs from god of plague, and Masato Togami, Japan's unluckiest "fate"-wielding high schooler, in a happy school rom-com full of problems!	text
+M02171	Main_Zukan_book2	BK_121.bin		3	0x46	156	0x14	synopsis	疫病神から転職したばっかりのかわいい<BR>福の神・キチと、日本一不運な“ごえん”<BR>使いの高校生・外神雅人が贈る、問題<BR>いっぱいの学園ハッピーラブコメディ！	Kichi's a cute plague god turned god of fortune. Masato Togami, Japan's unluckiest high schooler, wields the power of fate, five yen at a time! A happy school rom-com full of trouble!	text
 M02172	Main_Zukan_book2	BK_121.bin		4	0xe3	16	0x18		rakkiityansu.iba		data
 M02173	Main_Zukan_book2	BK_122.bin		0	0x1c	14	0x8	book-title	リヴァースキス	Reverse Kiss	text
 M02174	Main_Zukan_book2	BK_122.bin		1	0x2b	10	0xc	author	佐野しなの	Shinano Sano	text
@@ -2201,10 +2201,10 @@ M02199	Main_Zukan_book2	BK_128.bin		1	0x3b	8	0xc	author	七飯宏隆	Hirotaka Na
 M02200	Main_Zukan_book2	BK_128.bin		2	0x44	10	0x10	illustrator	巳島ヒロシ	Hiroshi Mishima	text
 M02201	Main_Zukan_book2	BK_128.bin		3	0x4f	176	0x14	synopsis	もしも、世界が滅びてしまったら？<BR>もしも、家族と信じていた人々がそうで<BR>なかったら？　もしも、自分が世界で最<BR>後の人間だったら――？<BR>第11回電撃小説大賞（大賞）受賞作。	What if the world had ended? What if the people you believed were your family weren't? What if you were the last human in the world...? Grand Prize, 11th Dengeki Novel Prize.	text
 M02202	Main_Zukan_book2	BK_128.bin		4	0x100	8	0x18		ruka.iba		data
-M02203	Main_Zukan_book2	BK_130.bin		0	0x1c	34	0x8	book-title	レギオンι<BR>きみと僕らのいた世界	Legion I\nThe World We Shared with You	text
+M02203	Main_Zukan_book2	BK_130.bin		0	0x1c	34	0x8	book-title	レギオンι<BR>きみと僕らのいた世界	Legion II\nThe World We Shared with You	text
 M02204	Main_Zukan_book2	BK_130.bin		1	0x3f	8	0xc	author	杉原智則	Tomonori Sugihara	text
 M02205	Main_Zukan_book2	BK_130.bin		2	0x48	10	0x10	illustrator	山都エンヂ	Enji Yamato	text
-M02206	Main_Zukan_book2	BK_130.bin		3	0x53	157	0x14	synopsis	“異海”に侵食され人々は眠り病に倒れ<BR>ていく。重なりゆく二つの世界、交錯す<BR>る「ぼく」と「おれ」。すべてが明かさ<BR>れるツインワールド・ストーリー完結編!	Eaten away by the "Othersea," people fall to the sleeping sickness. Two worlds overlap; "I" and "me" cross paths. The finale of the twin-world story, where all is revealed!	text
+M02206	Main_Zukan_book2	BK_130.bin		3	0x53	157	0x14	synopsis	“異海”に侵食され人々は眠り病に倒れ<BR>ていく。重なりゆく二つの世界、交錯す<BR>る「ぼく」と「おれ」。すべてが明かさ<BR>れるツインワールド・ストーリー完結編!	As the "Othersea" encroaches, people fall to sleeping sickness. Two worlds overlap, and two versions of me cross paths. The twin-world finale reveals all!	text
 M02207	Main_Zukan_book2	BK_130.bin		4	0xf1	11	0x18		legion2.iba		data
 M02208	Main_Zukan_book2	BK_131.bin		0	0x1c	20	0x8	book-title	レジンキャストミルク	Resin Cast Milk	text
 M02209	Main_Zukan_book2	BK_131.bin		1	0x31	7	0xc	author	藤原 祐	Yu Fujiwara	text
@@ -2539,7 +2539,7 @@ M02537	Main_Zukan_book3	BK_213.bin		4	0xee	15	0x18		tabinideyou.iba		data
 M02538	Main_Zukan_book3	BK_214.bin		0	0x1c	34	0x8	book-title	輪環の魔導師<BR>闇語りのアルカイン	Mage of the Ring\nArcain the Darkteller	text
 M02539	Main_Zukan_book3	BK_214.bin		1	0x3f	10	0xc	author	渡瀬草一郎	Soichiro Watase	text
 M02540	Main_Zukan_book3	BK_214.bin		2	0x4a	7	0x10	illustrator	碧 風羽	Foo Midori	text
-M02541	Main_Zukan_book3	BK_214.bin		3	0x52	148	0x14	synopsis	全ての魔導師が畏怖する魔導具――<BR>“還流の輪環”。その伝説の魔導具を<BR>巡ってセロの運命は大きく変わろうと<BR>していた！壮大なファンタジー冒険譚!!	Every mage fears the legendary magic tool known as the "Ring of Reflux." Now it's about to turn Sero's world upside down! A grand fantasy adventure!!	text
+M02541	Main_Zukan_book3	BK_214.bin		3	0x52	148	0x14	synopsis	全ての魔導師が畏怖する魔導具――<BR>“還流の輪環”。その伝説の魔導具を<BR>巡ってセロの運命は大きく変わろうと<BR>していた！壮大なファンタジー冒険譚!!	Every mage fears the legendary magic tool known as the "Ring of Return." Now it's about to turn Sero's world upside down! A grand fantasy adventure!!	text
 M02542	Main_Zukan_book3	BK_214.bin		4	0xe7	19	0x18		rinkannomadousi.iba		data
 M02543	Main_Zukan_book3	BK_215.bin		0	0x1c	10	0x8	book-title	狼と香辛料	Spice and Wolf	text
 M02544	Main_Zukan_book3	BK_215.bin		1	0x27	8	0xc	author	支倉凍砂	Isuna Hasekura	text
@@ -2564,7 +2564,7 @@ M02562	Main_Zukan_book3	BK_220.bin		4	0xf2	10	0x18		sui-to.iba		data
 M02563	Main_Zukan_book3	BK_221.bin		0	0x1c	15	0x8	book-title	赤の9番【隷従】	Red No. 9 [Servitude]	text
 M02564	Main_Zukan_book3	BK_221.bin		1	0x2c	10	0xc	author	相原あきら	Akira Aihara	text
 M02565	Main_Zukan_book3	BK_221.bin		2	0x37	8	0x10	illustrator	カズオキ	Kazuoki	text
-M02566	Main_Zukan_book3	BK_221.bin		3	0x40	160	0x14	synopsis	「私は赤の９番です。至急私にベット<BR>してくれるプレイヤーを探しています」<BR>憧れの同級生のブログで見つけた謎の<BR>メッセージ。<BR>不可解なゲームが幕を開ける！	"I am Red No. 9. I urgently seek a player who will bet on me."\nA mysterious message, found on the blog of the classmate he admires. The curtain rises on a baffling game!	text
+M02566	Main_Zukan_book3	BK_221.bin		3	0x40	160	0x14	synopsis	「私は赤の９番です。至急私にベット<BR>してくれるプレイヤーを探しています」<BR>憧れの同級生のブログで見つけた謎の<BR>メッセージ。<BR>不可解なゲームが幕を開ける！	"I am Red No. 9. I urgently seek a player who will bet on me."\nA boy finds this mysterious message on his crush's blog. The curtain rises on a baffling game!	text
 M02567	Main_Zukan_book3	BK_221.bin		4	0xe1	9	0x18		akano.iba		data
 M02568	Main_Zukan_book3	BK_222.bin		0	0x1c	10	0x8	book-title	まじ×どら	Magi×Dra	text
 M02569	Main_Zukan_book3	BK_222.bin		1	0x27	7	0xc	author	麻宮 楓	Kaede Asamiya	text
@@ -2684,7 +2684,7 @@ M02682	Main_Zukan_book3	BK_244.bin		4	0xf5	18	0x18		akuseruwa-rudo.iba		data
 M02683	Main_Zukan_book3	BK_245.bin		0	0x1c	42	0x8	book-title	ソードアート・オンライン<BR>アインクラッド	Sword Art Online\nAincrad	text
 M02684	Main_Zukan_book3	BK_245.bin		1	0x47	7	0xc	author	川原 礫	Reki Kawahara	text
 M02685	Main_Zukan_book3	BK_245.bin		2	0x4f	4	0x10	illustrator	abec	abec	ascii
-M02686	Main_Zukan_book3	BK_245.bin		3	0x54	164	0x14	synopsis	クリアするまで脱出不可能、ゲーム<BR>オーバーは“死”を意味する。この仮想<BR>空間は、ゲームであっても遊びではない。<BR>第15回電撃大賞＜大賞＞受賞者の<BR>新シリーズ！	No escape until you clear it, and a Game Over means "death". This virtual world may be a game, but it's not something you play. A new series from the winner of the 15th Dengeki Novel Prize <Grand Prize>!	text
+M02686	Main_Zukan_book3	BK_245.bin		3	0x54	164	0x14	synopsis	クリアするまで脱出不可能、ゲーム<BR>オーバーは“死”を意味する。この仮想<BR>空間は、ゲームであっても遊びではない。<BR>第15回電撃大賞＜大賞＞受賞者の<BR>新シリーズ！	No escape until you clear it, and a Game Over means "death". This virtual world may be a game, but you're playing for keeps. A new series from the winner of the 15th Dengeki Novel Prize <Grand Prize>!	text
 M02687	Main_Zukan_book3	BK_245.bin		4	0xf9	13	0x18		so-doa-to.iba		data
 M02688	Main_Zukan_book3	BK_246.bin		0	0x1c	36	0x8	book-title	らぶちゅー！<BR>－ボクが女教師！？－	Love Chu!\n-I'm a Lady Teacher!?-	text
 M02689	Main_Zukan_book3	BK_246.bin		1	0x41	7	0xc	author	風見 周	Meguru Kazami	text
@@ -2749,7 +2749,7 @@ M02747	Main_Zukan_book3	BK_257.bin		4	0xcc	16	0x18		ryuutoaituto.iba		data
 M02748	Main_Zukan_book3	BK_258.bin		0	0x1c	12	0x8	book-title	プシュケの涙	Tears of Psyche	text
 M02749	Main_Zukan_book3	BK_258.bin		1	0x29	7	0xc	author	柴村 仁	Jin Shibamura	text
 M02750	Main_Zukan_book3	BK_258.bin		2	0x31	2	0x10	illustrator	也	Nari	text
-M02751	Main_Zukan_book3	BK_258.bin		3	0x34	154	0x14	synopsis	不器用な彼女と変人といわれる彼。<BR>みんなと同じになれない二人だけど、<BR>誰かを好きになることはあるわけで……。<BR>これは切なく哀しい、不恰好な恋の物語。	She's awkward. He's what people call a weirdo. Neither of them can be like everybody else, but even they can fall in love with someone... This is a sad, bittersweet, ungainly love story.	text
+M02751	Main_Zukan_book3	BK_258.bin		3	0x34	154	0x14	synopsis	不器用な彼女と変人といわれる彼。<BR>みんなと同じになれない二人だけど、<BR>誰かを好きになることはあるわけで……。<BR>これは切なく哀しい、不恰好な恋の物語。	She's awkward. He's what people call a weirdo. Neither fits in, but even they can fall in love... The sad, bittersweet story of two people fumbling their way through love.	text
 M02752	Main_Zukan_book3	BK_258.bin		4	0xcf	19	0x18		pusyukenonamida.iba		data
 M02753	Main_Zukan_book3	BK_259.bin		0	0x1c	28	0x8	book-title	マギ・ストラット・エンゲージ	Magi Strut Engage	text
 M02754	Main_Zukan_book3	BK_259.bin		1	0x39	10	0xc	author	松山シュウ	Shu Matsuyama	text
@@ -2824,7 +2824,7 @@ M02822	Main_Zukan_book3	BK_272.bin		4	0xe4	17	0x18		koisurukimonn.iba		data
 M02823	Main_Zukan_book3	BK_273.bin		0	0x1c	16	0x8	book-title	ラプンツェルの翼	Rapunzel's Wings	text
 M02824	Main_Zukan_book3	BK_273.bin		1	0x2d	10	0xc	author	土橋真二郎	Shinjiro Dobashi	text
 M02825	Main_Zukan_book3	BK_273.bin		2	0x38	7	0x10	illustrator	植田 亮	Ryo Ueda	text
-M02826	Main_Zukan_book3	BK_273.bin		3	0x40	154	0x14	synopsis	《人にとって危険な武器が入っています》<BR>トランクに入っていたのは一糸まとわぬ<BR>少女……。彼女を武器として、生き残る<BR>ための“禁断”のゲームが始まる！	<<Contents: a weapon dangerous to humans>> Inside the trunk was a girl without a stitch on... With her as his weapon, a "forbidden" game of survival begins!	text
+M02826	Main_Zukan_book3	BK_273.bin		3	0x40	154	0x14	synopsis	《人にとって危険な武器が入っています》<BR>トランクに入っていたのは一糸まとわぬ<BR>少女……。彼女を武器として、生き残る<BR>ための“禁断”のゲームが始まる！	<<Contents: a weapon dangerous to humans>> Inside the trunk was a girl without a stitch on... Now she's the weapon in a "forbidden" game of survival!	text
 M02827	Main_Zukan_book3	BK_273.bin		4	0xdb	15	0x18		rapunntueru.iba		data
 M02828	Main_Zukan_book3	BK_274.bin		0	0x1c	16	0x8	book-title	有川夕菜の抵抗値	Yuna Arikawa's Resistance	text
 M02829	Main_Zukan_book3	BK_274.bin		1	0x2d	7	0xc	author	時田 唯	Yui Tokita	text
@@ -2841,7 +2841,7 @@ M02839	Main_Zukan_book3	BK_276.bin		1	0x27	10	0xc	author	中村恵里加	Erika N
 M02840	Main_Zukan_book3	BK_276.bin		2	0x32	2	0x10	illustrator	双	Sou	text
 M02841	Main_Zukan_book3	BK_276.bin		3	0x35	158	0x14	synopsis	高校入学を間近に控えた少女・榛奈は、<BR>海辺で不思議な出会いを経験する――。<BR>『ダブルブリッド』の中村恵里加が描く、<BR>ファンタジック・ボーイミーツガール。	Just before starting high school, a girl named Haruna has a mysterious encounter by the sea-- A fantastic boy-meets-girl story by Erika Nakamura, author of "Double Brid".	text
 M02842	Main_Zukan_book3	BK_276.bin		4	0xd4	13	0x18		gurasyati.iba		data
-M02843	Main_Zukan_book3	BK_277.bin		0	0x1c	32	0x8	book-title	5656！<BR>Knights’Strange Night	5656! Knights'Strange Night	text
+M02843	Main_Zukan_book3	BK_277.bin		0	0x1c	32	0x8	book-title	5656！<BR>Knights’Strange Night	5656! Knights' Strange Night	text
 M02844	Main_Zukan_book3	BK_277.bin		1	0x3d	8	0xc	author	成田良悟	Ryohgo Narita	text
 M02845	Main_Zukan_book3	BK_277.bin		2	0x46	14	0x10	illustrator	ヤスダスズヒト	Suzuhito Yasuda	text
 M02846	Main_Zukan_book3	BK_277.bin		3	0x55	162	0x14	synopsis	「片方が動けば片方も動く。そういう<BR>ものなんだよ、あの二人は」<BR>戌井隼人と狗木誠一。二匹の犬はそれが<BR>運命だというように殺し合う。<BR>越佐大橋シリーズ外伝！	"When one moves, the other moves too. That's just how those two are." Hayato Inui and Seiichi Kugi. Two dogs try to kill each other as if it were their destiny. A side story to the Etsusa Bridge series!	text
@@ -2939,7 +2939,7 @@ M02937	Main_Zukan_book3	BK_295.bin		4	0xde	22	0x18		ituwarinodoragu-nn.iba		data
 M02938	Main_Zukan_book3	BK_296.bin		0	0x1c	16	0x8	book-title	藍坂素敵な症候群	The Lovely Aisaka Syndrome	text
 M02939	Main_Zukan_book3	BK_296.bin		1	0x2d	8	0xc	author	水瀬葉月	Hazuki Minase	text
 M02940	Main_Zukan_book3	BK_296.bin		2	0x36	10	0x10	illustrator	東条さかな	Sakana Tojo	text
-M02941	Main_Zukan_book3	BK_296.bin		3	0x41	152	0x14	synopsis	「しゅ、しゅじゅちゅします」私立千歳<BR>井高校医術部。そこで出会ったのは白衣<BR>を身に纏った元気な美少女だった!?　<BR>水瀬葉月が贈る学園ストーリー登場！	"I-I will now perform shurgelly." The Medical Arts Club of private Chitosei High. There he met a lively, beautiful girl in a white coat!? A school story from Hazuki Minase arrives!	text
+M02941	Main_Zukan_book3	BK_296.bin		3	0x41	152	0x14	synopsis	「しゅ、しゅじゅちゅします」私立千歳<BR>井高校医術部。そこで出会ったのは白衣<BR>を身に纏った元気な美少女だった!?　<BR>水瀬葉月が贈る学園ストーリー登場！	"I will now perform sh-shurgery." The Medical Arts Club of private Chitosei High. There he met a lively, beautiful girl in a white coat!? A school story from Hazuki Minase arrives!	text
 M02942	Main_Zukan_book3	BK_296.bin		4	0xda	18	0x18		rannsakasuteki.iba		data
 M02943	Main_Zukan_book3	BK_297.bin		0	0x1c	20	0x8	book-title	空ろの箱と零のマリア	The Empty Box and Zeroth Maria	text
 M02944	Main_Zukan_book3	BK_297.bin		1	0x31	8	0xc	author	御影瑛路	Eiji Mikage	text
@@ -11774,11 +11774,11 @@ M11772	System	item.bin		81	0x52e	16	0x14c	item-description	狼と香辛料の説
 M11773	System	item.bin		82	0x53f	4	0x150		2000		data
 M11774	System	item.bin		83	0x544	1	0x154		0		data
 M11775	System	item.bin		84	0x546	12	0x158	item-name	バッカーノ！	Baccano!	text
-M11776	System	item.bin		85	0x553	58	0x15c	item-description	絶夢が改ざんした本<BR>バッカーノ！の世界へ行けるようになる	A book altered by Zetsumu. Opens the way to the world of Baccano!	text
+M11776	System	item.bin		85	0x553	58	0x15c	item-description	絶夢が改ざんした本<BR>バッカーノ！の世界へ行けるようになる	A book Zetsumu tampered with. Opens the way to the world of Baccano!	text
 M11777	System	item.bin		86	0x58e	4	0x160		2000		data
 M11778	System	item.bin		87	0x593	1	0x164		0		data
 M11779	System	item.bin		88	0x595	12	0x168	item-name	いぬかみっ！	Inukami!	text
-M11780	System	item.bin		89	0x5a2	58	0x16c	item-description	絶夢が改ざんした本<BR>いぬかみっ！の世界へ行けるようになる	A book altered by Zetsumu. Opens the way to the world of Inukami!	text
+M11780	System	item.bin		89	0x5a2	58	0x16c	item-description	絶夢が改ざんした本<BR>いぬかみっ！の世界へ行けるようになる	A book Zetsumu tampered with. Opens the way to the world of Inukami!	text
 M11781	System	item.bin		90	0x5dd	4	0x170		2000		data
 M11782	System	item.bin		91	0x5e2	1	0x174		0		data
 M11783	System	item.bin		92	0x5e4	10	0x178	item-name	モデルガン	Model Gun	text

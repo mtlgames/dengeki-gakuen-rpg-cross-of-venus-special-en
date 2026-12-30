@@ -91,7 +91,9 @@ def main():
             image = Image.fromarray(picture.rgba(i), "RGBA")
             items.append((f"{pack}/{file}.f{i}", image))
             if args.out:
-                path = args.out / pack / f"{file}.f{i}.png"
+                path = (args.out / pack / f"{file}.f{i}.png").resolve()
+                if not path.is_relative_to(args.out.resolve()):  # names come from the ROM given with --rom
+                    raise ValueError(f"picture name leaves the output folder: {pack}/{file}")
                 path.parent.mkdir(parents=True, exist_ok=True)
                 image.save(path)
     if args.sheet:
