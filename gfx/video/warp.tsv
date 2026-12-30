@@ -1,0 +1,106 @@
+# English lettering of the 18 word tunnels, data/warp*.mods. tools/warp.py draws them; docs/re/graphics.md says how.
+# videos	kind	from	to	size	text (\n: next line, empty line: gap)
+# kinds: phrase (white, zooms past), final (white over a black shadow), bold (heavy, with shadow), scroll (heavy, runs right to left),
+#        title: size is `font size colour[-colour] [ring:width]`, one row per line, all of them centred together on white
+01,09	title			serif 42 #56569a-#2c2c74	Iriya no Sora,
+01,09	title			serif 42 #56569a-#2c2c74	UFO no Natsu
+01	phrase	3	27	24	The last night\nof summer break
+01	phrase	27	51	24	Sonohara Municipal\nSonohara Middle School
+01	phrase	51	75	25	The pool at night
+01	final	72	104	34	Third-Kind\nEncounter
+02,11	title			bold 40 #1c5a30-#0c3018	Kino's Journey
+02,11	title			bold 17 #a06a30	the Beautiful World
+02	phrase	3	27	26	Persuader\nVS\nKatana
+02	phrase	27	53	24	Dictatorship\nof the king
+02	phrase	50	76	22	Win citizenship...\n\n...or fall into slavery
+02	final	72	104	40	Colosseum
+03,10,13	title			serif 32 #4a4aa8-#28288a	A Certain
+03,10,13	title			serif 42 #4a4aa8-#28288a	Magical Index
+03	phrase	3	27	20	Academy City student\nTouma Kamijou\n\nThe Walking Church\nIndex
+03	phrase	27	51	24	Imagine Breaker\nand Index
+03	phrase	51	75	25	103,000 grimoires
+03	final	72	102	36	Sorcerer\non the Tower
+04,14	title			fira 29 #fff24a-#ff9c1c #c8641a:1.6	Haruka Nogizaka's
+04,14	title			fira 40 #ff8ca8-#f03c64 #a01c3c:1.6	Secret
+04	phrase	3	27	25	Miss Hakujo High
+04	phrase	27	51	22	Beautiful and graceful,\nbright and gifted
+04	phrase	51	75	24	The perfect\nyoung lady
+04	final	72	104	32	Silver Stardust\nNuit Etoile
+05	title			fira 25 #ffd83c-#f0b010 #1a1008:2.4	Bludgeoning Angel
+05	title			fira 38 #f03030-#c81010 #1a1008:2.6	Dokuro-chan
+05	phrase	3	27	24	An angel\nfrom the future
+05	phrase	27	51	25	The magic bat\nExcalibolg
+05	phrase	51	75	20	Angels' Council for\nGuarding the Divine Realm\nLulutie
+05	scroll	73	104	84	Pipirupirupirupipirupi~♪
+06	title			fira 54 #fff03c-#ffd018 #d8280c:3	Toradora!
+06	phrase	3	23	22	Official height: 145 cm\nTemper: ferocious
+06	phrase	20	39	22	Big appetite\nRough-edged maiden in love
+06	bold	36	56	32	Palmtop Tiger\nTaiga Aisaka
+06	phrase	54	72	22	The meanest eyes\nThe gentlest nature
+06	phrase	70	88	22	Cooking, laundry, cleaning\nA master of housework
+06	bold	84	104	30	Neat and tidy\nRyuuji Takasu
+07	title			fira 40 #dcec3c-#94bc14 #2c5a24:2.2	Asura Cryin'
+07	phrase	3	24	24	The world's\nsecond time around
+07	phrase	22	43	24	719 days until\nthe world is destroyed
+07	phrase	41	63	19	The haunted boy\nTomoharu Natsume\n\nHis childhood friend\nMisao, the ghost girl
+07	phrase	62	84	24	Holy Alliance\nVS\nRoyal Dark Society
+07	final	82	104	36	Asura Machina
+08,12,15	title			slant 46 #f03c28-#3c0808	Shakugan
+08,12,15	title			slant 46 #f03c28-#3c0808	no Shana
+08	phrase	3	22	23	Flame-Haired\nBurning-Eyed Hunter\nShana
+08	phrase	20	39	22	Vessel of a Treasure Tool\nThe Mystes boy\nYuji Sakai
+08	phrase	37	58	25	The greatsword\nNietono no Shana
+08	phrase	56	75	25	In Yuji Sakai's room
+08	final	72	104	32	Dusk\nRainy Night\nDawn
+09	phrase	3	29	25	Cup ramen at night
+09	phrase	27	51	22	Sonohara Middle School\nThe Kyokujitsu Festival
+09	phrase	51	75	22	Kana Iriya's guardian\nThe mysterious Enomoto
+09	final	72	104	48	18:47:32
+10	phrase	3	29	27	Academy City
+10	phrase	27	51	23	Sorcerer of Necessarius\nStiyl Magnus
+10	phrase	51	75	25	Fire magic\nInnocentius
+10	final	72	102	34	Sorcerer\non the Tower\n2
+11	phrase	3	27	25	The traveler\nwho goes by Kino
+11	phrase	27	51	23	Just before\na girl's twelfth birthday
+11	phrase	51	75	23	The last week\nbefore becoming an adult
+11	final	72	104	36	Land of Adults
+12	phrase	3	30	23	Flame-Haired\nBurning-Eyed Hunter\nShana
+12	phrase	30	58	22	Vessel of a Treasure Tool\nThe Mystes boy\nYuji Sakai
+12	final	56	104	34	Yuji's Room,\n
+12	final	68	104	34	 \nOnce More
+13	phrase	3	22	25	Academy City\nby night
+13	phrase	20	39	25	Magic name\nSalvare000
+13	phrase	37	58	22	A hand to save\nthose who can't be saved
+13	phrase	56	75	25	Western look\nSamurai girl
+13	final	72	104	34	VS\nKaori Kanzaki
+14	phrase	3	27	25	A park lit by\nthe setting sun
+14	phrase	27	51	27	Boy meets girl
+14	phrase	51	75	24	The one person\nwho supports me most
+14	final	72	104	38	Innocent Smile
+15	phrase	3	21	21	Abandoned department\nstore, rooftop playground\nNight
+15	phrase	20	39	22	In the right hand, a gun\nIn the left hand, a ring
+15	phrase	37	58	24	The Crimson Lord\nFriagne the Hunter
+15	phrase	56	75	22	The Treasure Tool\nthat kills Flame Haze
+15	final	72	104	38	Trigger Happy
+17_bk	title			bold 56 #d02030-#900818	BACCANO!
+17_bk	title			fira 20 #ff8c3c-#e0501c #6a1c0c:1.2	1931 Express
+17_bk	title			fira 16 #a02818	The Grand Punk Railroad
+17_bk	phrase	3	21	23	Prohibition-era America\nNY
+17_bk	phrase	18	37	23	A ruckus erupts\n(Baccano)
+17_bk	phrase	35	54	25	The Martillo Family
+17_bk	phrase	52	70	25	Its young member\nFiro
+17_bk	phrase	68	86	25	Homunculus\nEnnis
+17_bk	final	84	104	28	Alchemists\nA Demon Summoned\nThe Liquor of Immortality
+17_ik	title			fira 50 #f08c98-#d85068 #5a141e:2.6	Inukami!
+17_ik	phrase	3	21	24	Heir to a line of\ninugami tamers, but...
+17_ik	phrase	20	39	25	The family failure\nKeita Kawahira
+17_ik	phrase	37	58	25	A beautiful\ninugami, but...
+17_ik	phrase	56	75	24	The clan's greatest\nproblem child\nYoko
+17_ik	final	72	104	28	The Night of the Pact\nThat Binds Master\nand Servant
+17_ok	title			bold 40 #2c2c2c-#0c0c0c	Spice and Wolf
+17_ok	title			slant 18 #2c2c2c	Merchant meats spicy wolf.
+17_ok	phrase	3	21	27	Loves apples
+17_ok	phrase	20	39	24	Harvest god of the wheat\nHolo the Wisewolf
+17_ok	phrase	37	58	24	A traveling merchant\ndreaming of his own shop
+17_ok	phrase	56	75	27	Kraft Lawrence
+17_ok	final	72	104	28	Harvest Festival Night,\nWhen Their Journey\nBegins

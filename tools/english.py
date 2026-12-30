@@ -7,6 +7,8 @@ from ndspy import _common, codeCompression, rom as nds
 
 from build import ROOT, SOURCE, check_rom, compare, ndsrom
 from pack import pack_archive, read_archive, unpack_archive
+import keyboard
+import narrow
 import text_formats as fmt
 
 
@@ -18,7 +20,7 @@ def rows():
                 yield dict(zip(header, line.rstrip("\n").split("\t"), strict=True))
 
 
-def font(rom):
+def font(rom, narrow_names):
     # CP932's yen sign at 5C is not an English backslash. DEL is unused
     # in the script and gives literal '<' an escape past the tag scanner.
     data = bytearray(rom.getFileByName("data/newfont.bin"))
@@ -27,6 +29,8 @@ def font(rom):
     data[backslash:backslash+18] = bits.to_bytes(18, "little")
     src, dest = (0x213 + 60) * 18, (0x213 + 127) * 18
     data[dest:dest+18] = data[src:src+18]
+    if narrow_names:
+        narrow.patch(data)
     rom.setFileByName("data/newfont.bin", data)
 
 
@@ -69,7 +73,7 @@ def banner(data, edits):
     return out
 
 
-def member(data, edits):
+def member(data, edits, full):
     kind = edits[0][0]["id"][0]
     if kind == "I":
         items = fmt.read_ifb(data)
@@ -79,6 +83,8 @@ def member(data, edits):
             if cls.name.decode() != name:
                 raise ValueError(row["id"])
             cls.strings[int(row["slot"])] = value
+        for cls in items if full else ():
+            keyboard.patch_class(cls)
         return fmt.write_ifb(items)
     if kind == "M":
         items = fmt.read_moji(data)
@@ -95,11 +101,20 @@ def member(data, edits):
 
 
 def archive(job):
-    i, data, changes = job
+    i, data, changes, recipes, full = job
     entries, alignment = read_archive(data)
+    if recipes:
+        from redraw import redraw
+        for j, (name, block) in enumerate(entries):
+            if name in recipes:
+                entries[j] = name, redraw(name, block, recipes.pop(name))
+        if recipes:
+            raise ValueError(f"missing pictures {list(recipes)}")
     for j, (name, block) in enumerate(entries):
         if name in changes:
-            entries[j] = name, member(block, changes.pop(name))
+            entries[j] = name, member(block, changes.pop(name), full)
+        elif full and name == "mojitrans.bin":
+            entries[j] = name, fmt.write_moji([keyboard.table()])
     if changes:
         raise ValueError(f"missing members {list(changes)}")
     out = pack_archive(entries, alignment)
@@ -107,7 +122,8 @@ def archive(job):
     return i, out
 
 
-def insert(values):
+def insert(values, full=False):
+    """The cart with these strings. full: also the English keyboard, narrow letters, pictures and videos."""
     check_rom.check()
     original = SOURCE.read_bytes()
     rom = nds.NintendoDSRom(original)
@@ -122,20 +138,35 @@ def insert(values):
         groups[row["pack"], row["member"]].append((row, raw))
     if values:
         raise ValueError(f"unknown ids {list(values)[:3]}")
-    font(rom)
+    font(rom, full)
+    arm = bytearray(codeCompression.decompress(rom.arm9))
+    if full:
+        keyboard.patch_arm(arm)
     jobs = defaultdict(dict)
     for (stem, name), changes in groups.items():
         if stem:
             jobs[rom.filenames.idOf("data/" + stem + ".pack")][name] = changes
         elif name == "arm9.bin":
-            arm = bytearray(codeCompression.decompress(rom.arm9))
             resident(arm, changes)
             rom.arm9 = arm
         elif changes[0][0]["id"].startswith("T"):
             rom.iconBanner = banner(rom.iconBanner, changes)
         else:
             raise ValueError(name)
-    tasks = sorted(((i, bytes(rom.files[i]), changes) for i, changes in jobs.items()),
+    art = defaultdict(dict)
+    if full:
+        from redraw import recipes, redraw
+        import warp
+        videos = {v: rom.filenames.idOf(f"data/warp{v}.mods") for v in warp.table()}
+        for v, data in warp.english({v: bytes(rom.files[i]) for v, i in videos.items()}).items():
+            rom.files[videos[v]] = data
+        for (stem, name), ops in recipes().items():
+            if stem == "data":
+                i = rom.filenames.idOf("data/" + name)
+                rom.files[i] = redraw(name, bytes(rom.files[i]), ops)
+            else:
+                art[rom.filenames.idOf(f"data/{stem}.pack")][name] = ops
+    tasks = sorted(((i, bytes(rom.files[i]), jobs.get(i, {}), art.get(i, {}), full) for i in {*jobs, *art}),
                    key=lambda x: -len(x[1]))
     with ProcessPoolExecutor(4) as pool:
         for i, data in pool.map(archive, tasks):

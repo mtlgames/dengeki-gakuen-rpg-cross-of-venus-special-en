@@ -1,0 +1,6 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+keyboard_key	FiraSansCondensed-Bold.ttf	14	#f7f7f7	-	c	0.8	12	0
+keyboard_typed	FiraSansCondensed-Bold.ttf	13	#ffffff	#02161b:1	c	0.5	12	0
+keyboard_button	FiraSansCondensed-Bold.ttf	13	#f7f7f7	-	c	0.75	12	0
+keyboard_pill	FiraSansCondensed-Bold.ttf	13	#ffffff	-	c	0.7	12	0
+keyboard_help	FiraSansCondensed-Bold.ttf	13	#ffffff	-	l	0.75	12	0

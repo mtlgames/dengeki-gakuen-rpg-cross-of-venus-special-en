@@ -1,0 +1,36 @@
+Main_Menu/mn10_01.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Items
+Main_Menu/mn10_01on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Items
+Main_Menu/mn10_02.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Cards
+Main_Menu/mn10_02on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Cards
+Main_Menu/mn10_03.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Party
+Main_Menu/mn10_03on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Party
+Main_Menu/mn10_04.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Special Moves
+Main_Menu/mn10_04on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Special Moves
+Main_Menu/mn10_05.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Status
+Main_Menu/mn10_05on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Status
+Main_Menu/mn10_06.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Options
+Main_Menu/mn10_06on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Options
+Main_Menu/mn16_01.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Save
+Main_Menu/mn16_01on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Save
+Main_Menu/mn16_02.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Load
+Main_Menu/mn16_02on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Load
+Main_Menu/mn16_03.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Settings
+Main_Menu/mn16_03on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Settings
+Main_Menu/mn16_04.iba	*	9,3,86,18	blank:mn10_03on.iba:33:71	button	Quit Game
+Main_Menu/mn16_04on.iba	0,2	9,3,86,18	blank:mn10_03on.iba:33:71	button	Quit Game
+Main_Menu/mn10_base.iba	0	24,5,58,17	rows	title	Menu
+Main_Menu/mn16_base.iba	0	16,5,72,17	rows	title	Options
+Main_Menu/mn10_base.iba	0	44,44,64,14	flat	pill	Items	36,43,80,16
+Main_Menu/mn10_base.iba	0	44,68,64,14	flat	pill	Party	36,67,80,16
+Main_Menu/mn10_base.iba	0	44,92,64,14	flat	pill	Special Moves	36,91,80,16
+Main_Menu/mn10_base.iba	0	45,116,64,14	flat	pill	Status	37,115,80,16
+Main_Menu/mn10_base.iba	0	148,44,64,14	flat	pill	Cards	140,43,80,16
+Main_Menu/mn10_base.iba	0	149,68,64,14	flat	pill	Save	141,67,80,16
+Main_Menu/mn10_base.iba	0	149,92,64,14	flat	pill	Load	141,91,80,16
+Main_Menu/mn10_base.iba	0	149,116,64,14	flat	pill	Settings	141,115,80,16
+Main_Menu/mn10_base.iba	0	149,140,64,14	flat	pill	Quit Game	141,139,80,16
+Main_Menu/mn16_base.iba	0	96,52,64,14	flat	pill	Save	88,51,80,16
+Main_Menu/mn16_base.iba	0	98,84,64,14	flat	pill	Load	90,83,80,16
+Main_Menu/mn16_base.iba	0	98,116,64,14	flat	pill	Settings	90,115,80,16
+Main_Menu/mn16_base.iba	0	98,148,64,14	flat	pill	Quit Game	90,147,80,16
+Main_Menu/mn10_07.iba	0	60,3,72,15	rows	pill	Characters

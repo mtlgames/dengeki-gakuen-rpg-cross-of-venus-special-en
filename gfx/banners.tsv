@@ -1,0 +1,39 @@
+System/mapname01_00.iba	0	4,8,248,16	rows	banners_title	Chapter 1   Third-Kind Encounter	4,8,248,16
+System/mapname02_00.iba	0	4,8,248,16	rows	banners_title	Chapter 2   Colosseum	4,8,248,16
+System/mapname03_00.iba	0	4,8,248,16	rows	banners_title	Chapter 3   Sorcerer on the Tower	4,8,248,16
+System/mapname04_00.iba	0	4,8,248,16	rows	banners_title	Chapter 4   Silver Stardust	4,8,248,16
+System/mapname05_00.iba	0	222,8,9,16	tile:213,8,9,16			222,8,9,16
+System/mapname05_00.iba	0	4,8,217,16	rows	banners_titleright	Chapter 5   Pipiru Piru Piru Pipiru Pi~	4,8,217,16
+System/mapname06_00.iba	0	4,8,248,16	rows	banners_title	Chapter 6   Something-or-Other Tiger	4,8,248,16
+System/mapname07_00.iba	0	4,8,248,16	rows	banners_title	Chapter 7   Asura Machina	4,8,248,16
+System/mapname08_00.iba	0	4,8,248,16	rows	banners_title	Chapter 8   Dusk, Rainy Night, Dawn	4,8,248,16
+System|Rpg_Map_MapName/mapname09_00.iba	0	4,8,248,16	rows	banners_title	Chapter 9   18:47:32, Part One	4,8,248,16
+System|Rpg_Map_MapName/mapname10_00.iba	0	4,8,248,16	rows	banners_title	Chapter 10   Sorcerer on the Tower 2	4,8,248,16
+System/mapname11_00.iba	0	4,8,248,16	rows	banners_title	Chapter 11   Land of Adults	4,8,248,16
+System/mapname12_00.iba	0	4,8,248,16	rows	banners_title	Chapter 12   Yuji's Room, Once More	4,8,248,16
+System/mapname13_00.iba	0	4,8,248,16	rows	banners_title	Chapter 13   VS Kaori Kanzaki	4,8,248,16
+System/mapname14_00.iba	0	4,8,248,16	rows	banners_title	Chapter 14   Innocent Smile	4,8,248,16
+System/mapname15_00.iba	0	4,8,248,16	rows	banners_title	Chapter 15   Trigger Happy	4,8,248,16
+System/mapname16_00.iba	0	4,8,248,16	rows	banners_title	Chapter 16   What Moves the World	4,8,248,16
+System/mapname17_00a.iba	0	4,8,248,16	rows	banners_title	Chapter S   Spice and Wolf	4,8,248,16
+System/mapname17_00b.iba	0	4,8,248,16	rows	banners_title	Chapter S   Baccano!	4,8,248,16
+System/mapname17_00c.iba	0	4,8,248,16	rows	banners_title	Chapter S   Inukami!	4,8,248,16
+System|Rpg_Map_MapName/mapname00_01.iba	0	4,8,248,16	rows	banners_title	Dengeki Gakuen	4,8,248,16
+Rpg_Map_MapName/mapname01_01.iba	0	4,8,248,16	rows	banners_title	Sonohara Middle School	4,8,248,16
+Rpg_Map_MapName/mapname02_01.iba	0	4,8,248,16	rows	banners_title	Colosseum	4,8,248,16
+Rpg_Map_MapName/mapname03_01.iba	0	4,8,248,16	rows	banners_title	Academy City: District 7	4,8,248,16
+Rpg_Map_MapName/mapname04_01.iba	0	4,8,248,16	rows	banners_title	Hakujo High School	4,8,248,16
+Rpg_Map_MapName/mapname04_02.iba	0	4,8,248,16	rows	banners_title	Nogizaka Manor	4,8,248,16
+Rpg_Map_MapName/mapname05_01.iba	0	4,8,248,16	rows	banners_title	Saint Guernica Academy	4,8,248,16
+Rpg_Map_MapName/mapname05_02.iba	0	4,8,248,16	rows	banners_title	Lulunerg, the Sealed Cathedral	4,8,248,16
+Rpg_Map_MapName/mapname06_01.iba	0	4,8,248,16	rows	banners_title	Taiga's Room	4,8,248,16
+Rpg_Map_MapName/mapname07_01.iba	0	4,8,248,16	rows	banners_title	Meiou Manor	4,8,248,16
+Rpg_Map_MapName/mapname08_01.iba	0	4,8,248,16	rows	banners_title	Misaki City	4,8,248,16
+Rpg_Map_MapName/mapname11_01.iba	0	4,8,248,16	rows	banners_title	Land of Adults	4,8,248,16
+Rpg_Map_MapName/mapname12_01.iba	0	4,8,248,16	rows	banners_title	Misaki City: Sewers	4,8,248,16
+Rpg_Map_MapName/mapname13_01.iba	0	4,8,248,16	rows	banners_title	Academy City: District 6	4,8,248,16
+Rpg_Map_MapName/mapname14_01.iba	0	4,8,248,16	rows	banners_title	A Place of Memories	4,8,248,16
+Rpg_Map_MapName/mapname15_01.iba	0	4,8,248,16	rows	banners_title	Yoda Department Store	4,8,248,16
+Rpg_Map_MapName/mapname16_01.iba	0	4,8,248,16	rows	banners_title	Zetsumu's Castle	4,8,248,16
+Main_Menu/yokoku.iba	0	62,76,130,31	ink:#ffffff+#a56342+#efad29:2:100	banners_yokoku	Now in Production	48,79,160,26
+Main_Menu/taikenban.iba	0	4,4,48,16	flat	banners_trial	TRIAL	4,4,48,16

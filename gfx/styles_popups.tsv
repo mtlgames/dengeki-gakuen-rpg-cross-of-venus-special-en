@@ -1,0 +1,5 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+# Not the shared `popup` / a `t` alignment: that clips the top row of the cart font capitals.
+popups_body	cart	12	#ffffff	-	l	1	15	0
+popups_head	cart	12	#ffffff	-	c	1	15	0
+popups_frame	FiraSans-ExtraBold.ttf	15	#f7ce52	-	c	0.8	14	0

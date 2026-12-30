@@ -1,0 +1,10 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+signs_chalk	FiraSansCondensed-Bold.ttf	10	#a5bda5	-	c	0.75	10	90
+signs_drink	tiny	5	#005890	-	c	1	6	0
+signs_gate	tiny	5	#a58c31	-	c	1	6	0
+signs_gateside	FiraSansCondensed-Bold.ttf	10	#a58c31	-	c	0.75	10	90
+signs_guts	FiraSans-ExtraBold.ttf	16	#e7def7	-	c	0.7	15	90
+signs_plate	tiny	5	#efefce	-	c	1	6	0
+signs_paint	FiraSans-ExtraBold.ttf	27	#f7efef	-	c	0.75	24	0
+signs_notice	FiraSansCondensed-Bold.ttf	10	#000000	-	c	0.75	9	0
+signs_fest	FiraSansCondensed-Bold.ttf	15	#000000	-	c	0.75	14	0

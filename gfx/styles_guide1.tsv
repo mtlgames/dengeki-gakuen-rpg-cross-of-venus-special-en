@@ -1,0 +1,12 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+# body: the shared `tutorial` colour, aligned "l" (a "t" alignment clips the top row of the cart capitals)
+guide1_body	cart	12	#181000	-	l	1	15	0
+guide1_head	FiraSansCondensed-Bold.ttf	14	#181000	-	l	0.8	14	0
+guide1_title	FiraSansCondensed-Bold.ttf	18	#736b5a	-	l	0.8	17	0
+guide1_count	FiraSansCondensed-Bold.ttf	12	#181000	-	c	0.8	12	0
+guide1_caption	FiraSansCondensed-Bold.ttf	12	#736b5a	-	c	0.8	12	0
+guide1_mini	FiraSansCondensed-Bold.ttf	8	#ffffff	-	c	0.7	8	0
+guide1_inset	FiraSansCondensed-Bold.ttf	11	#181000	-	c	0.8	11	0
+guide1_thumb	FiraSansExtraCondensed-Bold.ttf	7	#f7f7f7	-	l	0.6	6	0
+guide1_thumbc	FiraSansExtraCondensed-Bold.ttf	7	#f7f7f7	-	c	0.6	6	0
+guide1_thumbdark	FiraSansExtraCondensed-Bold.ttf	6	#4a3908	-	c	0.6	6	0

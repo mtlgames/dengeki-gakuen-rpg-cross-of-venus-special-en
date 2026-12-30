@@ -17,3 +17,27 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D9 | 2026-12-31 | Publishing | - | No GitHub release and no change to the repo's visibility: the run ends at a built and verified release zip. |
 | D10 | 2026-12-31 | Phase handoff | local checkpoint or push | The harness asks for a commit and push to main at each phase boundary. D9 remains in force. |
 | D11 | 2026-12-31 | Relation to the base game's repo | start over, reuse | Agent's default (not asked): reuse formats, tools, glossary and matching lines from `../dengeki-gakuen-rpg-cross-of-venus-en`, so both games read the same. Read-only: a separate run owns that repo. |
+
+## Defaults chosen while translating
+
+Chosen by the agent, not asked. The owner can overrule any of them. T1 to T11 follow the base game's repo.
+
+| # | Date | Question | Choice and reason |
+|---|---|---|---|
+| T1 | 2026-12-31 | Name and password entry | English keyboard, ABC and QWERTY pages. Names up to 8 letters, passwords up to 13; the case typed doesn't matter for passwords. A Japanese save loads with the hero named "Dengeki", since its name has no English letters. |
+| T2 | 2026-12-31 | Kana and kanji puzzles | Rebuilt so they can be solved in English: chapter 5 levers and wall plates spell Excalibolg (Ex, c, a, li, bo, l, g), the chapter 6 floor letters spell PALMTOP, chapter 7 passwords are Meioutei, Asura Machina and Belial Doll, the chapter 9 stone reads GUTS. |
+| T3 | 2026-12-31 | Title logo | "Cross of Venus" and "Special" were already English. The small Japanese line above them reads DENGEKI GAKUEN RPG; the katakana reading below is gone. |
+| T4 | 2026-12-31 | Book titles | Official English titles where one was published, otherwise translated. |
+| T5 | 2026-12-31 | Attribute icons | N, F, L, M for Neutral, Fight, Love, Mind: the icons are 16 pixels wide, and the menus spell the words out. |
+| T6 | 2026-12-31 | Encyclopedia tabs | The Japanese order stays (it is the order in the data), so the tabs read A, Ka, Sa, Ta, Na, Ha, Ma, Ya, Ra, Wa. |
+| T7 | 2026-12-31 | Chapter cards | "Chapter N" with the English title. The chapter 6 title is "Something-or-Other Tiger", since "Palmtop" is the answer to that chapter's floor puzzle. |
+| T8 | 2026-12-31 | Recipes, not art | Redrawn pictures are described in `gfx/*.tsv` and drawn on the player's own ROM by the build, so the repo holds no game art. |
+| T9 | 2026-12-31 | Dokuro-chan's coarser jokes | The joke stays, in the milder of two possible wordings where school-age characters are the target. |
+| T10 | 2026-12-31 | Word-tunnel videos (`warp*.mods`) | Lettered in English with the project's own encoder (`tools/mobiclip.py`). The build redraws all 18 from the player's cart and needs ffmpeg and numba for it. |
+| T11 | 2026-12-31 | Names too long for a list | One full name everywhere (D4). Where a list is too narrow, the name is drawn in letters 4 or 3 pixels wide (`tools/narrow.py`) instead of being shortened. |
+| T12 | 2026-12-31 | Fourth difficulty | 電撃 is "Dengeki", like the game's name, not "Electric Shock" (that is an attack). |
+| T13 | 2026-12-31 | Developer menu, short-story pages | Not translated: `Main_Debug.pack` and the reader's pages can't be opened in Special. |
+
+Not a ruling: pictures of the Japanese books, the Core and Unit cards made from their covers, and posters of published
+artwork on the maps are still as printed. D5 says to translate cards, so this needs the owner's word. It is listed as
+open work in `docs/status.md`.

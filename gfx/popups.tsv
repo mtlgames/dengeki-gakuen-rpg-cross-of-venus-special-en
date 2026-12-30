@@ -1,0 +1,41 @@
+# picture	frames	rect	erase	style	text	box
+# Main_Menu_Sub/tutrial00: the frame with its title; the others are bare text over that frame.
+Main_Menu_Sub/tutrial00.iba	0	70,4,124,15	rows	popups_frame	Tutorial	72,4,116,15
+btl_uni_ini/tutrial01_00.iba	0	0,0,256,72	clear	popups_head	About Attacking	12,30,232,13
+btl_uni_ini/tutrial01_01.iba	0	0,0,256,72	clear	popups_body	Attack with the {#ff3939 A Button}.\nPress the {#ff3939 A Button} with good timing\nto chain consecutive attacks.	14,22,230,43
+btl_uni_ini/tutrial02_00.iba	0	0,0,256,72	clear	popups_head	About Guarding	12,30,232,13
+btl_uni_ini/tutrial02_01.iba	0	0,0,256,72	clear	popups_body	Guard with the {#ff3939 B Button}.\nAs long as you hold the {#ff3939 B Button}\ndown, you will keep guarding.	14,22,230,43
+btl_uni_ini/tutrial02_02.iba	0	0,0,256,72	clear	popups_body	Some enemy attacks can break your\nguard, and others can't be guarded\nagainst at all.	14,22,230,43
+btl_uni_ini/tutrial03_00.iba	0	0,0,256,72	clear	popups_head	About Jumping	12,30,232,13
+btl_uni_ini/tutrial03_01.iba	0	0,0,256,72	clear	popups_body	Press up on the {#ff3939 D-Pad} to jump.\nPress the {#ff3939 A Button} in mid-jump\nto attack.	14,22,230,43
+btl_uni_ini/tutrial04_00.iba	0	0,0,256,72	clear	popups_head	About Dashing	12,30,232,13
+btl_uni_ini/tutrial04_01.iba	0	0,0,256,72	clear	popups_body	Press left or right on the {#ff3939 D-Pad}\ntwice quickly to dash.	14,22,230,28
+btl_uni_ini/tutrial04_02.iba	0	0,0,256,72	clear	popups_body	Press the {#ff3939 A Button} while dashing\nto perform a dash attack.	14,22,230,28
+btl_uni_ini/tutrial04_03.iba	0	0,0,256,72	clear	popups_body	A dash can slip right past an enemy\nand carry you around behind them.	14,22,230,28
+btl_uni_ini/tutrial05_00.iba	0	0,0,256,72	clear	popups_head	About Strong Attacks	12,30,232,13
+btl_uni_ini/tutrial05_01.iba	0	0,0,256,72	clear	popups_body	Press down on the {#ff3939 D-Pad} and the\n{#ff3939 A Button} together to perform a\nStrong Attack.	14,22,230,43
+btl_uni_ini/tutrial05_02.iba	0	0,0,256,72	clear	popups_body	Strong Attacks leave you wide open,\nbut they can send enemies flying\nor break their guard.	14,22,230,43
+btl_uni_ini/tutrial06_00.iba	0	0,0,256,72	clear	popups_head	About Special Moves	12,30,232,13
+btl_uni_ini/tutrial06_01.iba	0	0,0,256,72	clear	popups_body	Use Special Moves with the {#ff3939 Y Button}.\nThey cost EP, but they unleash\npowerful attacks.	14,22,230,43
+btl_uni_ini/tutrial07_00.iba	0	0,0,256,72	clear	popups_head	About Switching	12,30,232,13
+btl_uni_ini/tutrial07_01.iba	0	0,0,256,72	clear	popups_body	Press the {#ff3939 X Button} to switch with\nan ally waiting in reserve.	14,22,230,28
+btl_uni_ini/tutrial07_02.iba	0	0,0,256,72	clear	popups_body	While waiting in reserve, HP and EP\nslowly recover on their own.	14,22,230,28
+btl_uni_ini/tutrial08_00.iba	0	0,0,256,72	clear	popups_head	About {#ffe739 Chain Attacks}	12,30,232,13
+btl_uni_ini/tutrial08_01.iba	0	0,0,256,72	clear	popups_body	Switch quickly after a normal attack,\nand your ally can follow up as if\nlinking their attack to yours.	14,22,230,43
+btl_uni_ini/tutrial08_02.iba	0	0,0,256,72	clear	popups_body	This is called a {#ffe739 Chain Attack}.\nA {#ffe739 Chain Attack} is a technique that\nlinks attacks together with allies.	14,22,230,43
+btl_uni_ini/tutrial08_03.iba	0	0,0,256,72	clear	popups_body	As the attacks in a {#ffe739 Chain Attack}\nkeep linking, the damage dealt to\nthe enemy goes up.	14,22,230,43
+btl_uni_ini/tutrial09_00.iba	0	0,0,256,72	clear	popups_head	About {#ffe739 Chain Bursts}	12,30,232,13
+btl_uni_ini/tutrial09_01.iba	0	0,0,256,72	clear	popups_body	After 3 normal attacks in a row, use\na Special Move to keep the chain going\nand switch, and your ally uses theirs.	14,22,230,43
+btl_uni_ini/tutrial09_02.iba	0	0,0,256,72	clear	popups_body	This is called a {#ffe739 Chain Burst}.\nA {#ffe739 Chain Burst} is a technique that\nlinks Special Moves with allies.	14,22,230,43
+btl_uni_ini/tutrial09_03.iba	0	0,0,256,72	clear	popups_body	In a {#ffe739 Chain Burst} too, the damage\ndealt to the enemy goes up as the\nattacks keep linking.	14,22,230,43
+btl_uni_ini/tutrial10_00.iba	0	0,0,256,72	clear	popups_head	About {#ffe739 Dengeki Cards}	12,30,232,13
+btl_uni_ini/tutrial10_01.iba	0	0,0,256,72	clear	popups_body	Touch a {#ffe739 Dengeki Card} set on the\nlower screen to spend EP and\nactivate its effect.	14,22,230,43
+btl_uni_ini/tutrial10_02.iba	0	0,0,256,72	clear	popups_body	Even if you touch several {#ffe739 Dengeki}\n{#ffe739 Cards} in a row or at once, only the\nfirst one touched will activate.	14,22,230,43
+btl_uni_ini/tutrial10_03.iba	0	0,0,256,72	clear	popups_body	The next card's effect won't activate\nuntil the first {#ffe739 Dengeki Card} has\nfinished its action.	14,22,230,43
+btl_uni_ini/tutrial11_00.iba	0	0,0,256,72	clear	popups_head	About Switching Helpers	12,30,232,13
+btl_uni_ini/tutrial11_01.iba	0	0,0,256,72	clear	popups_body	Switch Helpers with the {#ff3939 L Button}\nor {#ff3939 R Button}. Waiting Helpers also\nslowly recover EP on their own.	14,22,230,43
+Main_Menu_Sub/tutrial12_00.iba	0	0,0,256,72	clear	popups_head	About Leveling Up	12,30,232,13
+Main_Menu_Sub/tutrial12_01.iba	0	0,0,256,72	clear	popups_body	When your main character levels up,\nyou earn points that can be used to\nraise stats.	14,22,230,43
+Main_Menu_Sub/tutrial12_02.iba	0	0,0,256,72	clear	popups_body	The points you earn can be put into\nAttack, Defense, Stamina,\nor Spirit.	14,22,230,43
+Main_Menu_Sub/tutrial12_03.iba	0	0,0,256,72	clear	popups_body	The points needed to raise each stat\nare different.\nAttack/Defense 1, Stamina 3, Spirit 4	14,22,230,43
+Main_Menu_Sub/tutrial12_04.iba	0	0,0,256,72	clear	popups_body	If you don't have enough points,\nyou can carry them over to your\nnext level up.	14,22,230,43

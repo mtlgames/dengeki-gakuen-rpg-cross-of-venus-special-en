@@ -16,6 +16,7 @@ import text_formats as formats
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "rom/dengeki_sp.nds"
+OUTPUT = ROOT / "build/dengeki_sp_en.nds"
 EXPECTED = Counter(archives=639, entries=17285, align32=298, align512=341,
                    ifb=247, moji=671, battle=2)
 
@@ -75,18 +76,34 @@ def identity(jobs=4):
     return image
 
 
+def english():
+    """script/*.tsv, gfx/ and the keyboard into the retail cart. Rows with no English yet stay Japanese."""
+    from english import insert, rows
+    from entext import encode, group
+    values, left = {}, 0
+    for row in rows():
+        box = group(row) if row["kind"] != "data" else None
+        if not box:
+            continue
+        if row["en"]:
+            values[row["id"]] = encode(row, row["en"], box)
+        left += not row["en"] and box != "debug"
+    print(f"{len(values)} English rows, {left} still Japanese")
+    return insert(values, full=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--identity", action="store_true", required=True,
-                        help="unpack and repack the Japanese game, requiring exact equality")
+    parser.add_argument("--identity", action="store_true",
+                        help="unpack and repack the Japanese game instead, requiring exact equality")
     parser.add_argument("--jobs", type=int, default=4, help="parallel pack workers")
     args = parser.parse_args()
     start = time.monotonic()
-    image = identity(args.jobs)
-    output = ROOT / "build/identity.nds"
+    image = identity(args.jobs) if args.identity else english()
+    output = ROOT / "build/identity.nds" if args.identity else OUTPUT
     output.parent.mkdir(exist_ok=True)
     output.write_bytes(image)
-    print(f"{output.relative_to(ROOT)} identical, {len(image)} bytes, "
+    print(f"{output.relative_to(ROOT)} {'identical, ' if args.identity else ''}{len(image)} bytes, "
           f"SHA-1 {hashlib.sha1(image).hexdigest()} ({time.monotonic()-start:.1f}s)")
 
 

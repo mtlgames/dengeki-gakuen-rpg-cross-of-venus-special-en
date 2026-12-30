@@ -1,0 +1,27 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+guide2_body	cart	12	#181000	-	l	1	15	0
+guide2_head	FiraSansCondensed-Bold.ttf	14	#181000	-	l	0.8	14	0
+guide2_caption	FiraSansCondensed-Bold.ttf	12	#736b5a	-	c	0.8	12	0
+guide2_captionl	FiraSansCondensed-Bold.ttf	12	#736b5a	-	l	0.8	12	0
+guide2_label	FiraSansCondensed-Bold.ttf	10	#736b5a	-	l	0.75	10	0
+guide2_labelr	FiraSansCondensed-Bold.ttf	10	#736b5a	-	r	0.75	10	0
+guide2_mini	FiraSansCondensed-Bold.ttf	8	#ffffff	-	c	0.7	8	0
+guide2_minigold	FiraSansCondensed-Bold.ttf	8	#d6a531	-	c	0.7	8	0
+guide2_minidark	FiraSansCondensed-Bold.ttf	8	#181000	-	c	0.7	8	0
+guide2_dialog	FiraSansCondensed-Bold.ttf	9	#ffffff	-	l	0.75	9	0
+guide2_attr	FiraSansCondensed-Bold.ttf	10	#181000	-	c	0.75	10	0
+guide2_iconsmall	FiraSans-ExtraBold.ttf	9	#e7d67b	-	c	0.8	9	0
+guide2_icon	cart	12	#d6c66b	-	c	1	12	0
+guide2_desc	FiraSansExtraCondensed-Bold.ttf	8	#e7e7de	-	l	0.7	7	0
+guide2_desc13	FiraSansExtraCondensed-Bold.ttf	7.5	#e7e7de	-	l	0.7	6.5	0
+guide2_row	FiraSansExtraCondensed-Bold.ttf	7.5	#e7e7de	-	l	0.6	7	0
+guide2_colhead	FiraSansExtraCondensed-Bold.ttf	6	#4a3908	-	c	0.7	6	0
+guide2_deck	FiraSansExtraCondensed-Bold.ttf	7	#f7f7f7	-	c	0.6	7	0
+guide2_strip	FiraSansExtraCondensed-Bold.ttf	6	#312108	-	c	0.6	6	90
+guide2_btn	FiraSansExtraCondensed-Bold.ttf	7	#ffffff	-	c	0.7	7	0
+guide2_iconm	FiraSansExtraCondensed-Bold.ttf	12	#d6c66b	-	c	0.8	11	0
+guide2_tinyicon	FiraSansExtraCondensed-Bold.ttf	7.5	#d6c66b	-	c	0.7	7	0
+guide2_thumb	FiraSansExtraCondensed-Bold.ttf	5.5	#f7f7f7	-	c	0.55	5	0
+guide2_thumbgold	FiraSansExtraCondensed-Bold.ttf	5.5	#d6a531	-	c	0.55	5	0
+guide2_thumbdark	FiraSansExtraCondensed-Bold.ttf	5.5	#181000	-	c	0.55	5	0
+guide2_thumbrow	FiraSansExtraCondensed-Bold.ttf	4.8	#e7e7de	-	l	0.55	4	0

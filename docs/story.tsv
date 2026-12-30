@@ -1,0 +1,9494 @@
+id	event	speaker	portrait
+I00269	main		
+I00271	main		
+I00279	main		
+I00305	calcTab		
+I00306	calcTab		
+I00330	calcCreateResult		
+I00331	calcCreate		
+I00333	calcLevelUp		
+I00336	calcLevelUpResult		
+I00338	calcLevelUpResult		
+I00339	calcLevelUpResult		
+I00340	calcLevelUpResult		
+I00357	calcSelectDeck		
+I00380	_selectDispAbilityType		
+I00382	_selectDispAbilityType		
+I00383	_selectDispAbilityType		
+I00384	_selectDispAbilityType		
+I00385	_selectDispAbilityType		
+I00386	_selectDispAbilityType		
+I00387	_selectDispAbilityType		
+I00390	_selectDispAttributeFlg		
+I00391	_selectDispAttributeFlg		
+I00392	_selectDispAttributeFlg		
+I00393	_selectDispAttributeFlg		
+I00394	onYButtonPushed		
+I00395	onYButtonPushed		
+I00396	onYButtonPushed		
+I00398	onYButtonPushed		
+I00455	getCardPointStr		
+I00456	getCardPointStr		
+I00457	getCardPointStr		
+I00458	getCardPointStr		
+I00459	m_soundEffect		
+I00460	m_soundEffect		
+I00461	m_soundEffect		
+I00462	m_soundEffect		
+I00463	m_soundEffect		
+I00464	m_soundEffect		
+I00486	calcRemoveCard		
+I00487	calcRemoveCard		
+I00491	calcAddCardDebug		
+I00493	calcAddCardDebug		
+I00532	EV_1	キズナ	
+I00538	EV_1	キズナ	
+I00540	EV_1	キズナ	
+I00542	EV_1	キズナ	
+I00544	EV_1	キズナ	
+I00547	EV_1	キズナ	
+I00550	EV_1		
+I00557	EV_1	キズナ	
+I00559	EV_1	キズナ	
+I00560	EV_1	%NAME%	
+I00562	EV_1	キズナ	
+I00564	EV_1	キズナ	
+I00565	EV_1	%NAME%	
+I00615	EV_0103	浅羽	
+I00618	EV_0103	イリヤ	
+I00622	EV_0103	浅羽	
+I00624	EV_0103	イリヤ	
+I00633	EV_0105	浅羽	
+I00635	EV_0105	浅羽	
+I00638	EV_0105	浅羽	
+I00640	EV_0105	浅羽	
+I00642	EV_0105	浅羽	
+I00644	EV_0105	イリヤ	
+I00646	EV_0105	浅羽	
+I00648	EV_0105	浅羽	
+I00654	EV_0106	イリヤ	
+I00656	EV_0106	浅羽	
+I00658	EV_0106	イリヤ	
+I00660	EV_0106	イリヤ	
+I00676	CHANGE_MAP_SHELTER_B3		
+I00677	CHANGE_MAP_SHELTER_B3		
+I00678	CHANGE_MAP_SHELTER_B3		
+I00680	REVERSE_SHELTER		
+I00689	EV_OnceBattleEvent	%NAME%	emi
+I00692	EV_OnceBattleEvent	シャナ	sinken
+I00693	EV_OnceBattleEvent		
+I00694	EV_OnceBattleEvent		
+I00697	PartyTalk	%NAME%	
+I00700	PartyTalk	%NAME%	
+I00702	PartyTalk	シャナ	
+I00704	PartyTalk	シャナ	
+I00706	PartyTalk	シャナ	
+I00707	PartyTalk	%NAME%	
+I00708	PartyTalk	シャナ	
+I00709	PartyTalk	シャナ	
+I00710	PartyTalk	%NAME%	
+I00711	PartyTalk	シャナ	
+I00712	PartyTalk	%NAME%	
+I00714	PartyTalk	シャナ	
+I00715	PartyTalk	シャナ	
+I00716	PartyTalk	シャナ	
+I00717	PartyTalk	シャナ	
+I00718	PartyTalk	%NAME%	
+I00720	PartyTalk	アラストール	
+I00722	PartyTalk	シャナ	
+I00723	PartyTalk	シャナ	
+I00754	EV_0201	シズ	
+I00758	EV_0201	キノ	
+I00760	EV_0201	シズ	
+I00762	EV_0201	キノ	
+I00764	EV_0201	シズ	
+I00766	EV_0201	キノ	
+I00768	EV_0201	シズ	
+I00770	EV_0201	キノ	
+I00776	EV_0201	%NAME%	
+I00794	EV_0202	シズ	
+I00798	EV_0202	シズ	
+I00800	EV_0202	キノ	
+I00802	EV_0202	シズ	
+I00804	EV_0202	シズ	
+I00806	EV_0202	キノ	
+I00808	EV_0202	シズ	
+I00810	EV_0202	キノ	
+I00812	EV_0202	%NAME%	
+I00817	EV_0202	%NAME%	
+I00834	PartyTalk	%NAME%	
+I00837	PartyTalk	シャナ	
+I00839	PartyTalk	%NAME%	
+I00842	PartyTalk	シャナ	
+I00843	PartyTalk	%NAME%	
+I00844	PartyTalk	シャナ	
+I00845	PartyTalk	シャナ	
+I00847	PartyTalk	イリヤ	
+I00849	PartyTalk	%NAME%	
+I00851	PartyTalk	シャナ	
+I00852	PartyTalk	シャナ	
+I00854	PartyTalk	%NAME%	
+I00855	PartyTalk	シャナ	
+I00856	PartyTalk	シャナ	
+I00857	PartyTalk	シャナ	
+I00858	PartyTalk	%NAME%	
+I00859	PartyTalk	シャナ	
+I00860	PartyTalk	%NAME%	
+I00861	PartyTalk	シャナ	
+I00862	PartyTalk	シャナ	
+I00863	PartyTalk	シャナ	
+I00864	PartyTalk	シャナ	
+I00865	PartyTalk	イリヤ	
+I00866	PartyTalk	%NAME%	
+I00867	PartyTalk	イリヤ	
+I00868	PartyTalk	シャナ	
+I00869	PartyTalk	イリヤ	
+I00871	PartyTalk	%NAME%	
+I00872	PartyTalk	イリヤ	
+I00873	PartyTalk	シャナ	
+I00874	PartyTalk	シャナ	
+I00875	PartyTalk	%NAME%	
+I00876	PartyTalk	シャナ	
+I00877	PartyTalk	シャナ	
+I00879	PartyTalk	シャナ/アラストール	
+I00880	PartyTalk	シャナ	
+I00881	PartyTalk	%NAME%	
+I00882	PartyTalk	シャナ	
+I00884	PartyTalk	アラストール	
+I00885	PartyTalk	シャナ	
+I00907	EV_0301	上条	
+I00911	EV_0301	上条	
+I00913	EV_0301	インデックス	
+I00919	EV_0301	上条	
+I00921	EV_0301	上条	
+I00923	EV_0301	上条	
+I00926	EV_0301	インデックス	
+I00935	EV_0301	キノ	
+I00948	EV_0302	インデックス	
+I00950	EV_0302	インデックス	
+I00952	EV_0302	上条	
+I00954	EV_0302	上条	
+I00956	EV_0302	上条	
+I00960	EV_0303	インデックス	
+I00963	EV_0303	インデックス	
+I00983	PartyTalk	%NAME%	
+I00987	PartyTalk	シャナ	
+I00989	PartyTalk	%NAME%	
+I00993	PartyTalk	%NAME%	
+I00994	PartyTalk	キノ	
+I00996	PartyTalk	%NAME%	
+I00997	PartyTalk	キノ	
+I00998	PartyTalk	シャナ	
+I00999	PartyTalk	%NAME%	
+I01001	PartyTalk	キノ	
+I01002	PartyTalk	シャナ	
+I01003	PartyTalk	キノ	
+I01004	PartyTalk	シャナ	
+I01005	PartyTalk	%NAME%	
+I01006	PartyTalk	キノ	
+I01008	PartyTalk	%NAME%	
+I01009	PartyTalk	キノ	
+I01010	PartyTalk	キノ	
+I01011	PartyTalk	キノ	
+I01012	PartyTalk	キノ	
+I01013	PartyTalk	%NAME%	
+I01014	PartyTalk	キノ	
+I01015	PartyTalk	シャナ	
+I01016	PartyTalk	キノ	
+I01018	PartyTalk	シャナ	
+I01019	PartyTalk	シャナ	
+I01020	PartyTalk	キノ	
+I01021	PartyTalk	イリヤ	
+I01023	PartyTalk	シャナ	
+I01024	PartyTalk	%NAME%	
+I01025	PartyTalk	シャナ	
+I01026	PartyTalk	%NAME%	
+I01027	PartyTalk	シャナ	
+I01057	EV_0401	春香/裕人	
+I01062	EV_0401	春香	
+I01064	EV_0401	春香	
+I01066	EV_0401	裕人	
+I01068	EV_0401	春香	
+I01070	EV_0401	裕人	
+I01072	EV_0401	春香	
+I01091	EV_0402	裕人	
+I01093	EV_0402	春香	
+I01095	EV_0402	春香	
+I01097	EV_0402	裕人	
+I01099	EV_0402	春香	
+I01101	EV_0402	春香	
+I01103	EV_0402	裕人	
+I01105	EV_0402	春香	
+I01107	EV_0402		
+I01111	EV_0402	春香	
+I01113	EV_0402	裕人	
+I01116	EV_0402	裕人	
+I01118	EV_0402	春香	
+I01120	EV_0402	春香	
+I01143	PartyTalk	インデックス	
+I01147	PartyTalk	シャナ	
+I01149	PartyTalk	キノ	
+I01152	PartyTalk	キノ	
+I01154	PartyTalk	%NAME%	
+I01156	PartyTalk	キノ	
+I01157	PartyTalk	インデックス	
+I01158	PartyTalk	%NAME%	
+I01160	PartyTalk	シャナ	
+I01161	PartyTalk	%NAME%	
+I01163	PartyTalk	インデックス	
+I01165	PartyTalk	キノ	
+I01166	PartyTalk	シャナ	
+I01167	PartyTalk	キノ	
+I01168	PartyTalk	インデックス	
+I01169	PartyTalk	%NAME%	
+I01170	PartyTalk	シャナ	
+I01171	PartyTalk	インデックス	
+I01172	PartyTalk	インデックス	
+I01173	PartyTalk	シャナ	
+I01175	PartyTalk	インデックス	
+I01176	PartyTalk	キノ	
+I01177	PartyTalk	%NAME%	
+I01178	PartyTalk	%NAME%	
+I01179	PartyTalk	キノ	
+I01180	PartyTalk	インデックス	
+I01181	PartyTalk	%NAME%	
+I01182	PartyTalk	インデックス	
+I01184	PartyTalk	インデックス	
+I01185	PartyTalk	インデックス	
+I01186	PartyTalk	キノ	
+I01188	PartyTalk	シャナ	
+I01189	PartyTalk	インデックス	
+I01190	PartyTalk	イリヤ	
+I01192	PartyTalk	インデックス	
+I01193	PartyTalk	キノ	
+I01194	PartyTalk	%NAME%	
+I01195	PartyTalk	キノ	
+I01196	PartyTalk	キノ	
+I01197	PartyTalk	キノ	
+I01199	PartyTalk	%NAME%	
+I01201	PartyTalk	シャナ	
+I01202	PartyTalk	イリヤ	
+I01203	PartyTalk	シャナ	
+I01204	PartyTalk	シャナ	
+I01205	PartyTalk	インデックス	
+I01206	PartyTalk	シャナ	
+I01207	PartyTalk	キノ	
+I01208	PartyTalk	キノ	
+I01209	PartyTalk	インデックス	
+I01210	PartyTalk	%NAME%	
+I01211	PartyTalk	インデックス	
+I01212	PartyTalk	%NAME%	
+I01214	PartyTalk	シャナ	
+I01215	PartyTalk	イリヤ	
+I01217	PartyTalk	シャナ	
+I01241	EV_0501	サバト	
+I01245	EV_0501	ドクロ	
+I01247	EV_0501	サバト	
+I01249	EV_0501	桜	
+I01251	EV_0501	ドクロ	
+I01257	EV_0501	桜	
+I01259	EV_0501	桜	
+I01261	EV_0501	サバト	
+I01263	EV_0501	桜	
+I01265	EV_0501	サバト	
+I01267	EV_0501	桜	
+I01269	EV_0501	サバト	
+I01271	EV_0501	桜	
+I01273	EV_0501	ドクロ	
+I01275	EV_0501	ドクロ	
+I01277	EV_0501	サバト	
+I01279	EV_0501	サバト	
+I01281	EV_0501	サバト	
+I01283	EV_0501	ドクロ	
+I01297	EV_0502	桜	
+I01299	EV_0502	桜	
+I01301	EV_0502	桜	
+I01303	EV_0502	ドクロ	
+I01305	EV_0502	サバト	
+I01307	EV_0502	サバト	
+I01322	GOTO_RURUNERUGU_INSERT	%NAME%	odoroki
+I01329	PartyTalk	春香	
+I01333	PartyTalk	インデックス	
+I01335	PartyTalk	シャナ	
+I01338	PartyTalk	シャナ	
+I01339	PartyTalk	%NAME%	
+I01341	PartyTalk	キノ	
+I01343	PartyTalk	%NAME%	
+I01344	PartyTalk	キノ	
+I01347	PartyTalk	インデックス	
+I01349	PartyTalk	春香	
+I01351	PartyTalk	%NAME%	
+I01353	PartyTalk	イリヤ	
+I01355	PartyTalk	%NAME%	
+I01357	PartyTalk	イリヤ	
+I01359	PartyTalk	%NAME%	
+I01361	PartyTalk	キノ	
+I01362	PartyTalk	インデックス	
+I01364	PartyTalk	%NAME%	
+I01366	PartyTalk	キノ	
+I01368	PartyTalk	インデックス	
+I01369	PartyTalk	インデックス	
+I01370	PartyTalk	キノ	
+I01371	PartyTalk	インデックス	
+I01372	PartyTalk	春香	
+I01373	PartyTalk	春香	
+I01375	PartyTalk	シャナ	sinken
+I01376	PartyTalk	シャナ	sinken
+I01377	PartyTalk	シャナ	
+I01400	EV_0601	竜児	
+I01404	EV_0601	竜児	
+I01407	EV_0601		
+I01414	EV_0601	竜児	
+I01416	EV_0601		
+I01422	EV_0601	竜児	
+I01424	EV_0601	大河	
+I01426	EV_0601	竜児	
+I01430	EV_0601	大河	
+I01432	EV_0601	竜児	
+I01435	EV_0601	大河	
+I01450	EV_0602	竜児	
+I01452	EV_0602	竜児	
+I01454	EV_0602	大河	
+I01456	EV_0602	竜児	
+I01458	EV_0602	大河	
+I01464	EV_0602	竜児	
+I01469	EV_0603	大河	
+I01471	EV_0603	竜児	
+I01473	EV_0603	竜児	
+I01475	EV_0603	大河	
+I01477	EV_0603	大河	
+I01479	EV_0603	竜児	
+I01481	EV_0603	大河	
+I01483	EV_0603	大河	
+I01485	EV_0603	竜児	
+I01487	EV_0603	大河	
+I01489	EV_0603	大河	
+I01491	EV_0603	竜児	
+I01493	EV_0603	大河	
+I01512	PartyTalk	シャナ	
+I01516	PartyTalk	シャナ	
+I01518	PartyTalk	ドクロ	
+I01520	PartyTalk	%NAME%	
+I01522	PartyTalk	ドクロ	
+I01524	PartyTalk	%NAME%	
+I01525	PartyTalk	シャナ	
+I01526	PartyTalk	キノ	
+I01528	PartyTalk	%NAME%	
+I01530	PartyTalk	ドクロ	
+I01532	PartyTalk	キノ	
+I01533	PartyTalk	%NAME%	
+I01534	PartyTalk	ドクロ	
+I01535	PartyTalk	%NAME%	
+I01537	PartyTalk	春香	
+I01539	PartyTalk	キノ	
+I01541	PartyTalk	%NAME%	
+I01542	PartyTalk	ドクロ	
+I01543	PartyTalk	%NAME%	
+I01544	PartyTalk	インデックス	
+I01547	PartyTalk	シャナ	
+I01548	PartyTalk	ドクロ	
+I01549	PartyTalk	%NAME%	
+I01550	PartyTalk	キノ	
+I01552	PartyTalk	春香	
+I01553	PartyTalk	インデックス	
+I01554	PartyTalk	キノ	
+I01555	PartyTalk	キノ	
+I01556	PartyTalk	春香	
+I01558	PartyTalk	キノ	
+I01559	PartyTalk	シャナ	
+I01560	PartyTalk	キノ	
+I01561	PartyTalk	シャナ	
+I01562	PartyTalk	春香	
+I01563	PartyTalk	キノ	
+I01564	PartyTalk	春香	
+I01565	PartyTalk	シャナ	
+I01566	PartyTalk	%NAME%	
+I01568	PartyTalk	シャナ	
+I01596	EV_0701	佐伯	
+I01601	EV_0701	朱浬	
+I01605	EV_0701	智春	
+I01607	EV_0701	操緒	
+I01609	EV_0701	朱浬	
+I01611	EV_0701	佐伯	
+I01615	EV_0701	智春	
+I01617	EV_0701	智春	
+I01621	EV_0701	智春	
+I01623	EV_0701	操緒	
+I01625	EV_0701	智春	
+I01627	EV_0701	操緒	
+I01629	EV_0701	智春	
+I01631	EV_0701	智春	
+I01633	EV_0701	操緒	
+I01648	EV_0702	操緒	
+I01650	EV_0702	佐伯	
+I01652	EV_0702	操緒	
+I01654	EV_0702	智春	
+I01658	EV_0702	佐伯	
+I01661	EV_0702	奏	
+I01665	EV_0702	佐伯	
+I01669	EV_0702	操緒	
+I01671	EV_0702	操緒	
+I01673	EV_0702	佐伯	
+I01705	PartyTalk	大河	sinken
+I01707	PartyTalk	ドクロ	emi
+I01709	PartyTalk	%NAME%	komari
+I01711	PartyTalk	春香	odoroki
+I01713	PartyTalk	キノ	muhyoujou
+I01714	PartyTalk	大河	sinken
+I01715	PartyTalk	%NAME%	emi
+I01716	PartyTalk	大河	sinken
+I01717	PartyTalk	%NAME%	komari
+I01718	PartyTalk	インデックス	emi
+I01719	PartyTalk	キノ	muhyoujou
+I01720	PartyTalk	春香	emi
+I01721	PartyTalk	キノ	muhyoujou
+I01722	PartyTalk	春香	odoroki
+I01723	PartyTalk	%NAME%	emi
+I01725	PartyTalk	キノ	sinken
+I01726	PartyTalk	大河	sinken
+I01727	PartyTalk	%NAME%	komari
+I01728	PartyTalk	大河	emi
+I01729	PartyTalk	キノ	emi
+I01730	PartyTalk	大河	sinken
+I01731	PartyTalk	インデックス	odoroki
+I01732	PartyTalk	春香	odoroki
+I01733	PartyTalk	ドクロ	emi
+I01734	PartyTalk	%NAME%	sinken
+I01736	PartyTalk	ドクロ	ti
+I01737	PartyTalk	%NAME%	komari
+I01738	PartyTalk	ドクロ	emi
+I01739	PartyTalk	%NAME%	komari
+I01740	PartyTalk	キノ	sinken
+I01741	PartyTalk	キノ	muhyoujou
+I01742	PartyTalk	シャナ	sinken
+I01743	PartyTalk	キノ	sinken
+I01744	PartyTalk	大河	sinken
+I01745	PartyTalk	キノ	muhyoujou
+I01746	PartyTalk	%NAME%	sinken
+I01747	PartyTalk	大河	sinken
+I01749	PartyTalk	大河	ikari
+I01750	PartyTalk	シャナ	sinken
+I01772	EV_0801	悠二	
+I01776	EV_0801	悠二	
+I01778	EV_0801	シャナ	
+I01780	EV_0801	アラストール	
+I01782	EV_0801	悠二	
+I01784	EV_0801	シャナ	
+I01786	EV_0801	アラストール	
+I01790	EV_0801	悠二/シャナ	
+I01792	EV_0801	悠二	
+I01794	EV_0801	シャナ	
+I01810	EV_0802	悠二	
+I01812	EV_0802	シャナ	
+I01814	EV_0802	悠二	
+I01816	EV_0802	悠二	
+I01818	EV_0802	シャナ	
+I01820	EV_0802	シャナ	
+I01822	EV_0802	悠二	
+I01824	EV_0802	悠二	
+I01827	EV_0802	悠二	
+I01829	EV_0802	シャナ	
+I01831	EV_0802	悠二	
+I01833	EV_0802	シャナ	
+I01835	EV_0802	悠二	
+I01837	EV_0802	悠二	
+I01839	EV_0802	悠二	
+I01841	EV_0802	シャナ	
+I01843	EV_0802	悠二	
+I01847	EV_0803	悠二	
+I01870	PartyTalk	春香	
+I01874	PartyTalk	シャナ	
+I01876	PartyTalk	シャナ	
+I01877	PartyTalk	インデックス	
+I01879	PartyTalk	インデックス	
+I01880	PartyTalk	%NAME%	
+I01882	PartyTalk	インデックス	
+I01884	PartyTalk	アラストール	
+I01886	PartyTalk	インデックス	
+I01887	PartyTalk	アラストール	
+I01888	PartyTalk	操緒	
+I01890	PartyTalk	シャナ	
+I01891	PartyTalk	ドクロ	
+I01893	PartyTalk	大河	
+I01895	PartyTalk	イリヤ	
+I01897	PartyTalk	%NAME%	
+I01898	PartyTalk	シャナ	
+I01899	PartyTalk	%NAME%	
+I01901	PartyTalk	キノ	
+I01903	PartyTalk	インデックス	
+I01904	PartyTalk	%NAME%	
+I01906	PartyTalk	大河	
+I01908	PartyTalk	イリヤ	
+I01910	PartyTalk	キノ	
+I01912	PartyTalk	キノ	
+I01913	PartyTalk	キノ	
+I01914	PartyTalk	インデックス	
+I01915	PartyTalk	春香	
+I01917	PartyTalk	シャナ	
+I01918	PartyTalk	キノ	
+I01919	PartyTalk	大河	
+I01920	PartyTalk	シャナ	
+I01921	PartyTalk	キノ	
+I01922	PartyTalk	シャナ	
+I01923	PartyTalk	操緒	
+I01924	PartyTalk	大河	
+I01926	PartyTalk	シャナ	
+I01928	PartyTalk	キノ	sinken
+I01930	PartyTalk	シャナ	
+I01931	PartyTalk	インデックス	
+I01932	PartyTalk	シャナ	
+I01933	PartyTalk	%NAME%	
+I01934	PartyTalk	インデックス	
+I01936	PartyTalk	キノ	
+I01961	EV_0901	榎本	
+I01965	EV_0901	浅羽	
+I01967	EV_0901	浅羽	
+I01969	EV_0901	榎本	
+I01973	EV_0901	榎本	
+I01975	EV_0901	榎本	
+I01977	EV_0901	浅羽	
+I01979	EV_0901	榎本	
+I01981	EV_0901	榎本	
+I01983	EV_0901	榎本	
+I01985	EV_0901	榎本	
+I01987	EV_0901	榎本	
+I01989	EV_0901	榎本	
+I01991	EV_0901	榎本	
+I01993	EV_0901	榎本	
+I01995	EV_0901	榎本	
+I01997	EV_0901	榎本	
+I02013	EV_0902	榎本	
+I02015	EV_0902	浅羽	
+I02017	EV_0902	榎本	
+I02019	EV_0902	榎本	
+I02021	EV_0902	榎本	
+I02023	EV_0902	榎本	
+I02026	EV_0902	榎本	
+I02028	EV_0902	榎本	
+I02030	EV_0902	榎本	
+I02032	EV_0902	榎本	
+I02034	EV_0902	榎本	
+I02036	EV_0902	榎本	
+I02038	EV_0902	榎本	
+I02058	PartyTalk	インデックス	odoroki
+I02060	PartyTalk	イリヤ	kintyo
+I02062	PartyTalk	春香	warai
+I02063	PartyTalk	インデックス	odoroki
+I02064	PartyTalk	インデックス	odoroki
+I02066	PartyTalk	操緒	emi
+I02068	PartyTalk	シャナ	sinken
+I02069	PartyTalk	%NAME%	emi
+I02070	PartyTalk	春香	emi
+I02071	PartyTalk	操緒	emi
+I02072	PartyTalk	大河	emi
+I02074	PartyTalk	キノ	muhyoujou
+I02075	PartyTalk	キノ	muhyoujou
+I02076	PartyTalk	ドクロ	emi
+I02077	PartyTalk	操緒	emi
+I02078	PartyTalk	ドクロ	emi
+I02079	PartyTalk	ドクロ	emi
+I02081	PartyTalk	%NAME%	komari
+I02082	PartyTalk	ドクロ	emi
+I02083	PartyTalk	ドクロ	emi
+I02084	PartyTalk	操緒	emi
+I02085	PartyTalk	シャナ	sinken
+I02086	PartyTalk	春香	emi
+I02087	PartyTalk	%NAME%	emi
+I02088	PartyTalk	キノ	muhyoujou
+I02089	PartyTalk	シャナ	sinken
+I02090	PartyTalk	シャナ	emi
+I02091	PartyTalk	キノ	emi
+I02092	PartyTalk	シャナ	sinken
+I02094	PartyTalk	%NAME%	tukkomi
+I02095	PartyTalk	シャナ	sinken
+I02096	PartyTalk	シャナ	sinken
+I02097	PartyTalk	操緒	emi
+I02098	PartyTalk	インデックス	emi
+I02099	PartyTalk	キノ	muhyoujou
+I02100	PartyTalk	キノ	muhyoujou
+I02101	PartyTalk	操緒	emi
+I02102	PartyTalk	インデックス	emi
+I02103	PartyTalk	%NAME%	emi
+I02105	PartyTalk	インデックス	ikari
+I02106	PartyTalk	シャナ	sinken
+I02107	PartyTalk	%NAME%	emi
+I02108	PartyTalk	インデックス	odoroki
+I02110	PartyTalk	シャナ	rsinken
+I02111	PartyTalk	シャナ	rsinken
+I02112	PartyTalk	操緒	sinken
+I02113	PartyTalk	春香	odoroki
+I02114	PartyTalk	大河	sinken
+I02115	PartyTalk	%NAME%	komari
+I02116	PartyTalk	大河	sinken
+I02141	EV_1001	ステイル	
+I02145	EV_1001	ステイル	
+I02147	EV_1001	ステイル	
+I02149	EV_1001	ステイル	
+I02151	EV_1001	ステイル	
+I02153	EV_1001	ステイル	
+I02161	EV_1001	ステイル	
+I02168	EV_1001	ステイル	
+I02170	EV_1001	ステイル	
+I02172	EV_1001	ステイル	
+I02174	EV_1001	上条	
+I02178	EV_1001	ステイル	
+I02197	EV_1002	上条	
+I02199	EV_1002	上条	
+I02201	EV_1002	上条	
+I02204	EV_1002	ステイル	
+I02206	EV_1002	ステイル	
+I02209	EV_1002	ステイル	
+I02213	EV_1002	ステイル	
+I02221	PartyTalk	%NAME%	sinken
+I02222	PartyTalk	シャナ	sinken
+I02223	PartyTalk	キノ	sinken
+I02225	PartyTalk	シャナ	sinken
+I02227	PartyTalk	大河	sinken
+I02229	PartyTalk	キノ	muhyoujou
+I02231	PartyTalk	イリヤ	kintyo
+I02233	PartyTalk	ドクロ	ikari
+I02235	PartyTalk	%NAME%	tukkomi
+I02237	PartyTalk	インデックス	odoroki
+I02238	PartyTalk	キノ	sinken
+I02240	PartyTalk	ドクロ	emi
+I02242	PartyTalk	%NAME%	komari
+I02243	PartyTalk	インデックス	odoroki
+I02244	PartyTalk	大河	ikari
+I02245	PartyTalk	キノ	muhyoujou
+I02246	PartyTalk	インデックス	ikari
+I02247	PartyTalk	%NAME%	komari
+I02248	PartyTalk	シャナ	sinken
+I02249	PartyTalk	シャナ	sinken
+I02250	PartyTalk	キノ	sinken
+I02251	PartyTalk	春香	odoroki
+I02252	PartyTalk	インデックス	emi
+I02253	PartyTalk	大河	sinken
+I02254	PartyTalk	キノ	sinken
+I02255	PartyTalk	春香	emi
+I02257	PartyTalk	シャナ	rsinken
+I02258	PartyTalk	シャナ	rsinken
+I02259	PartyTalk	インデックス	emi
+I02260	PartyTalk	操緒	emi
+I02262	PartyTalk	春香	mekira
+I02263	PartyTalk	ドクロ	emi
+I02264	PartyTalk	%NAME%	tukkomi
+I02265	PartyTalk	シャナ	rsinken
+I02266	PartyTalk	インデックス	emi
+I02267	PartyTalk	%NAME%	emi
+I02268	PartyTalk	春香	mekira
+I02269	PartyTalk	キノ	emi
+I02270	PartyTalk	操緒	emi
+I02295	EV_1101	太った男	
+I02299	EV_1101	旅の男	
+I02301	EV_1101	町の有力者	
+I02303	EV_1101	町の有力者	
+I02305	EV_1101	町の有力者	
+I02307	EV_1101	旅の男	
+I02309	EV_1101	町の有力者	
+I02311	EV_1101	町の有力者	
+I02313	EV_1101	旅の男	
+I02321	EV_1101	旅の男	
+I02323	EV_1101	旅の男	
+I02337	EV_1102	女の子	
+I02339	EV_1102	旅の男	
+I02341	EV_1102	旅の男	
+I02343	EV_1102	旅の男	
+I02346	EV_1102	旅の男	
+I02348	EV_1102	町の有力者	
+I02350	EV_1102	旅の男	
+I02352	EV_1102	町の有力者	
+I02354	EV_1102	町の有力者	
+I02356	EV_1102	町の有力者	
+I02358	EV_1102	町の有力者	
+I02360	EV_1102	キノの父	
+I02362	EV_1102	町の有力者	
+I02373	EV_1102	旅の男	
+I02375	EV_1102	キノの父	
+I02377	EV_1102	キノの父	
+I02379	EV_1102	キノの父	
+I02433	PartyTalk	大河	sinken
+I02436	PartyTalk	インデックス	odoroki
+I02438	PartyTalk	操緒	emi
+I02440	PartyTalk	春香	emi
+I02441	PartyTalk	操緒	emi
+I02443	PartyTalk	%NAME%	komari
+I02444	PartyTalk	シャナ	sinken
+I02446	PartyTalk	キノ	muhyoujou
+I02448	PartyTalk	シャナ	sinken
+I02449	PartyTalk	キノ	emi
+I02450	PartyTalk	シャナ	sinken
+I02451	PartyTalk	キノ	muhyoujou
+I02452	PartyTalk	インデックス	emi
+I02454	PartyTalk	ドクロ	ti
+I02456	PartyTalk	%NAME%	tukkomi
+I02457	PartyTalk	キノ	muhyoujou
+I02458	PartyTalk	インデックス	emi
+I02459	PartyTalk	春香	emi
+I02460	PartyTalk	%NAME%	emi
+I02461	PartyTalk	操緒	emi
+I02462	PartyTalk	春香	emi
+I02463	PartyTalk	春香	emi
+I02464	PartyTalk	インデックス	odoroki
+I02466	PartyTalk	大河	ikari
+I02467	PartyTalk	ドクロ	ikari
+I02468	PartyTalk	%NAME%	tukkomi
+I02469	PartyTalk	キノ	muhyoujou
+I02470	PartyTalk	%NAME%	emi
+I02471	PartyTalk	春香	emi
+I02472	PartyTalk	イリヤ	emi
+I02473	PartyTalk	インデックス	emi
+I02478	PartyTalk	%NAME%	emi
+I02479	PartyTalk	シャナ	sinken
+I02480	PartyTalk	シャナ	sinken
+I02482	PartyTalk	シャナ	sinken
+I02483	PartyTalk	大河	sinken
+I02484	PartyTalk	ドクロ	emi
+I02485	PartyTalk	%NAME%	tukkomi
+I02487	PartyTalk	シャナ	rsinken
+I02488	PartyTalk	%NAME%	sinken
+I02489	PartyTalk	イリヤ	sinken
+I02490	PartyTalk	シャナ	rsinken
+I02491	PartyTalk	シャナ	rsinken
+I02513	EV_1201	悠二	
+I02517	EV_1201	アラストール	
+I02519	EV_1201	悠二	
+I02521	EV_1201	アラストール	
+I02523	EV_1201	悠二	
+I02539	EV_1202	アラストール	
+I02541	EV_1202	アラストール	
+I02543	EV_1202	アラストール	
+I02545	EV_1202	シャナ	
+I02547	EV_1202	アラストール	
+I02549	EV_1202	シャナ	
+I02551	EV_1202	アラストール	
+I02553	EV_1202	シャナ	
+I02563	EV_1202	アラストール/悠二/シャナ	
+I02568	EV_1202	悠二	
+I02570	EV_1202	シャナ	
+I02592	PartyTalk	シャナ	sinken
+I02593	PartyTalk	キノ	sinken
+I02595	PartyTalk	大河	sinken
+I02597	PartyTalk	キノ	muhyoujou
+I02599	PartyTalk	%NAME%	komari
+I02600	PartyTalk	シャナ	sinken
+I02602	PartyTalk	操緒	emi
+I02603	PartyTalk	インデックス	emi
+I02604	PartyTalk	操緒	emi
+I02606	PartyTalk	シャナ	sinken
+I02607	PartyTalk	シャナ	sinken
+I02608	PartyTalk	シャナ	sinken
+I02609	PartyTalk	シャナ	sinken
+I02610	PartyTalk	シャナ	sinken
+I02611	PartyTalk	シャナ	sinken
+I02612	PartyTalk	シャナ	sinken
+I02613	PartyTalk	シャナ	sinken
+I02615	PartyTalk	大河	musi
+I02617	PartyTalk	インデックス	odoroki
+I02618	PartyTalk	操緒	sinken
+I02619	PartyTalk	キノ	muhyoujou
+I02620	PartyTalk	%NAME%	emi
+I02621	PartyTalk	インデックス	emi
+I02623	PartyTalk	インデックス	ikari
+I02624	PartyTalk	%NAME%	komari
+I02625	PartyTalk	インデックス	emi
+I02657	EV_1301	上条	
+I02661	EV_1301	上条	
+I02663	EV_1301	神裂	
+I02665	EV_1301	神裂	
+I02667	EV_1301	神裂	
+I02669	EV_1301	神裂	
+I02671	EV_1301	神裂	
+I02673	EV_1301	神裂	
+I02675	EV_1301	神裂	
+I02677	EV_1301	神裂	
+I02679	EV_1301	神裂	
+I02695	EV_1302	上条	
+I02697	EV_1302	上条	
+I02699	EV_1302	上条	
+I02701	EV_1302	上条	
+I02703	EV_1302	神裂	
+I02707	EV_1302	神裂	
+I02709	EV_1302	神裂	
+I02711	EV_1302	神裂	
+I02713	EV_1302	神裂	
+I02715	EV_1302	神裂	
+I02717	EV_1302	神裂	
+I02731	PartyTalk	大河	
+I02735	PartyTalk	イリヤ	
+I02737	PartyTalk	シャナ	
+I02740	PartyTalk	シャナ	
+I02741	PartyTalk	%NAME%	
+I02743	PartyTalk	キノ	
+I02745	PartyTalk	シャナ	
+I02746	PartyTalk	キノ	
+I02747	PartyTalk	キノ	
+I02748	PartyTalk	春香	
+I02750	PartyTalk	春香	
+I02752	PartyTalk	シャナ	
+I02753	PartyTalk	大河	
+I02754	PartyTalk	インデックス	
+I02756	PartyTalk	シャナ	
+I02757	PartyTalk	インデックス	
+I02758	PartyTalk	インデックス	
+I02762	PartyTalk	操緒	
+I02764	PartyTalk	キノ	
+I02765	PartyTalk	シャナ	
+I02766	PartyTalk	シャナ	
+I02767	PartyTalk	春香	
+I02769	PartyTalk	操緒	
+I02770	PartyTalk	インデックス	
+I02771	PartyTalk	春香	
+I02773	PartyTalk	春香	
+I02774	PartyTalk	春香	
+I02775	PartyTalk	春香	
+I02776	PartyTalk	シャナ	
+I02777	PartyTalk	キノ	
+I02779	PartyTalk	%NAME%	
+I02781	PartyTalk	インデックス	
+I02783	PartyTalk	インデックス	
+I02784	PartyTalk	キノ	
+I02785	PartyTalk	ドクロ	
+I02787	PartyTalk	ドクロ	
+I02789	PartyTalk	%NAME%	
+I02790	PartyTalk	シャナ	
+I02791	PartyTalk	インデックス	
+I02814	EV_1401	裕人	
+I02818	EV_1401	春香/裕人	
+I02820	EV_1401	裕人	
+I02822	EV_1401	春香	
+I02824	EV_1401	裕人	
+I02830	EV_1401	裕人	
+I02833	EV_1401	裕人	
+I02835	EV_1401	春香	
+I02837	EV_1401	裕人	
+I02839	EV_1401	春香	
+I02841	EV_1401	裕人	
+I02843	EV_1401	裕人	
+I02846	EV_1401	春香	
+I02848	EV_1401	裕人	
+I02867	EV_1402	春香	
+I02869	EV_1402	春香	
+I02872	EV_1402	裕人	
+I02874	EV_1402	春香	
+I02876	EV_1402	裕人	
+I02878	EV_1402	春香	
+I02880	EV_1402	春香	
+I02882	EV_1402	裕人	
+I02884	EV_1402	春香	
+I02886	EV_1402	裕人	
+I02888	EV_1402	春香	
+I02890	EV_1402	裕人	
+I02892	EV_1402	春香	
+I02894	EV_1402	裕人	
+I02896	EV_1402	春香	
+I02898	EV_1402	裕人	
+I02900	EV_1402	春香	
+I02902	EV_1402	裕人	
+I02918	PartyTalk	春香	odoroki
+I02920	PartyTalk	%NAME%	komari
+I02922	PartyTalk	シャナ	sinken
+I02923	PartyTalk	シャナ	sinken
+I02925	PartyTalk	%NAME%	odoroki
+I02927	PartyTalk	操緒	emi
+I02929	PartyTalk	キノ	muhyoujou
+I02930	PartyTalk	春香	emi
+I02931	PartyTalk	操緒	emi
+I02933	PartyTalk	ドクロ	warai
+I02934	PartyTalk	操緒	emi
+I02935	PartyTalk	イリヤ	emi
+I02936	PartyTalk	インデックス	odoroki
+I02937	PartyTalk	キノ	emi
+I02938	PartyTalk	春香	emi
+I02939	PartyTalk	%NAME%	odoroki
+I02941	PartyTalk	イリヤ	kintyo
+I02942	PartyTalk	キノ	muhyoujou
+I02943	PartyTalk	ドクロ	emi
+I02945	PartyTalk	春香	mekira
+I02946	PartyTalk	春香	mekira
+I02947	PartyTalk	%NAME%	komari
+I02948	PartyTalk	春香	mekira
+I02949	PartyTalk	シャナ	emi
+I02950	PartyTalk	操緒	emi
+I02952	PartyTalk	春香	tere
+I02953	PartyTalk	操緒	emi
+I02954	PartyTalk	インデックス	warai
+I02955	PartyTalk	%NAME%	komari
+I02956	PartyTalk	インデックス	odoroki
+I02957	PartyTalk	大河	emi
+I02958	PartyTalk	春香	odoroki
+I02959	PartyTalk	%NAME%	komari
+I02960	PartyTalk	春香	odoroki
+I02961	PartyTalk	大河	sinken
+I02962	PartyTalk	キノ	emi
+I02963	PartyTalk	インデックス	odoroki
+I02964	PartyTalk	キノ	emi
+I02965	PartyTalk	インデックス	emi
+I02966	PartyTalk	操緒	emi
+I02967	PartyTalk	ドクロ	warai
+I02968	PartyTalk	キノ	muhyoujou
+I02969	PartyTalk	操緒	emi
+I02970	PartyTalk	春香	emi
+I02971	PartyTalk	操緒	emi
+I02972	PartyTalk	春香	tere
+I02973	PartyTalk	春香	emi
+I02974	PartyTalk	%NAME%	emi
+I02975	PartyTalk	大河	sinken
+I02976	PartyTalk	%NAME%	komari
+I02977	PartyTalk	インデックス	odoroki
+I02978	PartyTalk	イリヤ	kintyo
+I02980	PartyTalk	操緒	sinken
+I02981	PartyTalk	操緒	emi
+I02982	PartyTalk	大河	kintyo
+I02983	PartyTalk	春香	tere
+I02984	PartyTalk	イリヤ	tere
+I02985	PartyTalk	%NAME%	emi
+I02986	PartyTalk	春香	emi
+I02987	PartyTalk	春香	emi
+I02989	PartyTalk	キノ	sinken
+I02990	PartyTalk	操緒	sinken
+I02991	PartyTalk	シャナ	sinken
+I02992	PartyTalk	ドクロ	warai
+I02993	PartyTalk	ドクロ	emi
+I02994	PartyTalk	春香	odoroki
+I02995	PartyTalk	春香	odoroki
+I02996	PartyTalk	%NAME%	komari
+I02997	PartyTalk	インデックス	emi
+I02998	PartyTalk	キノ	sinken
+I02999	PartyTalk	大河	sinken
+I03000	PartyTalk	シャナ	sinken
+I03001	PartyTalk	シャナ	sinken
+I03024	EV_1501	フリアグネ	
+I03028	EV_1501	フリアグネ	
+I03037	EV_1501	フリアグネ	
+I03040	EV_1501	フリアグネ	
+I03043	EV_1501	フリアグネ	
+I03045	EV_1501	フリアグネ	
+I03047	EV_1501	マリアンヌ	
+I03049	EV_1501	フリアグネ	
+I03051	EV_1501	悠二	
+I03071	EV_1502	マリアンヌ	
+I03073	EV_1502	フリアグネ	
+I03078	EV_1502	シャナ	
+I03080	EV_1502	フリアグネ	
+I03082	EV_1502	フリアグネ	
+I03084	EV_1502	フリアグネ	
+I03086	EV_1502	フリアグネ	
+I03088	EV_1502	フリアグネ	
+I03090	EV_1502	フリアグネ	
+I03092	EV_1502	シャナ	
+I03108	EV16_01		
+I03144	PartyTalk	操緒	emi
+I03146	PartyTalk	インデックス	odoroki
+I03147	PartyTalk	大河	emi
+I03149	PartyTalk	キノ	sinken
+I03151	PartyTalk	ドクロ	warai
+I03153	PartyTalk	%NAME%	komari
+I03155	PartyTalk	キノ	gun
+I03157	PartyTalk	%NAME%	odoroki
+I03158	PartyTalk	大河	sinken
+I03159	PartyTalk	%NAME%	komari
+I03160	PartyTalk	キノ	gun
+I03161	PartyTalk	%NAME%	emi
+I03162	PartyTalk	キノ	emi
+I03163	PartyTalk	%NAME%	komari
+I03165	PartyTalk	%NAME%	tukkomi
+I03166	PartyTalk	%NAME%	komari
+I03167	PartyTalk	操緒	emi
+I03168	PartyTalk	操緒	sinken
+I03169	PartyTalk	操緒	sinken
+I03170	PartyTalk	%NAME%	komari
+I03171	PartyTalk	操緒	sinken
+I03172	PartyTalk	シャナ	sinken
+I03173	PartyTalk	操緒	sinken
+I03174	PartyTalk	春香	odoroki
+I03175	PartyTalk	操緒	emi
+I03176	PartyTalk	シャナ	sinken
+I03177	PartyTalk	操緒	emi
+I03178	PartyTalk	春香	emi
+I03179	PartyTalk	操緒	emi
+I03180	PartyTalk	ドクロ	emi
+I03181	PartyTalk	キノ	sinken
+I03182	PartyTalk	シャナ	sinken
+I03183	PartyTalk	シャナ	sinken
+I03184	PartyTalk	シャナ	sinken
+I03185	PartyTalk	ドクロ	emi
+I03186	PartyTalk	%NAME%	komari
+I03188	PartyTalk	キノ	muhyoujou
+I03189	PartyTalk	シャナ	sinken
+I03190	PartyTalk	キノ	muhyoujou
+I03191	PartyTalk	大河	sinken
+I03192	PartyTalk	シャナ	sinken
+I03193	PartyTalk	シャナ	sinken
+I03195	PartyTalk	インデックス	odoroki
+I03196	PartyTalk	大河	sinken
+I03197	PartyTalk	シャナ	sinken
+I03198	PartyTalk	シャナ	sinken
+I03199	PartyTalk	インデックス	odoroki
+I03200	PartyTalk	シャナ	emi
+I03201	PartyTalk	キノ	emi
+I03202	PartyTalk	インデックス	odoroki
+I03203	PartyTalk	%NAME%	emi
+I03204	PartyTalk	インデックス	emi
+I03258	ENDING	シャナ	
+I03264	ENDING	シャナ	
+I03266	ENDING	シャナ	
+I03268	ENDING	シャナ	
+I03270	ENDING	シャナ	
+I03273	ENDING		
+I03275	ENDING		
+I03276	ENDING		
+I03277	ENDING		
+I03281	ENDING		
+I03283	ENDING		
+I03285	ENDING		
+I03294	ENDING_FIN		
+I03301	ENDING_FIN		
+I03309	PartyTalk	春香	odoroki
+I03311	PartyTalk	キノ	sinken
+I03312	PartyTalk	大河	sinken
+I03313	PartyTalk	春香	odoroki
+I03315	PartyTalk	%NAME%	emi
+I03316	PartyTalk	シャナ	sinken
+I03317	PartyTalk	インデックス	odoroki
+I03318	PartyTalk	イリヤ	sinken
+I03319	PartyTalk	キノ	sinken
+I03320	PartyTalk	キノ	sinken
+I03321	PartyTalk	キノ	sinken
+I03322	PartyTalk	インデックス	odoroki
+I03323	PartyTalk	シャナ	sinken
+I03324	PartyTalk	%NAME%	sinken
+I03325	PartyTalk	春香	odoroki
+I03326	PartyTalk	春香	odoroki
+I03327	PartyTalk	ドクロ	emi
+I03328	PartyTalk	大河	sinken
+I03329	PartyTalk	%NAME%	sinken
+I03331	PartyTalk	大河	sinken
+I03332	PartyTalk	%NAME%	sinken
+I03333	PartyTalk	大河	sinken
+I03334	PartyTalk	操緒	sinken
+I03335	PartyTalk	%NAME%	sinken
+I03336	PartyTalk	操緒	sinken
+I03337	PartyTalk	キノ	sinken
+I03338	PartyTalk	シャナ	sinken
+I03339	PartyTalk	%NAME%	sinken
+I03340	PartyTalk	%NAME%	sinken
+I03341	PartyTalk	イリヤ	sinken
+I03342	PartyTalk	キノ	sinken
+I03343	PartyTalk	操緒	sinken
+I03344	PartyTalk	キノ	emi
+I03345	PartyTalk	インデックス	odoroki
+I03346	PartyTalk	%NAME%	sinken
+I03347	PartyTalk	インデックス	odoroki
+I03349	PartyTalk	インデックス	emi
+I03350	PartyTalk	キノ	sinken
+I03351	PartyTalk	春香	emi
+I03352	PartyTalk	春香	emi
+I03353	PartyTalk	大河	sinken
+I03354	PartyTalk	ドクロ	emi
+I03355	PartyTalk	大河	sinken
+I03356	PartyTalk	操緒	sinken
+I03357	PartyTalk	インデックス	odoroki
+I03358	PartyTalk	大河	sinken
+I03359	PartyTalk	操緒	emi
+I03360	PartyTalk	シャナ	sinken
+I03361	PartyTalk	%NAME%	sinken
+I03363	PartyTalk	キノ	muhyoujou
+I03364	PartyTalk	シャナ	sinken
+I03366	PartyTalk	イリヤ	kintyo
+I03367	PartyTalk	操緒	sinken
+I03368	PartyTalk	インデックス	odoroki
+I03369	PartyTalk	キノ	muhyoujou
+I03370	PartyTalk	キノ	muhyoujou
+I03371	PartyTalk	操緒	sinken
+I03372	PartyTalk	大河	sinken
+I03373	PartyTalk	大河	sinken
+I03374	PartyTalk	春香	odoroki
+I03375	PartyTalk	シャナ	sinken
+I03376	PartyTalk	シャナ	sinken
+I03377	PartyTalk	大河	sinken
+I03378	PartyTalk	キノ	muhyoujou
+I03379	PartyTalk	操緒	sinken
+I03380	PartyTalk	キノ	muhyoujou
+I03381	PartyTalk	%NAME%	sinken
+I03382	PartyTalk	%NAME%	sinken
+I03383	PartyTalk	操緒	sinken
+I03384	PartyTalk	キノ	sinken
+I03385	PartyTalk	%NAME%	sinken
+I03386	PartyTalk	シャナ	sinken
+I03387	PartyTalk	イリヤ	sinken
+I03388	PartyTalk	キノ	sinken
+I03389	PartyTalk	インデックス	odoroki
+I03390	PartyTalk	春香	emi
+I03391	PartyTalk	ドクロ	emi
+I03393	PartyTalk	大河	musi
+I03394	PartyTalk	操緒	sinken
+I03395	PartyTalk	シャナ	sinken
+I03424	EV_OP_BK	セラードの執事	
+I03427	EV_OP_BK	セラードの執事	
+I03428	EV_OP_BK	セラード	
+I03429	EV_OP_BK	エニス/ようこ	
+I03430	EV_OP_BK	セラード	
+I03431	EV_OP_BK	セラード	
+I03432	EV_OP_BK	エニス	
+I03441	PartyTalk	%NAME%	
+I03445	PartyTalk	シャナ	
+I03447	PartyTalk	イリヤ	
+I03449	PartyTalk	シャナ	
+I03450	PartyTalk	%NAME%	
+I03451	PartyTalk	シャナ	
+I03452	PartyTalk	シャナ	
+I03453	PartyTalk	シャナ	
+I03454	PartyTalk	キノ	
+I03456	PartyTalk	シャナ	
+I03457	PartyTalk	春香/エニス	
+I03459	PartyTalk	操緒	
+I03461	PartyTalk	操緒	
+I03463	PartyTalk	インデックス	
+I03465	PartyTalk	シャナ	
+I03466	PartyTalk	シャナ	
+I03467	PartyTalk	シャナ	
+I03468	PartyTalk	春香	
+I03469	PartyTalk	シャナ	
+I03470	PartyTalk	ドクロ	
+I03472	PartyTalk	シャナ	
+I03473	PartyTalk	ドクロ	
+I03475	PartyTalk	%NAME%	
+I03485	SCENE_REQ_HOR0	ホロ	
+I03486	SCENE_REQ_HOR0	ロレンス	
+I03487	SCENE_REQ_HOR0	ホロ	
+I03488	SCENE_REQ_HOR0	ホロ	
+I03489	SCENE_REQ_HOR0	ロレンス	
+I03490	SCENE_REQ_HOR0	ホロ	
+I03491	SCENE_REQ_HOR0	ロレンス	
+I03492	SCENE_REQ_HOR0	ホロ	
+I03493	SCENE_REQ_HOR0	ロレンス	
+I03494	SCENE_REQ_HOR0	ホロ	
+I03495	SCENE_REQ_HOR0	ホロ	
+I03497	SCENE_REQ_FIR0	フィーロ	
+I03498	SCENE_REQ_FIR0	マイザー	
+I03499	SCENE_REQ_FIR0	フィーロ	
+I03500	SCENE_REQ_FIR0	マイザー	
+I03502	SCENE_REQ_FIR0	エニス	
+I03503	SCENE_REQ_FIR0	フィーロ	
+I03504	SCENE_REQ_FIR0	フィーロ	
+I03505	SCENE_REQ_FIR0	エニス	
+I03508	SCENE_REQ_YOU0	川平啓太	
+I03509	SCENE_REQ_YOU0	川平啓太	
+I03510	SCENE_REQ_YOU0	川平啓太	
+I03511	SCENE_REQ_YOU0	川平啓太	
+I03512	SCENE_REQ_YOU0	川平啓太	
+I03513	SCENE_REQ_YOU0	ようこ	
+I03514	SCENE_REQ_YOU0	川平啓太	
+I03515	SCENE_REQ_YOU0	川平啓太	
+I03516	SCENE_REQ_YOU0	川平啓太	
+I03517	SCENE_REQ_YOU0	川平啓太	
+I03518	SCENE_REQ_YOU0	ようこ	
+I03519	SCENE_REQ_YOU0	川平啓太	
+I03573	menuInit		
+I03575	menuInit		
+I03636	updateMenu		
+I03638	updateMenu		
+I03639	updateMenu		
+I03640	updateMenu		
+I03641	updateMenu		
+I03642	updateMenu		
+I03643	updateMenu		
+I03644	updateMenu		
+I03645	updateMenu		
+I03646	updateMenu		
+I03647	updateMenu		
+I03648	updateMenu		
+I03649	updateMenu		
+I03650	updateMenu		
+I03651	updateMenu		
+I03652	updateMenu		
+I03653	updateMenu		
+I03654	updateMenu		
+I03655	updateMenu		
+I03656	updateMenu		
+I03657	updateMenu		
+I03658	updateMenu		
+I03659	updateMenu		
+I03660	updateMenu		
+I03661	updateMenu		
+I03662	updateMenu		
+I03663	updateMenu		
+I03664	updateMenu		
+I03665	updateMenu		
+I03666	updateMenu		
+I03667	updateMenu		
+I03668	updateMenu		
+I03669	updateMenu		
+I03670	updateMenu		
+I03671	updateMenu		
+I03685	main		
+I03687	main		
+I03701	updateMenu		
+I03703	updateMenu		
+I03704	updateMenu		
+I03705	updateMenu		
+I03706	updateMenu		
+I03707	updateMenu		
+I03708	updateMenu		
+I03709	updateMenu		
+I03710	updateMenu		
+I03711	updateMenu		
+I03712	updateMenu		
+I03713	updateMenu		
+I03714	updateMenu		
+I03715	updateMenu		
+I03716	updateMenu		
+I03717	updateMenu		
+I03718	updateMenu		
+I03719	updateMenu		
+I03720	updateMenu		
+I03721	updateMenu		
+I03722	updateMenu		
+I03723	updateMenu		
+I03724	updateMenu		
+I03725	updateMenu		
+I03726	updateMenu		
+I03745	main		
+I03747	main		
+I03749	main		
+I03750	main		
+I03752	main		
+I03780	main		
+I03782	main		
+I03784	main		
+I03785	main		
+I03787	main		
+I03813	main		
+I03815	main		
+I03888	updateMenu		
+I03889	updateMenu		
+I03891	updateMenu		
+I03892	updateMenu		
+I03893	updateMenu		
+I03894	updateMenu		
+I03895	updateMenu		
+I03896	updateMenu		
+I03897	updateMenu		
+I03898	updateMenu		
+I03899	updateMenu		
+I03900	updateMenu		
+I03901	updateMenu		
+I03902	updateMenu		
+I03903	updateMenu		
+I03904	updateMenu		
+I03905	updateMenu		
+I03906	updateMenu		
+I03907	updateMenu		
+I03908	updateMenu		
+I03909	updateMenu		
+I03910	updateMenu		
+I03911	updateMenu		
+I03912	updateMenu		
+I03913	updateMenu		
+I03914	updateMenu		
+I03915	updateMenu		
+I03916	updateMenu		
+I03917	updateMenu		
+I03918	updateMenu		
+I03919	updateMenu		
+I03920	updateMenu		
+I03921	updateMenu		
+I03922	updateMenu		
+I03923	updateMenu		
+I03924	updateMenu		
+I03925	updateMenu		
+I03926	updateMenu		
+I03927	updateMenu		
+I03928	updateMenu		
+I03929	updateMenu		
+I03930	updateMenu		
+I03931	updateMenu		
+I03932	updateMenu		
+I03933	updateMenu		
+I03934	updateMenu		
+I03935	updateMenu		
+I03936	updateMenu		
+I03937	updateMenu		
+I03938	updateMenu		
+I03939	updateMenu		
+I03940	updateMenu		
+I03941	updateMenu		
+I03942	updateMenu		
+I03943	updateMenu		
+I03944	updateMenu		
+I03945	updateMenu		
+I03946	updateMenu		
+I03947	updateMenu		
+I03948	updateMenu		
+I03949	updateMenu		
+I03950	updateMenu		
+I03951	updateMenu		
+I03952	updateMenu		
+I03953	updateMenu		
+I03954	updateMenu		
+I03955	updateMenu		
+I03956	updateMenu		
+I03957	updateMenu		
+I03958	updateMenu		
+I03959	updateMenu		
+I03960	updateMenu		
+I03961	updateMenu		
+I03962	updateMenu		
+I03963	updateMenu		
+I03964	updateMenu		
+I03965	updateMenu		
+I03966	updateMenu		
+I03967	updateMenu		
+I03968	updateMenu		
+I03969	updateMenu		
+I03970	updateMenu		
+I03971	updateMenu		
+I03972	updateMenu		
+I03973	updateMenu		
+I03974	updateMenu		
+I03975	updateMenu		
+I03976	updateMenu		
+I03977	updateMenu		
+I03978	updateMenu		
+I03979	updateMenu		
+I03980	updateMenu		
+I03981	updateMenu		
+I03982	updateMenu		
+I03983	updateMenu		
+I03984	updateMenu		
+I03985	updateMenu		
+I03986	updateMenu		
+I03987	updateMenu		
+I03988	updateMenu		
+I03989	updateMenu		
+I03990	updateMenu		
+I03991	updateMenu		
+I03992	updateMenu		
+I03993	updateMenu		
+I03994	updateMenu		
+I03995	updateMenu		
+I03996	updateMenu		
+I03997	updateMenu		
+I03998	updateMenu		
+I03999	updateMenu		
+I04000	updateMenu		
+I04001	updateMenu		
+I04002	updateMenu		
+I04003	updateMenu		
+I04004	updateMenu		
+I04005	updateMenu		
+I04006	updateMenu		
+I04007	updateMenu		
+I04008	updateMenu		
+I04009	updateMenu		
+I04010	updateMenu		
+I04011	updateMenu		
+I04012	updateMenu		
+I04066	main		
+I04134			
+I04136			
+I04589			
+I04143			
+I04145			
+I04147			
+I04149			
+I04152			
+I04153			
+I04154			
+I04155			
+I04156			
+I04157			
+I04158			
+I04159			
+I04160			
+I04161			
+I04162			
+I04163			
+I04164			
+I04165			
+I04166			
+I04167			
+I04168			
+I04169			
+I04170			
+I04171			
+I04172			
+I04173			
+I04174			
+I04175			
+I04176			
+I04177			
+I04178			
+I04179			
+I04180			
+I04181			
+I04182			
+I04183			
+I04184			
+I04185			
+I04186			
+I04187			
+I04188			
+I04189			
+I04190			
+I04191			
+I04192			
+I04193			
+I04194			
+I04195			
+I04196			
+I04197			
+I04198			
+I04199			
+I04200			
+I04201			
+I04202			
+I04203			
+I04204			
+I04205			
+I04206			
+I04207			
+I04208			
+I04209			
+I04210			
+I04211			
+I04212			
+I04213			
+I04214			
+I04215			
+I04216			
+I04217			
+I04218			
+I04219			
+I04220			
+I04221			
+I04222			
+I04223			
+I04224			
+I04225			
+I04226			
+I04227			
+I04228			
+I04229			
+I04230			
+I04231			
+I04232			
+I04233			
+I04234			
+I04235			
+I04236			
+I04237			
+I04238			
+I04239			
+I04240			
+I04241			
+I04242			
+I04243			
+I04244			
+I04245			
+I04246			
+I04247			
+I04248			
+I04249			
+I04250			
+I04251			
+I04252			
+I04253			
+I04254			
+I04255			
+I04256			
+I04257			
+I04258			
+I04259			
+I04260			
+I04261			
+I04262			
+I04263			
+I04264			
+I04265			
+I04266			
+I04267			
+I04268			
+I04269			
+I04270			
+I04271			
+I04272			
+I04273			
+I04274			
+I04275			
+I04276			
+I04277			
+I04278			
+I04279			
+I04280			
+I04281			
+I04282			
+I04283			
+I04284			
+I04285			
+I04286			
+I04287			
+I04288			
+I04289			
+I04290			
+I04291			
+I04292			
+I04293			
+I04294			
+I04295			
+I04296			
+I04297			
+I04298			
+I04299			
+I04300			
+I04301			
+I04302			
+I04303			
+I04304			
+I04305			
+I04306			
+I04307			
+I04308			
+I04309			
+I04310			
+I04311			
+I04312			
+I04313			
+I04314			
+I04315			
+I04316			
+I04317			
+I04318			
+I04319			
+I04320			
+I04321			
+I04322			
+I04323			
+I04324			
+I04325			
+I04326			
+I04327			
+I04328			
+I04329			
+I04330			
+I04331			
+I04332			
+I04333			
+I04334			
+I04335			
+I04336			
+I04337			
+I04338			
+I04339			
+I04340			
+I04341			
+I04342			
+I04343			
+I04344			
+I04345			
+I04346			
+I04347			
+I04348			
+I04349			
+I04350			
+I04351			
+I04352			
+I04353			
+I04354			
+I04355			
+I04356			
+I04357			
+I04358			
+I04359			
+I04360			
+I04361			
+I04362			
+I04363			
+I04364			
+I04365			
+I04366			
+I04367			
+I04368			
+I04369			
+I04370			
+I04371			
+I04372			
+I04373			
+I04374			
+I04375			
+I04376			
+I04377			
+I04378			
+I04379			
+I04380			
+I04381			
+I04382			
+I04384			
+I04385			
+I04386			
+I04387			
+I04388			
+I04389			
+I04390			
+I04391			
+I04392			
+I04393			
+I04394			
+I04395			
+I04396			
+I04397			
+I04398			
+I04399			
+I04400			
+I04401			
+I04402			
+I04403			
+I04404			
+I04405			
+I04406			
+I04407			
+I04408			
+I04409			
+I04410			
+I04411			
+I04412			
+I04413			
+I04414			
+I04415			
+I04416			
+I04417			
+I04418			
+I04419			
+I04420			
+I04421			
+I04422			
+I04423			
+I04424			
+I04425			
+I04426			
+I04427			
+I04428			
+I04429			
+I04430			
+I04431			
+I04432			
+I04433			
+I04434			
+I04435			
+I04436			
+I04437			
+I04438			
+I04439			
+I04440			
+I04441			
+I04442			
+I04443			
+I04444			
+I04445			
+I04446			
+I04447			
+I04448			
+I04449			
+I04450			
+I04451			
+I04452			
+I04453			
+I04454			
+I04455			
+I04456			
+I04457			
+I04458			
+I04459			
+I04460			
+I04461			
+I04462			
+I04463			
+I04464			
+I04465			
+I04466			
+I04467			
+I04468			
+I04469			
+I04470			
+I04471			
+I04472			
+I04473			
+I04474			
+I04475			
+I04476			
+I04477			
+I04478			
+I04479			
+I04480			
+I04481			
+I04482			
+I04483			
+I04484			
+I04485			
+I04486			
+I04487			
+I04488			
+I04489			
+I04490			
+I04491			
+I04492			
+I04493			
+I04494			
+I04495			
+I04496			
+I04497			
+I04498			
+I04499			
+I04500			
+I04501			
+I04502			
+I04503			
+I04504			
+I04505			
+I04506			
+I04507			
+I04508			
+I04509			
+I04510			
+I04511			
+I04512			
+I04513			
+I04514			
+I04515			
+I04516			
+I04517			
+I04518			
+I04519			
+I04520			
+I04521			
+I04522			
+I04523			
+I04524			
+I04525			
+I04526			
+I04527			
+I04528			
+I04529			
+I04530			
+I04531			
+I04532			
+I04533			
+I04534			
+I04535			
+I04536			
+I04537			
+I04538			
+I04539			
+I04540			
+I04541			
+I04542			
+I04543			
+I04544			
+I04545			
+I04546			
+I04547			
+I04548			
+I04549			
+I04550			
+I04551			
+I04552			
+I04553			
+I04554			
+I04555			
+I04556			
+I04557			
+I04558			
+I04559			
+I04560			
+I04561			
+I04562			
+I04563			
+I04564			
+I04565			
+I04566			
+I04567			
+I04568			
+I04569			
+I04570			
+I04571			
+I04572			
+I04573			
+I04574			
+I04575			
+I04576			
+I04577			
+I04578			
+I04579			
+I04580			
+I04581			
+I04582			
+I04583			
+I04584			
+I04585			
+I04586			
+I04587			
+I04588			
+I04590			
+I04591			
+I04592			
+I04593			
+I04594			
+I04595			
+I04596			
+I04597			
+I04598			
+I04599			
+I04600			
+I04601			
+I04602			
+I04603			
+I04604			
+I04605			
+I04606			
+I04607			
+I04608			
+I04609			
+I04610			
+I04611			
+I04612			
+I04613			
+I04614			
+I04615			
+I04616			
+I04617			
+I04618			
+I04619			
+I04620			
+I04621			
+I04622			
+I04623			
+I04624			
+I04625			
+I04626			
+I04627			
+I04628			
+I04629			
+I04630			
+I04631			
+I04632			
+I04633			
+I04634			
+I04635			
+I04636			
+I04637			
+I04638			
+I04639			
+I04640			
+I04641			
+I04642			
+I04643			
+I04644			
+I04645			
+I04646			
+I04647			
+I04648			
+I04649			
+I04650			
+I04651			
+I04652			
+I04653			
+I04654			
+I04655			
+I04656			
+I04657			
+I04658			
+I04659			
+I04660			
+I04661			
+I04662			
+I04663			
+I04664			
+I04665			
+I04666			
+I04667			
+I04668			
+I04669			
+I04670			
+I04671			
+I04672			
+I04673			
+I04674			
+I04675			
+I04676			
+I04677			
+I04678			
+I04679			
+I04680			
+I04681			
+I04682			
+I04683			
+I04684			
+I04685			
+I04686			
+I04687			
+I04688			
+I04689			
+I04690			
+I04691			
+I04692			
+I04693			
+I04694			
+I04695			
+I04696			
+I04697			
+I04698			
+I04699			
+I04700			
+I04701			
+I04702			
+I04703			
+I04704			
+I04705			
+I04706			
+I04707			
+I04708			
+I04709			
+I04710			
+I04711			
+I04712			
+I04713			
+I04714			
+I04715			
+I04716			
+I04717			
+I04718			
+I04719			
+I04720			
+I04721			
+I04722			
+I04723			
+I04724			
+I04725			
+I04726			
+I04727			
+I04728			
+I04729			
+I04730			
+I04731			
+I04732			
+I04733			
+I04734			
+I04735			
+I04736			
+I04737			
+I04738			
+I04739			
+I04740			
+I04741			
+I04742			
+I04743			
+I04744			
+I04745			
+I04746			
+I04747			
+I04748			
+I04749			
+I04750			
+I04751			
+I04752			
+I04753			
+I04754			
+I04755			
+I04756			
+I04757			
+I04758			
+I04759			
+I04760			
+I04761			
+I04762			
+I04763			
+I04764			
+I04765			
+I04766			
+I04767			
+I04768			
+I04769			
+I04770			
+I04771			
+I04772			
+I04773			
+I04774			
+I04775			
+I04776			
+I04777			
+I04778			
+I04779			
+I04780			
+I04781			
+I04782			
+I04783			
+I04784			
+I04785			
+I04786			
+I04787			
+I04788			
+I04789			
+I04790			
+I04791			
+I04792			
+I04793			
+I04794			
+I04795			
+I04796			
+I04797			
+I04798			
+I04799			
+I04800			
+I04801			
+I04802			
+I04803			
+I04804			
+I04805			
+I04806			
+I04807			
+I04808			
+I04809			
+I04810			
+I04811			
+I04812			
+I04813			
+I04814			
+I04815			
+I04816			
+I04817			
+I04818			
+I04819			
+I04820			
+I04821			
+I04822			
+I04823			
+I04824			
+I04825			
+I04826			
+I04827			
+I04828			
+I04829			
+I04830			
+I04831			
+I04832			
+I04833			
+I04834			
+I04835			
+I04836			
+I04837			
+I04838			
+I04839			
+I04840			
+I04841			
+I04842			
+I04843			
+I04844			
+I04845			
+I04846			
+I04847			
+I04848			
+I04849			
+I04850			
+I04851			
+I04852			
+I04853			
+I04854			
+I04855			
+I04856			
+I04857			
+I04858			
+I04859			
+I04860			
+I04861			
+I04862			
+I04863			
+I04864			
+I04865			
+I04866			
+I04867			
+I04868			
+I04869			
+I04870			
+I04871			
+I04872			
+I04873			
+I04874			
+I04875			
+I04876			
+I04877			
+I04878			
+I04879			
+I04880			
+I04881			
+I04882			
+I04883			
+I04884			
+I04885			
+I04886			
+I04887			
+I04888			
+I04889			
+I04890			
+I04891			
+I04892			
+I04893			
+I04894			
+I04895			
+I04896			
+I04897			
+I04898			
+I04899			
+I04900			
+I04901			
+I04902			
+I04903			
+I04904			
+I04905			
+I04906			
+I04907			
+I04908			
+I04909			
+I04910			
+I04911			
+I04912			
+I04913			
+I04914			
+I04915			
+I04916			
+I04917			
+I04918			
+I04919			
+I04920			
+I04921			
+I04922			
+I04923			
+I04924			
+I04925			
+I04926			
+I04927			
+I04928			
+I04929			
+I04930			
+I04931			
+I04932			
+I04933			
+I04934			
+I04935			
+I04936			
+I04937			
+I04938			
+I04939			
+I04940			
+I04941			
+I04942			
+I04943			
+I04944			
+I04945			
+I04946			
+I04947			
+I04948			
+I04949			
+I04950			
+I04951			
+I04952			
+I04953			
+I04954			
+I04955			
+I04956			
+I04957			
+I04958			
+I04959			
+I04960			
+I04961			
+I04962			
+I04963			
+I04964			
+I04965			
+I04966			
+I04967			
+I04968			
+I04969			
+I04970			
+I04971			
+I04972			
+I04973			
+I04974			
+I04975			
+I04976			
+I04977			
+I04978			
+I04979			
+I04980			
+I04981			
+I04982			
+I04983			
+I04984			
+I04985			
+I04986			
+I04987			
+I04988			
+I04989			
+I04990			
+I04991			
+I04992			
+I04993			
+I04994			
+I04995			
+I04996			
+I04997			
+I04998			
+I04999			
+I05000			
+I05001			
+I05002			
+I05003			
+I05004			
+I05006			
+I05007			
+I05008			
+I05009			
+I05010			
+I05011			
+I05012			
+I05013			
+I05014			
+I05015			
+I05016			
+I05017			
+I05018			
+I05019			
+I05020			
+I05021			
+I05022			
+I05023			
+I05024			
+I05025			
+I05026			
+I05027			
+I05028			
+I05029			
+I05030			
+I05031			
+I05032			
+I05033			
+I05034			
+I05035			
+I05036			
+I05037			
+I05038			
+I05039			
+I05040			
+I05041			
+I05042			
+I05043			
+I05044			
+I05045			
+I05046			
+I05047			
+I05048			
+I05049			
+I05050			
+I05051			
+I05052			
+I05053			
+I05054			
+I05055			
+I05056			
+I05057			
+I05058			
+I05059			
+I05060			
+I05061			
+I05062			
+I05063			
+I05064			
+I05065			
+I05066			
+I05067			
+I05068			
+I05069			
+I05070			
+I05071			
+I05072			
+I05073			
+I05074			
+I05075			
+I05076			
+I05077			
+I05078			
+I05079			
+I05080			
+I05081			
+I05082			
+I05083			
+I05084			
+I05085			
+I05086			
+I05087			
+I05088			
+I05089			
+I05090			
+I05091			
+I05092			
+I05093			
+I05094			
+I05095			
+I05096			
+I05097			
+I05098			
+I05099			
+I05100			
+I05101			
+I05102			
+I05103			
+I05104			
+I05105			
+I05106			
+I05107			
+I05108			
+I05109			
+I05110			
+I05111			
+I05112			
+I05113			
+I05114			
+I05115			
+I05116			
+I05117			
+I05118			
+I05119			
+I05120			
+I05121			
+I05122			
+I05123			
+I05124			
+I05125			
+I05126			
+I05127			
+I05128			
+I05129			
+I05130			
+I05131			
+I05132			
+I05133			
+I05134			
+I05135			
+I05136			
+I05137			
+I05138			
+I05139			
+I05140			
+I05141			
+I05142			
+I05143			
+I05144			
+I05145			
+I05146			
+I05147			
+I05148			
+I05149			
+I05150			
+I05151			
+I05152			
+I05153			
+I05154			
+I05155			
+I05156			
+I05157			
+I05158			
+I05159			
+I05160			
+I05161			
+I05162			
+I05163			
+I05164			
+I05165			
+I05166			
+I05167			
+I05168			
+I05169			
+I05170			
+I05171			
+I05172			
+I05173			
+I05174			
+I05175			
+I05176			
+I05177			
+I05178			
+I05179			
+I05180			
+I05181			
+I05182			
+I05183			
+I05184			
+I05185			
+I05186			
+I05187			
+I05188			
+I05189			
+I05190			
+I05191			
+I05192			
+I05193			
+I05194			
+I05195			
+I05196			
+I05197			
+I05198			
+I05199			
+I05200			
+I05201			
+I05202			
+I05203			
+I05204			
+I05205			
+I05206			
+I05207			
+I05208			
+I05209			
+I05210			
+I05211			
+I05212			
+I05213			
+I05214			
+I05215			
+I05216			
+I05217			
+I05218			
+I05219			
+I05220			
+I05221			
+I05222			
+I05223			
+I05224			
+I05225			
+I05226			
+I05227			
+I05228			
+I05229			
+I05230			
+I05231			
+I05232			
+I05233			
+I05234			
+I05235			
+I05236			
+I05237			
+I05238			
+I05239			
+I05240			
+I05241			
+I05242			
+I05243			
+I05244			
+I05245			
+I05246			
+I05247			
+I05248			
+I05249			
+I05250			
+I05251			
+I05252			
+I05253			
+I05254			
+I05255			
+I05256			
+I05257			
+I05258			
+I05259			
+I05260			
+I05261			
+I05262			
+I05263			
+I05264			
+I05265			
+I05266			
+I05267			
+I05268			
+I05269			
+I05270			
+I05271			
+I05272			
+I05273			
+I05274			
+I05275			
+I05276			
+I05277			
+I05278			
+I05279			
+I05280			
+I05281			
+I05282			
+I05283			
+I05284			
+I05285			
+I05286			
+I05287			
+I05288			
+I05289			
+I05290			
+I05291			
+I05292			
+I05293			
+I05294			
+I05295			
+I05296			
+I05297			
+I05298			
+I05299			
+I05300			
+I05301			
+I05302			
+I05303			
+I05304			
+I05305			
+I05306			
+I05307			
+I05308			
+I05309			
+I05310			
+I05311			
+I05312			
+I05313			
+I05314			
+I05315			
+I05316			
+I05317			
+I05318			
+I05319			
+I05320			
+I05321			
+I05322			
+I05323			
+I05324			
+I05325			
+I05326			
+I05327			
+I05328			
+I05329			
+I05330			
+I05331			
+I05332			
+I05333			
+I05334			
+I05335			
+I05336			
+I05337			
+I05338			
+I05339			
+I05340			
+I05341			
+I05342			
+I05343			
+I05344			
+I05345			
+I05346			
+I05347			
+I05348			
+I05349			
+I05350			
+I05351			
+I05352			
+I05353			
+I05354			
+I05355			
+I05356			
+I05357			
+I05358			
+I05359			
+I05360			
+I05361			
+I05362			
+I05363			
+I05364			
+I05365			
+I05366			
+I05367			
+I05368			
+I05369			
+I05370			
+I05371			
+I05372			
+I05373			
+I05374			
+I05375			
+I05376			
+I05377			
+I05378			
+I05379			
+I05380			
+I05381			
+I05382			
+I05383			
+I05384			
+I05385			
+I05386			
+I05387			
+I05388			
+I05389			
+I05390			
+I05391			
+I05392			
+I05393			
+I05394			
+I05395			
+I05396			
+I05397			
+I05398			
+I05399			
+I05400			
+I05401			
+I05402			
+I05403			
+I05404			
+I05405			
+I05406			
+I05407			
+I05408			
+I05409			
+I05410			
+I05411			
+I05412			
+I05413			
+I05414			
+I05415			
+I05416			
+I05417			
+I05418			
+I05419			
+I05420			
+I05421			
+I05422			
+I05423			
+I05424			
+I05425			
+I05426			
+I05427			
+I05428			
+I05429			
+I05430			
+I05431			
+I05432			
+I05433			
+I05434			
+I05435			
+I05436			
+I05437			
+I05438			
+I05439			
+I05440			
+I05441			
+I05442			
+I05443			
+I05444			
+I05445			
+I05446			
+I05447			
+I05448			
+I05449			
+I05450			
+I05451			
+I05452			
+I05453			
+I05454			
+I05455			
+I05456			
+I05457			
+I05458			
+I05459			
+I05460			
+I05461			
+I05462			
+I05463			
+I05464			
+I05465			
+I05466			
+I05467			
+I05468			
+I05469			
+I05470			
+I05471			
+I05472			
+I05473			
+I05474			
+I05475			
+I05476			
+I05477			
+I05478			
+I05479			
+I05480			
+I05481			
+I05482			
+I05483			
+I05484			
+I05485			
+I05486			
+I05487			
+I05488			
+I05489			
+I05490			
+I05491			
+I05492			
+I05493			
+I05494			
+I05495			
+I05496			
+I05497			
+I05498			
+I05499			
+I05500			
+I05501			
+I05502			
+I05503			
+I05504			
+I05505			
+I05506			
+I05507			
+I05508			
+I05509			
+I05510			
+I05511			
+I05512			
+I05513			
+I05514			
+I05515			
+I05516			
+I05517			
+I05518			
+I05519			
+I05520			
+I05521			
+I05522			
+I05523			
+I05524			
+I05525			
+I05526			
+I05527			
+I05528			
+I05529			
+I05530			
+I05531			
+I05532			
+I05533			
+I05534			
+I05535			
+I05536			
+I05537			
+I05538			
+I05539			
+I05540			
+I05541			
+I05542			
+I05543			
+I05544			
+I05545			
+I05546			
+I05547			
+I05548			
+I05549			
+I05550			
+I05551			
+I05552			
+I05553			
+I05554			
+I05555			
+I05556			
+I05557			
+I05558			
+I05559			
+I05560			
+I05561			
+I05562			
+I05563			
+I05564			
+I05565			
+I05566			
+I05567			
+I05568			
+I05569			
+I05570			
+I05571			
+I05572			
+I05573			
+I05574			
+I05575			
+I05576			
+I05577			
+I05578			
+I05579			
+I05580			
+I05581			
+I05582			
+I05583			
+I05584			
+I05585			
+I05586			
+I05587			
+I05588			
+I05589			
+I05590			
+I05591			
+I05592			
+I05593			
+I05594			
+I05595			
+I05596			
+I05597			
+I05598			
+I05599			
+I05600			
+I05601			
+I05602			
+I05603			
+I05604			
+I05605			
+I05606			
+I05607			
+I05608			
+I05609			
+I05610			
+I05611			
+I05612			
+I05613			
+I05614			
+I05615			
+I05616			
+I05617			
+I05618			
+I05619			
+I05620			
+I05621			
+I05622			
+I05623			
+I05624			
+I05625			
+I05626			
+I05627			
+I05628			
+I05629			
+I05630			
+I05631			
+I05632			
+I05633			
+I05634			
+I05635			
+I05636			
+I05637			
+I05638			
+I05639			
+I05640			
+I05641			
+I05642			
+I05643			
+I05644			
+I05645			
+I05646			
+I05647			
+I05648			
+I05649			
+I05650			
+I05651			
+I05652			
+I05653			
+I05654			
+I05655			
+I05656			
+I05657			
+I05658			
+I05659			
+I05660			
+I05661			
+I05662			
+I05663			
+I05664			
+I05665			
+I05666			
+I05667			
+I05668			
+I05669			
+I05670			
+I05671			
+I05672			
+I05673			
+I05674			
+I05675			
+I05676			
+I05677			
+I05678			
+I05679			
+I05680			
+I05681			
+I05682			
+I05683			
+I05684			
+I05685			
+I05686			
+I05687			
+I05688			
+I05689			
+I05690			
+I05691			
+I05692			
+I05693			
+I05694			
+I05695			
+I05696			
+I05697			
+I05698			
+I05699			
+I05700			
+I05701			
+I05702			
+I05703			
+I05704			
+I05705			
+I05706			
+I05707			
+I05708			
+I05709			
+I05710			
+I05711			
+I05712			
+I05713			
+I05714			
+I05715			
+I05716			
+I05717			
+I05718			
+I05719			
+I05720			
+I05721			
+I05722			
+I05723			
+I05724			
+I05725			
+I05726			
+I05727			
+I05728			
+I05729			
+I05730			
+I05731			
+I05732			
+I05733			
+I05734			
+I05735			
+I05736			
+I05737			
+I05738			
+I05739			
+I05740			
+I05741			
+I05742			
+I05743			
+I05744			
+I05745			
+I05746			
+I05747			
+I05748			
+I05749			
+I05750			
+I05751			
+I05752			
+I05753			
+I05754			
+I05755			
+I05756			
+I05757			
+I05758			
+I05759			
+I05760			
+I05761			
+I05762			
+I05763			
+I05764			
+I05765			
+I05766			
+I05767			
+I05768			
+I05769			
+I05770			
+I05771			
+I05772			
+I05773			
+I05774			
+I05775			
+I05776			
+I05777			
+I05778			
+I05779			
+I05780			
+I05781			
+I05782			
+I05783			
+I05784			
+I05785			
+I05786			
+I05787			
+I05788			
+I05789			
+I05790			
+I05791			
+I05792			
+I05793			
+I05794			
+I05795			
+I05796			
+I05797			
+I05798			
+I05799			
+I05800			
+I05801			
+I05802			
+I05803			
+I05804			
+I05805			
+I05806			
+I05807			
+I05808			
+I05809			
+I05810			
+I05811			
+I05812			
+I05813			
+I05814			
+I05815			
+I05816			
+I05817			
+I05818			
+I05819			
+I05820			
+I05821			
+I05822			
+I05823			
+I05824			
+I05825			
+I05826			
+I05827			
+I05828			
+I05829			
+I05830			
+I05831			
+I05832			
+I05833			
+I05834			
+I05835			
+I05836			
+I05837			
+I05838			
+I05839			
+I05840			
+I05841			
+I05842			
+I05843			
+I05844			
+I05845			
+I05846			
+I05847			
+I05848			
+I05849			
+I05850			
+I05851			
+I05852			
+I05853			
+I05854			
+I05855			
+I05856			
+I05857			
+I05858			
+I05859			
+I05860			
+I05861			
+I05862			
+I05863			
+I05864			
+I05865			
+I05866			
+I05867			
+I05868			
+I05869			
+I05870			
+I05871			
+I05872			
+I05873			
+I05874			
+I05875			
+I05876			
+I05877			
+I05878			
+I05879			
+I05880			
+I05881			
+I05882			
+I05883			
+I05884			
+I05885			
+I05886			
+I05887			
+I05888			
+I05889			
+I05890			
+I05891			
+I05892			
+I05893			
+I05894			
+I05895			
+I05896			
+I05897			
+I05898			
+I05899			
+I05900			
+I05901			
+I05902			
+I05903			
+I05904			
+I05905			
+I05906			
+I05907			
+I05908			
+I05909			
+I05910			
+I05911			
+I05912			
+I05913			
+I05914			
+I05915			
+I05916			
+I05917			
+I05918			
+I05919			
+I05920			
+I05921			
+I05922			
+I05923			
+I05924			
+I05925			
+I05926			
+I05927			
+I05928			
+I05929			
+I05930			
+I05931			
+I05932			
+I05933			
+I05934			
+I05935			
+I05936			
+I05937			
+I05938			
+I05939			
+I05940			
+I05941			
+I05942			
+I05943			
+I05944			
+I05945			
+I05946			
+I05947			
+I05948			
+I05949			
+I05950			
+I05951			
+I05952			
+I05953			
+I05954			
+I05955			
+I05956			
+I05957			
+I05958			
+I05959			
+I05960			
+I05961			
+I05962			
+I05963			
+I05964			
+I05965			
+I05966			
+I05967			
+I05968			
+I05969			
+I05970			
+I05971			
+I05972			
+I05973			
+I05974			
+I05975			
+I05976			
+I05977			
+I05978			
+I05979			
+I05980			
+I05981			
+I05982			
+I05983			
+I05984			
+I05985			
+I05986			
+I05987			
+I05988			
+I05989			
+I05990			
+I05991			
+I05992			
+I05993			
+I05994			
+I05995			
+I05996			
+I05997			
+I05998			
+I05999			
+I06000			
+I06001			
+I06002			
+I06003			
+I06004			
+I06005			
+I06006			
+I06007			
+I06008			
+I06009			
+I06010			
+I06011			
+I06012			
+I06013			
+I06014			
+I06015			
+I06016			
+I06017			
+I06018			
+I06019			
+I06020			
+I06021			
+I06022			
+I06023			
+I06024			
+I06025			
+I06026			
+I06027			
+I06028			
+I06029			
+I06030			
+I06031			
+I06032			
+I06033			
+I06034			
+I06035			
+I06036			
+I06037			
+I06038			
+I06039			
+I06040			
+I06041			
+I06042			
+I06043			
+I06044			
+I06045			
+I06046			
+I06047			
+I06048			
+I06049			
+I06050			
+I06051			
+I06052			
+I06053			
+I06054			
+I06055			
+I06056			
+I06057			
+I06058			
+I06059			
+I06060			
+I06061			
+I06062			
+I06063			
+I06064			
+I06065			
+I06066			
+I06067			
+I06068			
+I06069			
+I06070			
+I06071			
+I06072			
+I06073			
+I06074			
+I06075			
+I06076			
+I06077			
+I06078			
+I06079			
+I06080			
+I06081			
+I06082			
+I06083			
+I06084			
+I06085			
+I06086			
+I06087			
+I06088			
+I06089			
+I06090			
+I06091			
+I06092			
+I06093			
+I06094			
+I06095			
+I06096			
+I06097			
+I06098			
+I06099			
+I06100			
+I06101			
+I06102			
+I06103			
+I06104			
+I06105			
+I06106			
+I06107			
+I06108			
+I06109			
+I06110			
+I06111			
+I06112			
+I06113			
+I06114			
+I06115			
+I06116			
+I06117			
+I06118			
+I06119			
+I06120			
+I06121			
+I06122			
+I06123			
+I06124			
+I06125			
+I06126			
+I06127			
+I06128			
+I06129			
+I06130			
+I06131			
+I06132			
+I06133			
+I06134			
+I06135			
+I06136			
+I06137			
+I06138			
+I06139			
+I06140			
+I06141			
+I06142			
+I06143			
+I06144			
+I06145			
+I06146			
+I06147			
+I06148			
+I06149			
+I06150			
+I06151			
+I06152			
+I06153			
+I06154			
+I06155			
+I06156			
+I06157			
+I06158			
+I06159			
+I06160			
+I06161			
+I06162			
+I06163			
+I06164			
+I06165			
+I06166			
+I06167			
+I06168			
+I06169			
+I06170			
+I06171			
+I06172			
+I06173			
+I06174			
+I06175			
+I06176			
+I06177			
+I06178			
+I06179			
+I06180			
+I06181			
+I06182			
+I06183			
+I06184			
+I06185			
+I06186			
+I06187			
+I06188			
+I06189			
+I06190			
+I06191			
+I06192			
+I06193			
+I06194			
+I06195			
+I06196			
+I06197			
+I06198			
+I06199			
+I06200			
+I06201			
+I06202			
+I06203			
+I06205			
+I06206			
+I06207			
+I06208			
+I06209			
+I06210			
+I06211			
+I06212			
+I06213			
+I06214			
+I06215			
+I06216			
+I06217			
+I06218			
+I06219			
+I06220			
+I06221			
+I06222			
+I06223			
+I06224			
+I06225			
+I06226			
+I06227			
+I06228			
+I06229			
+I06230			
+I06231			
+I06232			
+I06233			
+I06234			
+I06235			
+I06236			
+I06237			
+I06238			
+I06239			
+I06240			
+I06242			
+I06243			
+I06244			
+I06245			
+I06246			
+I06247			
+I06248			
+I06249			
+I06250			
+I06251			
+I06252			
+I06253			
+I06254			
+I06255			
+I06256			
+I06257			
+I06258			
+I06259			
+I06260			
+I06261			
+I06262			
+I06263			
+I06264			
+I06265			
+I06266			
+I06267			
+I06268			
+I06269			
+I06270			
+I06271			
+I06272			
+I06273			
+I06274			
+I06275			
+I06276			
+I06277			
+I06278			
+I06279			
+I06280			
+I06281			
+I06282			
+I06283			
+I06284			
+I06285			
+I06286			
+I06287			
+I06288			
+I06289			
+I06290			
+I06291			
+I06292			
+I06293			
+I06294			
+I06295			
+I06296			
+I06297			
+I06298			
+I06299			
+I06300			
+I06301			
+I06302			
+I06303			
+I06304			
+I06305			
+I06306			
+I06307			
+I06308			
+I06309			
+I06310			
+I06311			
+I06312			
+I06313			
+I06314			
+I06315			
+I06316			
+I06317			
+I06318			
+I06319			
+I06320			
+I06321			
+I06322			
+I06323			
+I06324			
+I06325			
+I06326			
+I06327			
+I06328			
+I06329			
+I06330			
+I06331			
+I06332			
+I06333			
+I06334			
+I06335			
+I06336			
+I06337			
+I06338			
+I06339			
+I06340			
+I06341			
+I06342			
+I06343			
+I06344			
+I06345			
+I06346			
+I06347			
+I06348			
+I06349			
+I06350			
+I06351			
+I06352			
+I06353			
+I06354			
+I06355			
+I06356			
+I06357			
+I06358			
+I06359			
+I06360			
+I06361			
+I06362			
+I06363			
+I06364			
+I06365			
+I06366			
+I06367			
+I06368			
+I06369			
+I06370			
+I06371			
+I06372			
+I06373			
+I06374			
+I06375			
+I06376			
+I06377			
+I06378			
+I06379			
+I06380			
+I06381			
+I06382			
+I06383			
+I06384			
+I06385			
+I06386			
+I06387			
+I06388			
+I06389			
+I06390			
+I06391			
+I06392			
+I06393			
+I06434	main		
+I08917	main		
+I08941	main		
+I08942	main		
+I08943	main		
+I08944	main		
+I08945	main		
+I08946	main		
+I08947	main		
+I08948	main		
+I08949	main		
+I08950	main		
+I08951	main		
+I08952	main		
+I08953	main		
+I08954	main		
+I08955	main		
+I08956	main		
+I08957	main		
+I08958	main		
+I08959	main		
+I09106	card_menu		
+I09110	card_menu		
+I09111	card_menu		
+I09157	card_menu2		
+I09171	message_put	ホロ	
+I09173	message_put	ホロ	
+I09174	message_put	ホロ	
+I09175	message_put	ホロ	
+I09176	message_put	ホロ	
+I09182	GetAbirityCardPattern		
+I09183	GetAbirityCardPattern		
+I09184	GetAbirityCardPattern		
+I09185	GetAbirityCardPattern		
+I09186	GetAbirityCardPattern		
+I09187	GetAbirityCardPattern		
+I09263	item_buy_menu		
+I09264	item_buy_menu		
+I09267	item_buy_menu		
+I09284	item_sell_menu		
+I09285	message_put	ロレンス	
+I09287	message_put	ロレンス	
+I09288	message_put	ロレンス	
+I09583	message_put	キズナ	
+I09585	message_put	キズナ	
+I09586	message_put	キズナ	
+I09587	message_put	キズナ	
+I09588	message_put	キズナ	
+I09589	message_put	キズナ	
+I09590	message_put	キズナ	
+I09591	message_put	キズナ	
+I09592	message_put	キズナ	
+I09593	message_put	キズナ	
+I09594	message_put	キズナ	
+I09596	message_put	キズナ	
+I09597	message_put	キズナ	
+I09598	message_put	キズナ	
+I09618	main		
+I09619	main		
+I09620	main		
+I09621	main		
+I09622	main		
+I09623	main		
+I09624	main		
+I09625	main		
+I09626	main		
+I09627	main		
+I09628	main		
+I09629	main		
+I09630	main		
+I09631	main		
+I09632	main		
+I09713	main		
+I09715	main		
+I09739	coin_menu		
+I09758	card_menu		
+I09759	card_menu		
+I09760	card_menu		
+I09779	GetAbirityCardPattern		
+I09780	GetAbirityCardPattern		
+I09781	GetAbirityCardPattern		
+I09782	GetAbirityCardPattern		
+I09783	GetAbirityCardPattern		
+I09784	GetAbirityCardPattern		
+I09785	message_put	フィーロ	
+I09787	message_put	フィーロ	
+I09788	message_put	フィーロ	
+I09789	message_put	フィーロ	
+I09790	message_put	フィーロ	
+I09791	message_put	フィーロ	
+I09792	message_put	フィーロ	
+I09928	main		
+I09931	main		
+I09935	main		
+I09939	main		
+I09940	main		
+I09942	main		
+I09945	main		
+I09952	main		
+I09953	main		
+I10060	main		
+I10065	main		
+I10072	main		
+I10073	main		
+I10074	main		
+I10092	main		
+I10136	main		
+I10138	main		
+I10170	main		
+I10180	main		
+I10196	main		
+I10225	main		
+I10226	main		
+I10227	main		
+I10287	main		
+I10355	main		
+I10361	main		
+I10363	main		
+I10407	disp_slot		
+I10417	disp_slot		
+I10418	disp_slot		
+I10419	disp_slot		
+I10420	disp_slot		
+I10421	disp_slot		
+I10422	disp_slot		
+I10423	disp_slot		
+I10424	disp_slot		
+I10425	disp_slot		
+I10426	disp_slot		
+I10427	disp_slot		
+I10428	disp_slot		
+I10429	disp_slot		
+I10430	disp_slot		
+I10431	disp_slot		
+I10432	disp_slot		
+I10433	disp_slot		
+I10434	disp_slot		
+I10435	disp_slot		
+I10436	disp_slot		
+I10437	disp_slot		
+I10438	disp_slot		
+I10439	disp_slot		
+I10451	load_main		
+I10452	load_main		
+I10456	load_main		
+I10462	load_main		
+I10463	load_main		
+I10464	load_main		
+I10465	load_main		
+I10469	load_main		
+I10470	load_main		
+I10473	save_main		
+I10475	save_main		
+I10476	save_main		
+I10478	save_main		
+I10480	save_main		
+I10481	initialize		
+I10483	loadData		
+I10484	loadData		
+I10485	loadData		
+I10488	loadData		
+I10489	loadData		
+I10700	set_param		
+I10702	set_param		
+I10703	set_param		
+I10785	main		
+I10804	set_message		
+I11297			
+I11298			
+I11299			
+I11300			
+I11301			
+I11302			
+I11303			
+I11304			
+I11305			
+I11306			
+I11307			
+I11308			
+I11309			
+I11310			
+I11311			
+I11312			
+I11313			
+I11314			
+I11315			
+I11316			
+I11317			
+I11318			
+I11319			
+I11320			
+I11321			
+I11322			
+I11323			
+I11324			
+I11325			
+I11326			
+I11327			
+I11328			
+I11329			
+I11330			
+I11331			
+I11332			
+I11333			
+I11334			
+I11335			
+I11336			
+I11337			
+I11338			
+I11339			
+I11340			
+I11341			
+I11342			
+I11343			
+I11344			
+I11345			
+I11346			
+I11347			
+I11348			
+I11349			
+I11350			
+I11351			
+I11352			
+I11353			
+I11354			
+I11355			
+I11356			
+I11357			
+I11358			
+I11359			
+I11360			
+I11361			
+I11362			
+I11363			
+I11364			
+I11365			
+I11366			
+I11367			
+I11368			
+I11369			
+I11370			
+I11371			
+I11372			
+I11373			
+I11374			
+I11375			
+I11376			
+I11377			
+I11378			
+I11379			
+I11380			
+I11381			
+I11382			
+I11383			
+I11384			
+I11385			
+I11386			
+I11387			
+I11388			
+I11389			
+I11390			
+I11391			
+I11392			
+I11393			
+I11394			
+I11395			
+I11396			
+I11397			
+I11398			
+I11399			
+I11400			
+I11401			
+I11402			
+I11403			
+I11404			
+I11405			
+I11406			
+I11407			
+I11408			
+I11409			
+I11410			
+I11411			
+I11412			
+I11413			
+I11414			
+I11415			
+I11416			
+I11417			
+I11418			
+I11419			
+I11420			
+I11421			
+I11422			
+I11423			
+I11424			
+I11425			
+I11426			
+I11427			
+I11428			
+I11429			
+I11430			
+I11431			
+I11432			
+I11433			
+I11434			
+I11435			
+I11436			
+I11437			
+I11438			
+I11439			
+I11440			
+I11441			
+I11442			
+I11443			
+I11444			
+I11445			
+I11446			
+I11447			
+I11448			
+I11449			
+I11450			
+I11451			
+I11452			
+I11453			
+I11454			
+I11455			
+I11456			
+I11457			
+I11458			
+I11459			
+I11460			
+I11461			
+I11462			
+I11463			
+I11464			
+I11465			
+I11466			
+I11467			
+I11468			
+I11469			
+I11470			
+I11471			
+I11472			
+I11473			
+I11474			
+I11475			
+I11476			
+I11477			
+I11478			
+I11479			
+I11480			
+I11481			
+I11482			
+I11483			
+I11484			
+I11485			
+I11486			
+I11487			
+I11488			
+I11489			
+I11490			
+I11491			
+I11492			
+I11493			
+I11494			
+I11495			
+I11496			
+I11497			
+I11498			
+I11499			
+I11500			
+I11501			
+I11502			
+I11503			
+I11504			
+I11505			
+I11506			
+I11507			
+I11508			
+I11509			
+I11510			
+I11511			
+I11512			
+I11513			
+I11514			
+I11515			
+I11516			
+I11517			
+I11518			
+I11519			
+I11520			
+I11521			
+I11522			
+I11523			
+I11524			
+I11525			
+I11526			
+I11527			
+I11528			
+I11529			
+I11530			
+I11531			
+I11532			
+I11533			
+I11534			
+I11535			
+I11536			
+I11537			
+I11538			
+I11539			
+I11540			
+I11541			
+I11542			
+I11543			
+I11544			
+I11545			
+I11546			
+I11547			
+I11548			
+I11549			
+I11550			
+I11551			
+I11552			
+I11553			
+I11554			
+I11555			
+I11556			
+I11557			
+I11558			
+I11559			
+I11560			
+I11561			
+I11562			
+I11563			
+I11583			
+I11585			
+I11587			
+I11588			
+I11589			
+I11590			
+I11591			
+I11592			
+I11593			
+I11594			
+I11595			
+I11596			
+I11597			
+I11598			
+I11599			
+I11600			
+I11601			
+I11602			
+I11603			
+I11604			
+I11624	main		
+I11650	main		
+I11651	main		
+I11652	main		
+I11910	main		
+I12048	main		
+I12051	main		
+I12254	set_title		
+I12663	main		
+I12676	calcBetCoin		
+I12679	calcBetCoin		
+I12682	calcBetCoin		
+I12686	calcBetCoin		
+I12688	calcCardSelect		
+I12700	calcResult		
+I12701	calcResult		
+I12860	main		
+I12879	calcBetCoin		
+I12886	calcBetCoin		
+I12889	calcBetCoin		
+I12894	calcShowTarget		
+I12896	calcPreShaffle		
+I12904	calcCardSelect		
+I12905	calcCardSelect		
+I12908	calcShowFail		
+I12909	calcShowFail		
+I12911	calcChangeSelect		
+I12912	calcChangeSelect		
+I12913	calcChangeSelect		
+I12924	calcResult		
+I12928	calcResult		
+I12930	calcResult		
+I12931	calcResult		
+I13070	main		
+I13090	calcBet		
+I13095	calcBet		
+I13101	calcBet		
+I13113	calcResult		
+I13115	calcResult		
+I13116	calcRetry		
+I13117	calcRetry		
+I13293	step_rule		
+I13295	step_rule		
+I13296	step_rule		
+I13297	step_rule		
+I13298	step_rule		
+I13299	step_rule		
+I13300	step_rule		
+I13301	step_rule		
+I13302	step_rule		
+I13303	step_rule		
+I13304	step_rule		
+I13305	step_rule		
+I13316	step_bet		
+I13317	step_bet		
+I13320	step_bet		
+I13353	step_continue		
+I13378	put_rule		
+I13383	firo_message	フィーロ	
+I13387	firo_message	フィーロ	
+I13388	firo_message	フィーロ	
+I13389	firo_message	フィーロ	
+I13390	firo_message	フィーロ	
+I13391	firo_message	フィーロ	
+I13392	firo_message	フィーロ	
+I13393	firo_message	フィーロ	
+I13394	firo_message	フィーロ	
+I13395	firo_message	フィーロ	
+I13397	firo_message	フィーロ	
+I13398	firo_message	フィーロ	
+I13400	firo_message	フィーロ	
+I13401	firo_message	フィーロ	
+I13402	firo_message	フィーロ	
+I13403	firo_message	フィーロ	
+I13404	firo_message	フィーロ	
+I13405	firo_message	フィーロ	
+I13406	firo_message	フィーロ	
+I13407	firo_message	フィーロ	
+I13408	firo_message	フィーロ	
+I13409	firo_message	フィーロ	
+I13410	firo_message	フィーロ	
+I13411	firo_message	フィーロ	
+I13412	firo_message	フィーロ	
+I13413	firo_message	フィーロ	
+I13414	firo_message	フィーロ	
+I13415	firo_message	フィーロ	
+I13416	firo_message	フィーロ	
+I13417	firo_message	フィーロ	
+I13418	firo_message	フィーロ	
+I13419	firo_message	フィーロ	
+I13420	firo_message	フィーロ	
+I13421	firo_message	フィーロ	
+I13422	firo_message	フィーロ	
+I13487	ALE_RESULT_2	%NAME%	sinken
+I13515	KAIWA_MISAKA	美琴	emi
+I13518	KAIWA_MISAKA	美琴	emi
+I13520	KAIWA_MISAKA	美琴	emi
+I13523	KAIWA_MISAKA	美琴	tokuige
+I13535	KAIWA_MISAKA	美琴	emi
+I13537	KAIWA_MISAKA	美琴	emi
+I13555	MIS_RESULT	美琴	emi
+I13559	MIS_RESULT		
+I13564	MIS_RESULT	美琴	emi
+I13566	MIS_RESULT	美琴	emi
+I13581	KAIWA_EDITOR01	ハロ・ウィン太郎	
+I13584	KAIWA_EDITOR01	ハロ・ウィン太郎	
+I13585	KAIWA_EDITOR01	ハロ・ウィン太郎	
+I13586	KAIWA_EDITOR01	ハロ・ウィン太郎	
+I13591	KAIWA_EDITOR01	ハロ・ウィン太郎	
+I13628	BOSS_RASH_WIN	ハロ・ウィン太郎	
+I13629	BOSS_RASH_LOSE	ハロ・ウィン太郎	
+I13630	BOSS_RASH_CONGRATULATIONS	ハロ・ウィン太郎	
+I13633	BOSS_RASH_CONGRATULATIONS		
+I13634	BOSS_RASH_CONGRATULATIONS	ハロ・ウィン太郎	
+I13637	KAIWA_TEST_DEN	なおちゃん	
+I13639	KAIWA_EDITOR02	なおちゃん	
+I13640	KAIWA_EDITOR02	なおちゃん	
+I13641	KAIWA_EDITOR02		
+I13642	KAIWA_EDITOR02	なおちゃん	
+I13644	KAIWA_EDITOR03	ジャスミン	
+I13645	KAIWA_EDITOR03		
+I13646	KAIWA_EDITOR03	ジャスミン	
+I13648	KAIWA_EDITOR04	あら☆びっと（仮）	
+I13649	KAIWA_EDITOR04	あら☆びっと（仮）	
+I13650	KAIWA_EDITOR04		
+I13651	KAIWA_EDITOR04	あら☆びっと（仮）	
+I13653	KAIWA_EDITOR05	キーヨ星人	
+I13654	KAIWA_EDITOR05		
+I13655	KAIWA_EDITOR05	キーヨ星人	
+I13657	KAIWA_EDITOR06	ジム・デンピョウ	
+I13658	KAIWA_EDITOR06	ジム・デンピョウ	
+I13659	KAIWA_EDITOR06		
+I13660	KAIWA_EDITOR06	ジム・デンピョウ	
+I13662	KAIWA_EDITOR07	ガラシャツ刑事	
+I13663	KAIWA_EDITOR07		
+I13664	KAIWA_EDITOR07	ガラシャツ刑事	
+I13666	KAIWA_EDITOR08	うにまる	
+I13667	KAIWA_EDITOR08		
+I13668	KAIWA_EDITOR08	うにまる	
+I13670	KAIWA_EDITOR09	ぱぴおＺ	
+I13671	KAIWA_EDITOR09		
+I13672	KAIWA_EDITOR09	ぱぴおＺ	
+I13674	KAIWA_EDITOR10	すたぁ◆天功	
+I13675	KAIWA_EDITOR10		
+I13676	KAIWA_EDITOR10	すたぁ◆天功	
+I13678	KAIWA_EDITOR11	すおさとトミ	
+I13679	KAIWA_EDITOR11	すおさとトミ	
+I13680	KAIWA_EDITOR11		
+I13681	KAIWA_EDITOR11	すおさとトミ	
+I13683	KAIWA_EDITOR12	チャパティ	
+I13684	KAIWA_EDITOR12	チャパティ	
+I13685	KAIWA_EDITOR12		
+I13686	KAIWA_EDITOR12	チャパティ	
+I13688	KAIWA_EDITOR13	ヤン	
+I13689	KAIWA_EDITOR13		
+I13690	KAIWA_EDITOR13	ヤン	
+I13692	KAIWA_EDITOR14	ＭＡＳＡＫＯ	
+I13693	KAIWA_EDITOR14		
+I13694	KAIWA_EDITOR14		
+I13696	KAIWA_EDITOR14	ＭＡＳＡＫＯ	
+I13698	KAIWA_EDITOR15	よしおストライプ	
+I13700	KAIWA_EDITOR15	よしおストライプ	
+I13742	KAIWA_ALEISTER_2	%NAME%	odoroki
+I13744	KAIWA_ALEISTER_2	アレイスター	muhyoujou
+I13747	KAIWA_ALEISTER_2	アレイスター	muhyoujou
+I13749	KAIWA_ALEISTER_2	アレイスター	muhyoujou
+I13751	KAIWA_ALEISTER_2	アレイスター	muhyoujou
+I13770	ALE_RESULT	アレイスター	muhyoujou
+I13772	ALE_RESULT	アレイスター	muhyoujou
+I13805	KAIWA_FIRO	フィーロ	normal
+I13808	KAIWA_FIRO	%NAME%	sinken
+I13809	KAIWA_FIRO	フィーロ	normal
+I13810	KAIWA_FIRO	フィーロ	normal
+I13811	KAIWA_FIRO	フィーロ	normal
+I13812	KAIWA_FIRO	フィーロ	normal
+I13814	KAIWA_FIRO	%NAME%	odoroki
+I13816	KAIWA_FIRO	%NAME%	emi
+I13817	KAIWA_FIRO	%NAME%	emi
+I13818	KAIWA_FIRO	フィーロ	normal
+I13819	KAIWA_FIRO	%NAME%	odoroki
+I13820	KAIWA_FIRO	フィーロ	normal
+I13821	KAIWA_FIRO	フィーロ	normal
+I13824	KAIWA_FIRO		
+I13825	KAIWA_FIRO	フィーロ	normal
+I13826	KAIWA_FIRO	%NAME%	sinken
+I13827	KAIWA_FIRO	フィーロ	normal
+I13834	KAIWA_FIRO	フィーロ	normal
+I13835	KAIWA_FIRO	フィーロ	normal
+I13836	KAIWA_FIRO	フィーロ	normal
+I13838	KAIWA_FIRO		
+I13841	KAIWA_FIRO	%NAME%	emi
+I13842	KAIWA_FIRO	フィーロ	normal
+I13843	KAIWA_FIRO	%NAME%	sinken
+I13844	KAIWA_FIRO	フィーロ	normal
+I13846	KAIWA_FIRO	フィーロ	
+I13850	KAIWA_FIRO	フィーロ	
+I13851	KAIWA_FIRO	フィーロ	
+I13857	KAIWA_FIRO	フィーロ	
+I13858	KAIWA_FIRO	フィーロ	
+I13859	KAIWA_FIRO	フィーロ	
+I13860	KAIWA_FIRO	フィーロ	
+I13861	KAIWA_FIRO	フィーロ	
+I13863	KAIWA_FIRO	フィーロ	
+I13889	KAIWA_DOKURO	ドクロ	
+I13894	KAIWA_DOKURO	ドクロ	
+I13901	KAIWA_DOKURO	ドクロ	
+I13903	KAIWA_DOKURO	%NAME%	
+I13905	KAIWA_DOKURO	%NAME%	
+I13907	KAIWA_DOKURO	ドクロ	
+I13909	KAIWA_DOKURO	ドクロ	
+I13910	KAIWA_DOKURO	%NAME%	
+I13911	KAIWA_DOKURO	ドクロ	
+I13913	KAIWA_DOKURO	ドクロ	
+I13916	KAIWA_DOKURO	ドクロ	
+I13918	KAIWA_DOKURO	桜	
+I13921	KAIWA_DOKURO	桜	
+I13923	KAIWA_DOKURO	ドクロ	
+I13925	KAIWA_DOKURO	ドクロ	
+I13927	KAIWA_DOKURO	ドクロ	
+I13929	KAIWA_DOKURO	桜	
+I13931	KAIWA_DOKURO	%NAME%	
+I13932	KAIWA_DOKURO	ドクロ	
+I13933	KAIWA_DOKURO	ドクロ	
+I13935	KAIWA_DOKURO	ドクロ	
+I13937	KAIWA_DOKURO	ドクロ	
+I13939	KAIWA_DOKURO	桜	
+I13941	KAIWA_DOKURO	桜	
+I13943	KAIWA_DOKURO	ドクロ	
+I13945	KAIWA_DOKURO	桜	
+I13947	KAIWA_DOKURO	ドクロ	
+I13949	KAIWA_DOKURO	桜	
+I13950	KAIWA_DOKURO	%NAME%	
+I13951	KAIWA_DOKURO	ドクロ	
+I13952	KAIWA_DOKURO	ドクロ	
+I13954	KAIWA_DOKURO	ドクロ	
+I13956	KAIWA_DOKURO	%NAME%	
+I13958	KAIWA_DOKURO	ドクロ	
+I13960	KAIWA_DOKURO	ドクロ	
+I13961	KAIWA_DOKURO	%NAME%	
+I13962	KAIWA_DOKURO	ドクロ	
+I13967	KAIWA_ENOMOTO	榎本	
+I13970	KAIWA_ENOMOTO	榎本	
+I13972	KAIWA_ENOMOTO	榎本	
+I13974	KAIWA_ENOMOTO	榎本	
+I13975	KAIWA_ENOMOTO	榎本	
+I13977	KAIWA_ENOMOTO	榎本	
+I13980	KAIWA_ENOMOTO	榎本	
+I13982	KAIWA_ENOMOTO	榎本	
+I13984	KAIWA_ENOMOTO	榎本	
+I13986	KAIWA_ENOMOTO	榎本	
+I13987	KAIWA_ENOMOTO	榎本	
+I13988	KAIWA_ENOMOTO	榎本	
+I13989	KAIWA_ENOMOTO	榎本	
+I13991	KAIWA_ENOMOTO	榎本	
+I13993	KAIWA_ENOMOTO	榎本	
+I13995	KAIWA_ENOMOTO	榎本	
+I13997	KAIWA_ENOMOTO	榎本	
+I13998	KAIWA_ENOMOTO	榎本	
+I13999	KAIWA_ENOMOTO	榎本	
+I14001	KAIWA_ASABA	浅羽	
+I14004	KAIWA_ASABA	浅羽	
+I14006	KAIWA_ASABA	%NAME%	
+I14009	KAIWA_ASABA	浅羽	
+I14010	KAIWA_ASABA	%NAME%	
+I14014	KAIWA_ASABA	浅羽	
+I14015	KAIWA_ASABA	%NAME%	
+I14017	KAIWA_ASABA	%NAME%	
+I14018	KAIWA_ASABA	浅羽	
+I14019	KAIWA_ASABA	%NAME%	
+I14021	KAIWA_ASABA	浅羽	
+I14023	KAIWA_ASABA	イリヤ	
+I14026	KAIWA_ASABA	浅羽	
+I14028	KAIWA_ASABA	イリヤ	
+I14031	KAIWA_ASABA	浅羽	
+I14033	KAIWA_ASABA	イリヤ	
+I14035	KAIWA_ASABA	イリヤ	
+I14036	KAIWA_ASABA	%NAME%	
+I14037	KAIWA_ASABA	浅羽	
+I14038	KAIWA_ASABA	浅羽	
+I14040	KAIWA_ASABA	浅羽	
+I14042	KAIWA_ASABA	榎本	
+I14044	KAIWA_ASABA	榎本	
+I14046	KAIWA_ASABA	榎本	
+I14048	KAIWA_ASABA	浅羽	
+I14050	KAIWA_ASABA	浅羽	
+I14051	KAIWA_ASABA	%NAME%	
+I14052	KAIWA_ASABA	浅羽	
+I14053	KAIWA_ASABA	浅羽	
+I14055	KAIWA_ASABA	浅羽	
+I14057	KAIWA_ASABA	浅羽	
+I14059	KAIWA_ASABA	浅羽	
+I14061	KAIWA_ASABA	浅羽	
+I14062	KAIWA_ASABA	浅羽	
+I14065	YUGI		
+I14105	ADDBK_EVENT	浅羽	emi
+I14107	ADDBK_EVENT	浅羽	emi
+I14109	ADDBK_EVENT	イリヤ	kintyo
+I14111	ADDBK_EVENT	%NAME%	sinken
+I14112	ADDBK_EVENT	%NAME%	sinken
+I14120	KAIWA_IRIYA	イリヤ	
+I14126	KAIWA_IRIYA	イリヤ	
+I14132	KAIWA_IRIYA	イリヤ	
+I14133	KAIWA_IRIYA	%NAME%	
+I14136	KAIWA_IRIYA	イリヤ	
+I14137	KAIWA_IRIYA	%NAME%	
+I14140	KAIWA_IRIYA	イリヤ	
+I14141	KAIWA_IRIYA	%NAME%	
+I14143	KAIWA_IRIYA	%NAME%	
+I14145	KAIWA_IRIYA	イリヤ	
+I14146	KAIWA_IRIYA	%NAME%	
+I14147	KAIWA_IRIYA	イリヤ	
+I14149	KAIWA_IRIYA	%NAME%	
+I14151	KAIWA_IRIYA	浅羽	
+I14154	KAIWA_IRIYA	イリヤ	
+I14157	KAIWA_IRIYA	イリヤ	
+I14159	KAIWA_IRIYA	イリヤ	
+I14160	KAIWA_IRIYA	%NAME%	
+I14162	KAIWA_IRIYA	イリヤ	
+I14164	KAIWA_IRIYA	イリヤ	
+I14166	KAIWA_IRIYA	イリヤ	
+I14167	KAIWA_IRIYA	イリヤ	
+I14168	KAIWA_IRIYA	イリヤ	
+I14169	KAIWA_IRIYA	%NAME%	
+I14171	KAIWA_IRIYA	%NAME%	
+I14173	KAIWA_IRIYA	イリヤ	
+I14176	KAIWA_IRIYA	イリヤ	
+I14178	KAIWA_IRIYA	イリヤ	
+I14179	KAIWA_IRIYA	イリヤ	
+I14180	KAIWA_IRIYA	イリヤ	
+I14184	KAIWA_ASABA	浅羽	
+I14187	KAIWA_ASABA	浅羽	
+I14188	KAIWA_ASABA	%NAME%	
+I14191	KAIWA_ASABA	浅羽	
+I14192	KAIWA_ASABA	%NAME%	
+I14194	KAIWA_ASABA	浅羽	
+I14195	KAIWA_ASABA	%NAME%	
+I14196	KAIWA_ASABA	%NAME%	
+I14197	KAIWA_ASABA	浅羽	
+I14198	KAIWA_ASABA	%NAME%	
+I14200	KAIWA_ASABA	浅羽	
+I14202	KAIWA_ASABA	イリヤ	
+I14204	KAIWA_ASABA	浅羽	
+I14206	KAIWA_ASABA	イリヤ	
+I14208	KAIWA_ASABA	浅羽	
+I14210	KAIWA_ASABA	イリヤ	
+I14212	KAIWA_ASABA	イリヤ	
+I14213	KAIWA_ASABA	%NAME%	
+I14214	KAIWA_ASABA	浅羽	
+I14215	KAIWA_ASABA	浅羽	
+I14217	KAIWA_ASABA	浅羽	
+I14219	KAIWA_ASABA	榎本	
+I14222	KAIWA_ASABA	榎本	
+I14224	KAIWA_ASABA	榎本	
+I14226	KAIWA_ASABA	浅羽	
+I14228	KAIWA_ASABA	浅羽	
+I14229	KAIWA_ASABA	%NAME%	
+I14230	KAIWA_ASABA	浅羽	
+I14231	KAIWA_ASABA	浅羽	
+I14233	KAIWA_ASABA	浅羽	
+I14235	KAIWA_ASABA	浅羽	
+I14237	KAIWA_ASABA	浅羽	
+I14239	KAIWA_ASABA	浅羽	
+I14240	KAIWA_ASABA	浅羽	
+I14242	KAIWA_RYUJI	竜児	
+I14244	KAIWA_RYUJI	竜児	
+I14246	KAIWA_RYUJI	竜児	
+I14247	KAIWA_RYUJI	%NAME%	
+I14249	KAIWA_RYUJI	竜児	
+I14250	KAIWA_RYUJI	%NAME%	
+I14252	KAIWA_RYUJI	大河	
+I14254	KAIWA_RYUJI	%NAME%	
+I14255	KAIWA_RYUJI	%NAME%	
+I14257	KAIWA_RYUJI	竜児	
+I14258	KAIWA_RYUJI	竜児	
+I14260	KAIWA_RYUJI	竜児	
+I14262	KAIWA_RYUJI	榎本	
+I14264	KAIWA_RYUJI	榎本	
+I14266	KAIWA_RYUJI	竜児	
+I14268	KAIWA_RYUJI	榎本	
+I14269	KAIWA_RYUJI	%NAME%	
+I14270	KAIWA_RYUJI	竜児	
+I14272	KAIWA_RYUJI	竜児	
+I14274	KAIWA_RYUJI	祐作	
+I14277	KAIWA_RYUJI	竜児	
+I14280	KAIWA_RYUJI	祐作	
+I14282	KAIWA_RYUJI	竜児	
+I14283	KAIWA_RYUJI	%NAME%	
+I14284	KAIWA_RYUJI	%NAME%	
+I14285	KAIWA_RYUJI	竜児	
+I14286	KAIWA_RYUJI	竜児	
+I14288	KAIWA_RYUJI	竜児	
+I14290	KAIWA_RYUJI	竜児	
+I14292	KAIWA_RYUJI	竜児	
+I14294	KAIWA_RYUJI	竜児	
+I14296	KAIWA_RYUJI	竜児	
+I14297	KAIWA_RYUJI	竜児	
+I14298	KAIWA_RYUJI	竜児	
+I14301	KAIWA_KITAMURA	祐作	
+I14303	KAIWA_KITAMURA	大河	
+I14306	KAIWA_KITAMURA	春香	
+I14309	KAIWA_KITAMURA	祐作	
+I14311	KAIWA_KITAMURA	大河	
+I14312	KAIWA_KITAMURA	%NAME%	
+I14313	KAIWA_KITAMURA	祐作	
+I14315	KAIWA_KITAMURA	祐作	
+I14317	KAIWA_KITAMURA	朱浬	
+I14320	KAIWA_KITAMURA	朱浬	
+I14322	KAIWA_KITAMURA	祐作	
+I14324	KAIWA_KITAMURA	朱浬	
+I14326	KAIWA_KITAMURA	大河	
+I14327	KAIWA_KITAMURA	%NAME%	
+I14329	KAIWA_KITAMURA	大河	
+I14330	KAIWA_KITAMURA	祐作	
+I14331	KAIWA_KITAMURA	祐作	
+I14333	KAIWA_KITAMURA	祐作	
+I14335	KAIWA_KITAMURA	大河	
+I14337	KAIWA_KITAMURA	祐作	
+I14339	KAIWA_KITAMURA	陸	
+I14342	KAIWA_KITAMURA	大河	
+I14343	KAIWA_KITAMURA	%NAME%	
+I14344	KAIWA_KITAMURA	祐作	
+I14346	KAIWA_KITAMURA	祐作	
+I14348	KAIWA_KITAMURA	祐作	
+I14350	KAIWA_KITAMURA	祐作	
+I14352	KAIWA_KITAMURA	祐作	
+I14353	KAIWA_KITAMURA	祐作	
+I14354	KAIWA_KITAMURA	祐作	
+I14357	OBJ_VEC	小萌	
+I14360	OBJ_VEC	上条	
+I14362	OBJ_VEC	%NAME%	
+I14364	OBJ_VEC	上条	
+I14367	OBJ_VEC	小萌	
+I14369	OBJ_VEC	上条	
+I14371	OBJ_VEC	小萌	
+I14372	OBJ_VEC	小萌	
+I14374	OBJ_VEC	小萌	
+I14376	OBJ_VEC	陸	
+I14378	OBJ_VEC	上条	
+I14380	OBJ_VEC	上条	
+I14382	OBJ_VEC	陸	
+I14385	OBJ_VEC	サバト	
+I14387	OBJ_VEC	%NAME%	
+I14388	OBJ_VEC	小萌	
+I14389	OBJ_VEC	サバト	
+I14392	OBJ_VEC	小萌	
+I14394	OBJ_VEC	小萌	
+I14396	OBJ_VEC	小萌	
+I14397	OBJ_VEC	小萌	
+I14430	KAIWA_RORENSU	ロレンス	
+I14435	KAIWA_RORENSU	ロレンス	
+I14436	KAIWA_RORENSU	ロレンス	
+I14441	KAIWA_RORENSU	ロレンス	
+I14442	KAIWA_RORENSU	ロレンス	
+I14443	KAIWA_RORENSU	ロレンス	
+I14444	KAIWA_RORENSU	ロレンス	
+I14445	KAIWA_RORENSU	ロレンス	
+I14447	KAIWA_RORENSU	ロレンス	
+I14448	KAIWA_RORENSU	ロレンス	
+I14449	KAIWA_RORENSU	ロレンス	
+I14454	KAIWA_HORO	ホロ	nasi
+I14457	KAIWA_HORO	%NAME%	emi
+I14458	KAIWA_HORO	ホロ	nasi
+I14460	KAIWA_HORO	ホロ	warai_nasi
+I14461	KAIWA_HORO	%NAME%	emi
+I14462	KAIWA_HORO	ホロ	nasi
+I14470	KAIWA_HORO		
+I14473	KAIWA_HORO	%NAME%	emi
+I14474	KAIWA_HORO	ホロ	warai_nasi
+I14476	KAIWA_HORO	%NAME%	sinken
+I14477	KAIWA_HORO	%NAME%	sinken
+I14478	KAIWA_HORO	ホロ	nasi
+I14482	KAIWA_HORO	ホロ	warai_nasi
+I14484	KAIWA_HORO	ホロ	warai
+I14485	KAIWA_HORO	ホロ	warai
+I14486	KAIWA_HORO	ホロ	warai
+I14487	KAIWA_HORO	ホロ	warai
+I14488	KAIWA_HORO	ホロ	warai
+I14489	KAIWA_HORO	ホロ	warai
+I14491	KAIWA_HORO	ホロ	
+I14494	KAIWA_HORO	ホロ	
+I14495	KAIWA_HORO	ホロ	
+I14496	KAIWA_HORO	ホロ	
+I14497	KAIWA_HORO	ホロ	
+I14499	KAIWA_HORO	ホロ	
+I14500	KAIWA_HORO	ホロ	
+I14502	KAIWA_HORO	ホロ	
+I14509	ADDOK_CANCEL	ホロ	normal
+I14511	KAIWA_SYANA	シャナ	
+I14513	KAIWA_SYANA	シャナ	
+I14514	KAIWA_SYANA	シャナ	
+I14515	KAIWA_SYANA	シャナ	
+I14520	KAIWA_SYANA	シャナ	
+I14522	KAIWA_SYANA	アラストール	
+I14525	KAIWA_SYANA	アラストール	
+I14527	KAIWA_SYANA	シャナ	
+I14529	KAIWA_SYANA	アラストール	
+I14530	KAIWA_SYANA	シャナ	
+I14531	KAIWA_SYANA	アラストール	
+I14533	KAIWA_SYANA	シャナ	
+I14535	KAIWA_SYANA	アラストール	
+I14537	KAIWA_SYANA	シャナ	
+I14539	KAIWA_SYANA	アラストール	
+I14540	KAIWA_SYANA	%NAME%	
+I14543	KAIWA_SYANA	シャナ	
+I14545	KAIWA_SYANA	%NAME%	
+I14547	KAIWA_SYANA	シャナ	
+I14548	KAIWA_SYANA	アラストール	
+I14550	KAIWA_SYANA	シャナ	
+I14552	KAIWA_SYANA	シャナ	
+I14554	KAIWA_SYANA	アラストール	
+I14556	KAIWA_SYANA	アラストール	
+I14558	KAIWA_SYANA	シャナ	
+I14560	KAIWA_SYANA	シャナ	
+I14561	KAIWA_SYANA	シャナ	
+I14562	KAIWA_SYANA	アラストール	
+I14564	KAIWA_SYANA	シャナ	
+I14566	KAIWA_SYANA	マージョリー	
+I14569	KAIWA_SYANA	マルコシアス	
+I14572	KAIWA_SYANA	マルコシアス	
+I14574	KAIWA_SYANA	マージョリー	
+I14577	KAIWA_SYANA	アラストール	
+I14578	KAIWA_SYANA	%NAME%	
+I14579	KAIWA_SYANA	シャナ	
+I14580	KAIWA_SYANA	アラストール	
+I14582	KAIWA_SYANA	シャナ	
+I14584	KAIWA_SYANA	シャナ	
+I14586	KAIWA_SYANA	シャナ	
+I14588	KAIWA_SYANA	シャナ	
+I14589	KAIWA_SYANA	%NAME%	
+I14590	KAIWA_SYANA	%NAME%	
+I14592	KAIWA_SYANA	アラストール	
+I14594	KAIWA_SYANA	シャナ	
+I14595	KAIWA_SYANA	シャナ	
+I14596	KAIWA_SYANA	アラストール	
+I14601	KAIWA_YASUKO	泰子	
+I14604	KAIWA_YASUKO	竜児	
+I14607	KAIWA_YASUKO	泰子	
+I14609	KAIWA_YASUKO	泰子	
+I14611	KAIWA_YASUKO	竜児	
+I14612	KAIWA_YASUKO	%NAME%	
+I14614	KAIWA_YASUKO	%NAME%	
+I14616	KAIWA_YASUKO	泰子	
+I14617	KAIWA_YASUKO	泰子	
+I14619	KAIWA_YASUKO	泰子	
+I14621	KAIWA_YASUKO	泰子	
+I14623	KAIWA_YASUKO	泰子	
+I14625	KAIWA_YASUKO	泰子	
+I14627	KAIWA_YASUKO	竜児	
+I14628	KAIWA_YASUKO	%NAME%	
+I14629	KAIWA_YASUKO	%NAME%	
+I14630	KAIWA_YASUKO	泰子	
+I14631	KAIWA_YASUKO	泰子	
+I14633	KAIWA_YASUKO	泰子	
+I14636	KAIWA_YASUKO	小萌	
+I14639	KAIWA_YASUKO	マージョリー	
+I14641	KAIWA_YASUKO	%NAME%	
+I14643	KAIWA_YASUKO	竜児	
+I14645	KAIWA_YASUKO	上条	
+I14648	KAIWA_YASUKO	悠二	
+I14650	KAIWA_YASUKO	%NAME%	
+I14651	KAIWA_YASUKO	泰子	
+I14653	KAIWA_YASUKO	泰子	
+I14655	KAIWA_YASUKO	竜児	
+I14657	KAIWA_YASUKO	小萌	
+I14659	KAIWA_YASUKO	竜児	
+I14662	KAIWA_YASUKO	上条	
+I14665	KAIWA_YASUKO	上条	
+I14667	KAIWA_YASUKO	小萌	
+I14668	KAIWA_YASUKO	泰子	
+I14670	KAIWA_MISAO	操緒	
+I14672	KAIWA_MISAO	操緒	
+I14674	KAIWA_MISAO	操緒	
+I14677	KAIWA_MISAO	操緒	
+I14679	KAIWA_MISAO	操緒	
+I14680	KAIWA_MISAO	%NAME%	
+I14681	KAIWA_MISAO	%NAME%	
+I14682	KAIWA_MISAO	操緒	
+I14684	KAIWA_MISAO	操緒	
+I14686	KAIWA_MISAO	操緒	
+I14688	KAIWA_MISAO	操緒	
+I14690	KAIWA_MISAO	操緒	
+I14691	KAIWA_MISAO	操緒	
+I14693	KAIWA_MISAO	操緒	
+I14695	KAIWA_MISAO	操緒	
+I14697	KAIWA_MISAO	操緒	
+I14699	KAIWA_MISAO	操緒	
+I14700	KAIWA_MISAO	%NAME%	
+I14701	KAIWA_MISAO	操緒	
+I14703	KAIWA_MISAO	操緒	
+I14705	KAIWA_MISAO	操緒	
+I14707	KAIWA_MISAO	操緒	
+I14709	KAIWA_MISAO	操緒	
+I14710	KAIWA_MISAO	操緒	
+I14712	CHAR_TALK	智春	
+I14714	CHAR_TALK	智春	
+I14716	CHAR_TALK	智春	
+I14718	CHAR_TALK	操緒	
+I14720	CHAR_TALK	智春	
+I14722	CHAR_TALK	智春	
+I14724	CHAR_TALK	操緒	
+I14726	CHAR_TALK	智春	
+I14727	CHAR_TALK	%NAME%	
+I14728	CHAR_TALK	智春	
+I14730	CHAR_TALK	智春	
+I14732	CHAR_TALK	智春	
+I14734	CHAR_TALK	智春	
+I14735	CHAR_TALK	%NAME%	
+I14736	CHAR_TALK	%NAME%	
+I14737	CHAR_TALK	智春	
+I14739	CHAR_TALK	智春	
+I14742	CHAR_TALK	智春	
+I14744	CHAR_TALK	智春	
+I14746	CHAR_TALK	智春	
+I14747	CHAR_TALK	智春	
+I14749	CHAR_TALK	智春	
+I14751	CHAR_TALK	智春	
+I14753	CHAR_TALK	智春	
+I14754	CHAR_TALK	智春	
+I14757	よくきたのぉ<BR>新しい品を　並べておいた<BR>見ていってくれんかや？	美琴	
+I14760	よくきたのぉ<BR>新しい品を　並べておいた<BR>見ていってくれんかや？	上条	
+I14762	よくきたのぉ<BR>新しい品を　並べておいた<BR>見ていってくれんかや？	美琴	
+I14764	よくきたのぉ<BR>新しい品を　並べておいた<BR>見ていってくれんかや？	上条	
+I14766	よくきたのぉ<BR>新しい品を　並べておいた<BR>見ていってくれんかや？	美琴	
+I14767	よくきたのぉ<BR>新しい品を　並べておいた<BR>見ていってくれんかや？	%NAME%	
+I14768	よくきたのぉ<BR>新しい品を　並べておいた<BR>見ていってくれんかや？	美琴	
+I14769	よくきたのぉ<BR>新しい品を　並べておいた<BR>見ていってくれんかや？	美琴	
+I14796	SYUKUTI_MENU		SYUKUTI_0
+I14799	SYUKUTI_MENU		SYUKUTI_1
+I14801	SYUKUTI_MENU		SYUKUTI_2
+I14803	SYUKUTI_MENU		SYUKUTI_3
+I14805	SYUKUTI_MENU		SYUKUTI_4
+I14809	SYUKUTI_MENU		SYUKUTI_6
+I14811	SYUKUTI_MENU		SYUKUTI_5
+I14815	SYUKUTI_MENU		
+I15082		裕人	
+I14846		キズナ	
+I14852		キズナ	
+I14854		キズナ	
+I14857		キズナ	
+I14859		キズナ	
+I14860		キズナ	
+I14861		キズナ	
+I14862		キズナ	
+I14864		キズナ	
+I14867		キズナ	
+I14869		キズナ	
+I14870		%NAME%	
+I14872		%NAME%	
+I14875		キズナ	
+I14877		%NAME%	
+I14879		キズナ	
+I14881		キズナ	
+I14883		キズナ	
+I14885		キズナ	
+I14887		キズナ	
+I14889		キズナ	
+I14891		キズナ	
+I14893		イリヤ	
+I14895		%NAME%	
+I14898		キズナ	
+I14900		キズナ	
+I14902		キズナ	
+I14904		キズナ	
+I14905		%NAME%	
+I14907		キズナ	
+I14910		キズナ	
+I14911		%NAME%	
+I14913		キズナ	
+I14915		キズナ	
+I14917		キズナ	
+I14919		キズナ	
+I14921		キズナ	
+I14937		インデックス	
+I14939		インデックス	
+I14943		インデックス	
+I14945		インデックス	
+I14947		%NAME%	
+I14948		%NAME%	
+I14950		インデックス	
+I14952		インデックス	
+I14954		インデックス	
+I14956		インデックス	
+I14958		インデックス	
+I14960		%NAME%	
+I14961		インデックス	
+I14963		インデックス	
+I14965		インデックス	
+I14967		インデックス	
+I14969		インデックス	
+I14971		インデックス	
+I14972		インデックス	
+I14974		インデックス	
+I14976		インデックス	
+I14978		インデックス	
+I14979		%NAME%	
+I14980		%NAME%	
+I14981		インデックス	
+I14982		インデックス	
+I14991		裕人	emi
+I14993		裕人	emi
+I14995		裕人	sinken
+I14999		裕人	emi
+I15002		%NAME%	odoroki
+I15004		春香	tere
+I15006		%NAME%	komari
+I15007		裕人	sinken
+I15009		春香	mekira
+I15010		%NAME%	sinken
+I15011		%NAME%	sinken
+I15012		裕人	sinken
+I15013		裕人	sinken
+I15014		%NAME%	emi
+I15018		春香	
+I15021		春香	
+I15024		裕人	
+I15027		春香	
+I15028		%NAME%	
+I15029		春香	
+I15032		春香	
+I15034		春香	
+I15036		春香	
+I15038		春香	
+I15040		春香	
+I15042		春香	
+I15044		春香	
+I15045		春香	
+I15047		春香	
+I15049		キノ	
+I15052		春香	
+I15054		春香	
+I15055		%NAME%	
+I15056		%NAME%	
+I15057		春香	
+I15058		%NAME%	
+I15060		春香	
+I15061		%NAME%	
+I15063		春香	
+I15065		春香	
+I15067		裕人	
+I15069		裕人	
+I15070		%NAME%	
+I15072		裕人	
+I15074		裕人	
+I15076		裕人	
+I15078		裕人	
+I15079		%NAME%	
+I15080		裕人	
+I15085		裕人	
+I15087		裕人	
+I15088		裕人	
+I15090		裕人	
+I15092		裕人	
+I15094		裕人	
+I15096		裕人	
+I15097		裕人	
+I15098		裕人	
+I15100		裕人	
+I15102		裕人	
+I15104		裕人	
+I15106		裕人	
+I15107		%NAME%	
+I15108		裕人	
+I15109		裕人	
+I15111		桜	emi
+I15112		桜	emi
+I15113		桜	emi
+I15114		%NAME%	odoroki
+I15116		ドクロ	warai
+I15117		ドクロ	warai
+I15118		%NAME%	odoroki
+I15119		%NAME%	odoroki
+I15121		ドクロ	
+I15123		ドクロ	
+I15125		ドクロ	
+I15127		%NAME%	
+I15128		%NAME%	
+I15130		ドクロ	
+I15132		ドクロ	
+I15133		%NAME%	
+I15134		ドクロ	
+I15136		ドクロ	
+I15139		ドクロ	
+I15141		桜	
+I15144		桜	
+I15146		ドクロ	
+I15148		ドクロ	
+I15150		ドクロ	
+I15152		桜	
+I15154		%NAME%	
+I15155		ドクロ	
+I15156		ドクロ	
+I15158		ドクロ	
+I15160		ドクロ	
+I15162		桜	
+I15164		桜	
+I15166		ドクロ	
+I15168		桜	
+I15170		ドクロ	
+I15172		桜	
+I15173		%NAME%	
+I15174		ドクロ	
+I15175		ドクロ	
+I15177		ドクロ	
+I15179		%NAME%	
+I15181		ドクロ	
+I15183		ドクロ	
+I15184		%NAME%	
+I15185		ドクロ	
+I15187		桜	
+I15189		桜	
+I15191		ドクロ	
+I15193		桜	
+I15195		ドクロ	
+I15197		ドクロ	
+I15199		桜	
+I15201		ドクロ	
+I15203		桜	
+I15204		ドクロ	
+I15205		桜	
+I15207		ドクロ	
+I15209		桜	
+I15211		ドクロ	
+I15213		桜	
+I15215		インデックス	
+I15217		春香	
+I15219		%NAME%	
+I15221		ドクロ	
+I15223		桜	
+I15224		桜	
+I15225		%NAME%	
+I15227		桜	
+I15229		小萌	
+I15232		ドクロ	
+I15234		小萌	
+I15236		ドクロ	
+I15238		桜	
+I15240		桜	
+I15243		ドクロ	
+I15244		%NAME%	
+I15246		桜	
+I15248		桜	
+I15250		桜	
+I15252		ドクロ	
+I15254		ドクロ	
+I15256		桜	
+I15258		桜	
+I15260		ドクロ	
+I15262		桜	
+I15263		桜	
+I15264		%NAME%	
+I15267		奏	
+I15270		智春	
+I15273		奏	
+I15275		操緒	
+I15278		智春	
+I15281		操緒	
+I15283		智春	
+I15285		操緒	
+I15287		智春	
+I15288		%NAME%	
+I15289		奏	
+I15292		奏	
+I15294		奏	
+I15296		奏	
+I15298		奏	
+I15300		竜児	
+I15302		%NAME%	
+I15303		奏	
+I15305		奏/イリヤ	
+I15308		奏	
+I15310		イリヤ	
+I15312		奏	
+I15314		イリヤ	
+I15315		%NAME%	
+I15316		%NAME%	
+I15317		奏	
+I15319		奏	
+I15321		奏	
+I15323		奏	
+I15325		奏	
+I15327		奏	
+I15328		%NAME%	
+I15329		奏	
+I15331		キズナ	
+I15333		キズナ	
+I15334			
+I15335		キズナ	
+I15336		アラストール	
+I15338		%NAME%	
+I15340		キズナ	
+I15341		キズナ	
+I15342		キズナ	
+I15343			
+I15345		キズナ	
+I15346		%NAME%	
+I15347		キズナ	
+I15348			
+I15355		%NAME%	emi
+I15356			
+I15358		%NAME%	odoroki
+I15359			
+I15360		%NAME%	odoroki
+I15361		%NAME%	odoroki
+I15362			
+I15363			
+I15364			
+I15365			
+I15366			
+I15367			
+I15368			
+I15369			
+I15370		%NAME%	komari
+I15371			
+I15372			
+I15373		%NAME%	komari
+I15374		%NAME%	komari
+I15375			
+I15377		ようこ	normal
+I15382			
+I15383		%NAME%	odoroki
+I15384			
+I15385			
+I15386			
+I15387		%NAME%	odoroki
+I15388			
+I15389		%NAME%	komari
+I15390		%NAME%	komari
+I15391		%NAME%	emi
+I15392			
+I15394		%NAME%	komari
+I15395			
+I15396			
+I15398			
+I15401		%NAME%	emi
+I15402			
+I15403		%NAME%	sinken
+I15404			
+I15405		ようこ	
+I15408		ようこ	
+I15409		ようこ	
+I15412		ようこ	
+I15413		ようこ	
+I15414		ようこ	
+I15417			
+I15418		ようこ	
+I15419		ようこ	
+I15420		ようこ	
+I15422		ようこ	
+I15424		%NAME%	komari
+I15425		%NAME%	komari
+I15426		%NAME%	komari
+I15458		キノ	
+I15463		キノ	
+I15464		キノ	
+I15470		キノ	
+I15472		%NAME%	
+I15475		キノ	
+I15477		キノ	
+I15479		キノ	
+I15481		%NAME%	
+I15483		キノ	
+I15484		%NAME%	
+I15486		キノ	
+I15488		竜児	
+I15491		キノ	
+I15493		竜児	
+I15496		シャナ	
+I15499		アラストール	
+I15502		竜児	
+I15503		%NAME%	
+I15505		キノ	
+I15507		%NAME%	
+I15509		%NAME%	
+I15511		キノ	
+I15513		キノ	
+I15515		キノ	
+I15517		キノ	
+I15519		キノ	
+I15520		キノ	
+I15521		キノ	
+I15523		キノ	
+I15525		キノ	
+I15526		%NAME%	
+I15529		キノ	
+I15531		キノ	
+I15533		キノ	
+I15534		キノ	
+I15535		キノ	
+I15537		キノ	
+I15539		キノ	
+I15541		キノ	
+I15543		キノ	
+I15545		キノ	
+I15546		%NAME%	
+I15547		キノ	
+I15548		キノ	
+I15552		エルメス	
+I15555		エルメス	
+I15557		キノ	
+I15558			
+I15560		キノ	
+I15562		エルメス	
+I15564		キノ	
+I15566		エルメス	
+I15567		%NAME%	
+I15568		エルメス	
+I15570		エルメス	
+I15572		シズ	
+I15575		キノ	
+I15577		陸	
+I15580		キノ	
+I15582		陸	
+I15584		エルメス	
+I15586		陸	
+I15588		%NAME%	
+I15589		エルメス	
+I15590		エルメス	
+I15592		エルメス	
+I15594		水前寺	
+I15597		水前寺	
+I15600		水前寺	
+I15602		水前寺	
+I15604		エルメス	
+I15606		朱浬	
+I15609		エルメス	
+I15610		エルメス	
+I15612		エルメス	
+I15614		エルメス	
+I15616		エルメス	
+I15618		エルメス	
+I15620		エルメス	
+I15621		%NAME%	
+I15622		エルメス	
+I15623		エルメス	
+I15625		エルメス	
+I15627		エルメス	
+I15629		エルメス	
+I15630		エルメス	
+I15633		シズ	
+I15634		%NAME%	
+I15636		シズ	
+I15638		%NAME%	
+I15640		シズ	
+I15641		%NAME%	
+I15642		%NAME%	
+I15643		%NAME%	
+I15644		シズ	
+I15646		シズ	
+I15648		シャナ	
+I15650		シャナ	
+I15653		シャナ	
+I15655		シズ	
+I15656		%NAME%	
+I15657		シズ	
+I15658		シズ	
+I15660		シズ	
+I15662		シズ	
+I15664		シズ	
+I15666		シズ	
+I15667		%NAME%	
+I15668		シズ	
+I15669		シズ	
+I15670		シズ	
+I15672		シズ	
+I15674		シズ	
+I15676		シズ	
+I15678		シズ	
+I15680		シズ	
+I15682		シズ	
+I15683		シズ	
+I15684		シズ	
+I15687		陸	
+I15688		%NAME%	
+I15689		%NAME%	
+I15690		%NAME%	
+I15692		陸	
+I15694		陸	
+I15696		陸	
+I15697		陸	
+I15699		陸	
+I15701		ドクロ	
+I15704		ドクロ	
+I15706		陸	
+I15708		陸	
+I15710		ドクロ	
+I15713		ドクロ	
+I15714		%NAME%	
+I15715		陸	
+I15716		陸	
+I15718		陸	
+I15720		操緒	
+I15722		%NAME%	
+I15724		陸	
+I15725		%NAME%	
+I15726		%NAME%	
+I15727		%NAME%	
+I15729		陸	
+I15730		陸	
+I15732		陸	
+I15734		浅羽	
+I15737		イリヤ	
+I15740		浅羽	
+I15744		浅羽	
+I15746		イリヤ	
+I15749		イリヤ	
+I15751		浅羽	
+I15753		イリヤ	
+I15754		%NAME%	
+I15755		陸	
+I15757		陸	
+I15759		陸	
+I15761		陸	
+I15763		陸	
+I15764		陸	
+I15765		陸	
+I15768		サバト	
+I15771		サバト	
+I15773		サバト	
+I15775		シャナ	
+I15777		アラストール	
+I15779		サバト	
+I15780		%NAME%	
+I15781		サバト	
+I15782		サバト	
+I15784		サバト	
+I15786		上条	
+I15789		上条	
+I15791		サバト	
+I15793		上条	
+I15795		サバト	
+I15797		サバト	
+I15799		上条	
+I15801		%NAME%	
+I15802		サバト	
+I15804		サバト	
+I15806		大河	
+I15809		シャナ	
+I15811		サバト	
+I15812		%NAME%	
+I15813		サバト	
+I15814		サバト	
+I15816		サバト	
+I15818		サバト	
+I15820		サバト	
+I15821		%NAME%	
+I15823		サバト	
+I15824		%NAME%	
+I15825		サバト	
+I15826		サバト	
+I15828		悠二	
+I15831		悠二	
+I15833		%NAME%	
+I15835		悠二	
+I15836		%NAME%	
+I15839		悠二	
+I15840		%NAME%	
+I15842		悠二	
+I15843		悠二	
+I15845		悠二	
+I15847		悠二	
+I15849		悠二	
+I15851		悠二	
+I15853		悠二	
+I15854		悠二	
+I15855		悠二	
+I15857		悠二	
+I15859		悠二	
+I15861		悠二	
+I15863		悠二	
+I15864		悠二	
+I15865		悠二	
+I15867		悠二	
+I15869		シャナ	
+I15871		%NAME%	
+I15873		シャナ	
+I15875		悠二	
+I15877		シャナ	
+I15878		悠二	
+I15880		悠二	
+I15882		悠二	
+I15884		悠二	
+I15886		悠二	
+I15888		悠二	
+I15889		悠二	
+I15890		悠二	
+I15893		マージョリー	
+I15895		%NAME%	
+I15898		マージョリー	
+I15899		%NAME%	
+I15900		%NAME%	
+I15902		マルコシアス	
+I15905		マルコシアス	
+I15906		マージョリー	
+I15907		マルコシアス	
+I15909		マージョリー	
+I15912		マージョリー	
+I15915		マージョリー	
+I15918		マルコシアス	
+I15920		%NAME%	
+I15921		マージョリー	
+I15922		マルコシアス	
+I15926		美夏	
+I15928		%NAME%	
+I15929		%NAME%	
+I15931		美夏	
+I15932		美夏	
+I15934		美夏	
+I15936		美夏	
+I15937		%NAME%	
+I15939		美夏	
+I15941		美夏	
+I15942		美夏	
+I15943		%NAME%	
+I15946			
+I15996	KAIWA_KAMIJO	上条	
+I16245	KAIWA_KAMIJO	%NAME%	
+I16007	KAIWA_KAMIJO	上条	
+I16008	KAIWA_KAMIJO	上条	
+I16009	KAIWA_KAMIJO	上条	
+I16013	KAIWA_KAMIJO	上条	
+I16016	KAIWA_KAMIJO	インデックス	
+I16019	KAIWA_KAMIJO	上条	
+I16021	KAIWA_KAMIJO	インデックス	
+I16024	KAIWA_KAMIJO	上条	
+I16025	KAIWA_KAMIJO	上条	
+I16026	KAIWA_KAMIJO	上条	
+I16028	KAIWA_KAMIJO	上条	
+I16031	KAIWA_KAMIJO	上条	
+I16033	KAIWA_KAMIJO	上条	
+I16034	KAIWA_KAMIJO	上条	
+I16036	KAIWA_KAMIJO	上条	
+I16038	KAIWA_KAMIJO	上条	
+I16040	KAIWA_KAMIJO	上条	
+I16041	KAIWA_KAMIJO	%NAME%	
+I16043	KAIWA_KAMIJO	上条	
+I16045	KAIWA_KAMIJO	上条	
+I16047	KAIWA_KAMIJO	上条	
+I16049	KAIWA_KAMIJO	上条	
+I16051	KAIWA_KAMIJO	上条	
+I16053	KAIWA_KAMIJO	上条	
+I16054	KAIWA_KAMIJO	上条	
+I16055	KAIWA_KAMIJO	上条	
+I16057	KAIWA_KAMIJO	上条	
+I16059	KAIWA_KAMIJO	上条	
+I16061	KAIWA_KAMIJO	上条	
+I16062	KAIWA_KAMIJO	上条	
+I16066	KAIWA_TAIGA	大河	
+I16068	KAIWA_TAIGA	大河	
+I16070	KAIWA_TAIGA	大河	
+I16072	KAIWA_TAIGA	%NAME%	
+I16074	KAIWA_TAIGA	大河	
+I16075	KAIWA_TAIGA	%NAME%	
+I16078	KAIWA_TAIGA	シャナ	
+I16081	KAIWA_TAIGA	シャナ	
+I16083	KAIWA_TAIGA	大河	
+I16084	KAIWA_TAIGA	%NAME%	
+I16086	KAIWA_TAIGA	大河	
+I16087	KAIWA_TAIGA	%NAME%	
+I16089	KAIWA_TAIGA	大河	
+I16091	KAIWA_TAIGA	大河	
+I16093	KAIWA_TAIGA	シャナ	
+I16095	KAIWA_TAIGA	%NAME%	
+I16097	KAIWA_TAIGA	大河	
+I16099	KAIWA_TAIGA	シャナ	
+I16100	KAIWA_TAIGA	%NAME%	
+I16101	KAIWA_TAIGA	大河	
+I16102	KAIWA_TAIGA	%NAME%	
+I16104	KAIWA_TAIGA	大河	
+I16106	KAIWA_TAIGA	大河	
+I16107	KAIWA_TAIGA	%NAME%	
+I16108	KAIWA_TAIGA	%NAME%	
+I16110	KAIWA_TAIGA	大河	
+I16112	KAIWA_TAIGA	大河	
+I16113	KAIWA_TAIGA	%NAME%	
+I16115	KAIWA_TAIGA	大河	
+I16116	KAIWA_TAIGA	%NAME%	
+I16117	KAIWA_TAIGA	大河	
+I16118	KAIWA_TAIGA	大河	
+I16120	KAIWA_TAIGA	大河	
+I16123	KAIWA_TAIGA	大河	
+I16125	KAIWA_TAIGA	大河	
+I16127	KAIWA_TAIGA	大河	
+I16128	KAIWA_TAIGA	%NAME%	
+I16129	KAIWA_TAIGA	大河	
+I16132	KAIWA_MINORI	実乃梨	
+I16135	KAIWA_MINORI	大河	
+I16138	KAIWA_MINORI	実乃梨	
+I16140	KAIWA_MINORI	大河	
+I16142	KAIWA_MINORI	竜児	
+I16145	KAIWA_MINORI	実乃梨	
+I16147	KAIWA_MINORI	竜児	
+I16148	KAIWA_MINORI	%NAME%	
+I16149	KAIWA_MINORI	実乃梨	
+I16151	KAIWA_MINORI	実乃梨	
+I16153	KAIWA_MINORI	実乃梨	
+I16155	KAIWA_MINORI	実乃梨	
+I16157	KAIWA_MINORI	竜児	
+I16159	KAIWA_MINORI	竜児	
+I16161	KAIWA_MINORI	竜児	
+I16162	KAIWA_MINORI	%NAME%	
+I16163	KAIWA_MINORI	実乃梨	
+I16165	KAIWA_MINORI	実乃梨	
+I16167	KAIWA_MINORI	実乃梨	
+I16169	KAIWA_MINORI	実乃梨	
+I16171	KAIWA_MINORI	実乃梨	
+I16172	KAIWA_MINORI	%NAME%	
+I16174	KAIWA_MINORI	実乃梨	
+I16175	KAIWA_MINORI	%NAME%	
+I16176	KAIWA_MINORI	実乃梨	
+I16178	KAIWA_MINORI	実乃梨	
+I16180	KAIWA_MINORI	実乃梨	
+I16182	KAIWA_MINORI	実乃梨	
+I16183	KAIWA_MINORI	実乃梨	
+I16186	KAIWA_SYURI	朱浬	
+I16189	KAIWA_SYURI	朱浬	
+I16190	KAIWA_SYURI	%NAME%	
+I16191	KAIWA_SYURI	朱浬	
+I16193	KAIWA_SYURI	朱浬	
+I16195	KAIWA_SYURI	朱浬	
+I16197	KAIWA_SYURI	朱浬	
+I16199	KAIWA_SYURI	朱浬	
+I16200	KAIWA_SYURI	朱浬	
+I16202	KAIWA_SYURI	朱浬	
+I16204	KAIWA_SYURI	朱浬	
+I16205	KAIWA_SYURI	%NAME%	
+I16206	KAIWA_SYURI	%NAME%	
+I16207	KAIWA_SYURI	朱浬	
+I16209	KAIWA_SYURI	朱浬	
+I16211	KAIWA_SYURI	朱浬	
+I16213	KAIWA_SYURI	朱浬	
+I16215	KAIWA_SYURI	朱浬	
+I16216	KAIWA_SYURI	朱浬	
+I16219	KAIWA_SUIZENJI	水前寺	
+I16222	KAIWA_SUIZENJI	水前寺	
+I16224	KAIWA_SUIZENJI	水前寺	
+I16227	KAIWA_SUIZENJI	水前寺	
+I16229	KAIWA_SUIZENJI	水前寺	
+I16231	KAIWA_SUIZENJI	%NAME%	
+I16232	KAIWA_SUIZENJI	%NAME%	
+I16233	KAIWA_SUIZENJI	水前寺	
+I16234	KAIWA_SUIZENJI	水前寺	
+I16236	KAIWA_SUIZENJI	水前寺	
+I16238	KAIWA_SUIZENJI	水前寺	
+I16240	KAIWA_SUIZENJI	水前寺	
+I16242	KAIWA_SUIZENJI	水前寺	
+I16244	KAIWA_SUIZENJI	水前寺	
+I16246	KAIWA_SUIZENJI	水前寺	
+I16247	KAIWA_SUIZENJI	水前寺	
+I16249	KAIWA_SUIZENJI	水前寺	
+I16251	KAIWA_SUIZENJI	水前寺	
+I16253	KAIWA_SUIZENJI	水前寺	
+I16255	KAIWA_SUIZENJI	水前寺	
+I16257	KAIWA_SUIZENJI	水前寺	
+I16258	KAIWA_SUIZENJI	水前寺	
+I16332	EVENT01_09	キズナ	
+I16337	EVENT01_09	%NAME%	
+I16339	EVENT01_09	%NAME%	
+I16342	EVENT01_09	キズナ	
+I16344	EVENT01_09	%NAME%	
+I16346	EVENT01_09	キズナ	
+I16355	EVENT01_09	イリヤ	
+I16358	EVENT01_09	%NAME%	
+I16363	EVENT01_09	%NAME%	
+I16366	EVENT01_09	シャナ	
+I16369	EVENT01_09	アラストール	
+I16372	EVENT01_09	アラストール	
+I16373	EVENT01_09	%NAME%	
+I16375	EVENT01_09	キズナ	
+I16376	EVENT01_09	%NAME%	
+I16378	EVENT01_09	シャナ	
+I16380	EVENT01_09	シャナ	
+I16382	EVENT01_09	シャナ	
+I16395	EVENT01_12	キズナ	
+I16397	EVENT01_12	キズナ	
+I16399	EVENT01_12	シャナ	
+I16401	EVENT01_12	シャナ	
+I16403	EVENT01_12	アラストール	
+I16405	EVENT01_12	アラストール	
+I16407	EVENT01_12	キズナ	
+I16409	EVENT01_12	シャナ	
+I16411	EVENT01_12	シャナ	
+I16413	EVENT01_12	キズナ	
+I16415	EVENT01_12	シャナ	
+I16417	EVENT01_12	キズナ	
+I16419	EVENT01_12	キズナ	
+I16421	EVENT01_12	%NAME%	
+I16424	EVENT01_12	シャナ	
+I16426	EVENT01_12	シャナ	
+I16427	EVENT01_12	%NAME%	
+I16429	EVENT01_12	%NAME%	
+I16431	EVENT01_12	シャナ	
+I16432	EVENT01_12	%NAME%	
+I16434	EVENT01_12	キズナ	
+I16435	EVENT01_12	%NAME%	
+I16437	EVENT01_12	キズナ	
+I16439	EVENT01_12	シャナ	
+I16440	EVENT01_12	%NAME%	
+I16442	EVENT01_12	キズナ	
+I16443	EVENT01_12	%NAME%	
+I16445	EVENT01_12	キズナ	
+I16447	EVENT01_12	キズナ	
+I16449	EVENT01_12		
+I16481	EVENT01_01	キズナ	
+I16486	EVENT01_01	%NAME%	
+I16497	EVENT01_01	%NAME%	
+I16499	EVENT01_01	%NAME%	
+I16512	EVENT01_02	キズナ	
+I16515	EVENT01_02	キズナ	
+I16517	EVENT01_02	%NAME%	
+I16524	EVENT01_02	%NAME%	
+I16526	EVENT01_02	？？？	
+I16535	BATTLE01	？？？	
+I16536	BATTLE01	%NAME%	
+I16538	BATTLE01	シャナ	
+I16543	EVENT01_03	%NAME%	
+I16545	EVENT01_03	キズナ	
+I16547	EVENT01_03	%NAME%	
+I16548	EVENT01_03	%NAME%	
+I16550	EVENT01_03	シャナ	
+I16552	EVENT01_03	キズナ	
+I16554	EVENT01_03	シャナ	
+I16556	EVENT01_03	シャナ	
+I16558	EVENT01_03	キズナ	
+I16559	EVENT01_03	%NAME%	
+I16561	EVENT01_03	キズナ	
+I16563	EVENT01_03	シャナ	
+I16565	EVENT01_03	キズナ	
+I16567	EVENT01_03	シャナ	
+I16568	EVENT01_03	%NAME%	
+I16573	EVENT01_03	キズナ	
+I16583	EVENT_DEBUG_2001		
+I16633	LOCK		
+I16636	LOCK	アラストール	
+I16641	LOCK	%NAME%	
+I16643	LOCK		
+I16649	EVENT_SCHOOL		
+I16654	EVENT01_04	%NAME%	
+I16656	EVENT01_04	%NAME%	
+I16661	EVENT01_04	%NAME%	
+I16665	EVENT01_04	シャナ	
+I16668	EVENT01_04	シャナ	
+I16669	EVENT01_04	%NAME%	
+I16672	EVENT01_04	シャナ	
+I16674	EVENT01_04	アラストール	
+I16676	EVENT01_04	アラストール	
+I16677	EVENT01_04	%NAME%	
+I16678	EVENT01_04	%NAME%	
+I16680	EVENT01_04	シャナ	
+I16681	EVENT01_04		
+I16683	EVENT01_04	%NAME%	
+I16690	EVENT01_05	%NAME%	
+I16691	EVENT01_05	%NAME%	
+I16693	EVENT01_05	シャナ	
+I16694	EVENT01_05	%NAME%	
+I16699	EVENT01_05		
+I16701	EVENT01_05		
+I16703	KONJOU		
+I16705	TAIIKUKAN		
+I16711	EVENT01_06	%NAME%	
+I16718	EVENT01_06	シャナ	
+I16720	EVENT01_06	榎本	
+I16723	EVENT01_06	シャナ	
+I16725	EVENT01_06	シャナ	
+I16727	EVENT01_06	榎本	
+I16729	EVENT01_06	偽・榎本	
+I16731	EVENT01_06	シャナ	
+I16733	EVENT01_06	アラストール	
+I16734	EVENT01_06	%NAME%	
+I16735	EVENT01_06	シャナ	
+I16737	EVENT01_06	%NAME%	
+I16739	EVENT01_06	シャナ	
+I16748	BATTLE02	偽・榎本	
+I16752	BATTLE02	シャナ	
+I16753	BATTLE02	%NAME%	
+I16755	BATTLE02	シャナ	
+I16758	EVENT01_07	%NAME%	
+I16759	EVENT01_07	%NAME%	
+I16760	EVENT01_07	%NAME%	
+I16762	EVENT01_07	シャナ	
+I16767	EVENT01_08	シャナ	
+I16769	EVENT01_08	%NAME%	
+I16771	EVENT01_08	シャナ	
+I16772	EVENT01_08	%NAME%	
+I16776	STOP	シャナ	
+I16788	POOLSIDE	%NAME%	
+I16789	POOLSIDE	シャナ	
+I16790	POOLSIDE	%NAME%	
+I16791	POOLSIDE	アラストール	
+I16792	POOLSIDE	アラストール	
+I16793	POOLSIDE	%NAME%	
+I16794	POOLSIDE	シャナ	
+I16812	VALVE		
+I16815	VALVE		
+I16824	VALVE		
+I16825	VALVE	シャナ	
+I16828	VALVE	%NAME%	
+I16841	UNVALVE	%NAME%	
+I16843	UNVALVE	シャナ	
+I16849	GRAYCARD		
+I16851	GRAYCARD	%NAME%	
+I16852	GRAYCARD	シャナ	
+I16884	EVENT_SHELTER	%NAME%	
+I16894	EVENT_SHELTER	アラストール	
+I16896	EVENT_SHELTER	%NAME%	
+I16902	BLACKC_DOOR		
+I16903	BLACKC_DOOR	%NAME%	
+I16905	BLACKC_DOOR		
+I16955	BLACKCARD		
+I16967	BLACKC_DOOR		
+I16969	BLACKC_DOOR	%NAME%	
+I16974	BLACKC_DOOR		
+I16980	CLOSE_DOOR		
+I17027	VALVE		
+I17035	VALVE	%NAME%	
+I17043	AIRDUCT		
+I17044	AIRDUCT	%NAME%	
+I17045	AIRDUCT	シャナ	
+I17047	AIRDUCT	アラストール	
+I17051	AIRDUCT_LOOK	シャナ	
+I17053	AIRDUCT_LOOK	%NAME%	
+I17054	AIRDUCT_LOOK	%NAME%	
+I17056	AIRDUCT_LOOK	シャナ	
+I17058	AIRDUCT_LOOK	シャナ	
+I17060	CLOSE_DOOR		
+I17075	BLACKSUIT	%NAME%	
+I17077	BLACKSUIT	シャナ	
+I17131	EVENT_START	ステイル	
+I17137	EVENT_START	シズ	
+I17140	EVENT_START	ステイル	
+I17142	EVENT_START	シズ	
+I17159	THREE_CHANGE		
+I17164	THREE_CHANGE		
+I17215	EVENT02_02	シャナ	sinken
+I17219	EVENT02_02		
+I17228	EVENT02_02	%NAME%	
+I17236	EVENT02_02	キズナ	emi
+I17241	EVENT02_02	キズナ	
+I17245	EVENT02_02	キズナ	
+I17247	EVENT02_02	キズナ	
+I17248	EVENT02_02	%NAME%	
+I17251	EVENT02_02	キズナ	
+I17253	EVENT02_02	シャナ	
+I17256	EVENT02_02	イリヤ	
+I17258	EVENT02_02	%NAME%	
+I17262	EVENT02_06	%NAME%	
+I17265	EVENT02_06	シャナ	
+I17267	EVENT02_06	シャナ	
+I17269	EVENT02_06	シャナ	
+I17270	EVENT02_06	%NAME%	
+I17273	EVENT02_06	キズナ	
+I17274	EVENT02_06	%NAME%	
+I17280	EVENT02_06	%NAME%	
+I17283	EVENT02_06	キノ	
+I17289	EVENT02_06_2	%NAME%	
+I17291	EVENT02_06_2	キノ	
+I17292	EVENT02_06_2		
+I17293	EVENT02_06_2	%NAME%	
+I17295	EVENT02_06_2	キノ	
+I17296	EVENT02_06_2	%NAME%	
+I17302	EVENT03_01	キノ	
+I17304	EVENT03_01	キノ	
+I17306	EVENT03_01	%NAME%	
+I17308	EVENT03_01	キノ	
+I17311	EVENT03_01	シャナ	
+I17312	EVENT03_01	%NAME%	
+I17314	EVENT03_01	シャナ	
+I17316	EVENT03_01	キズナ	
+I17318	EVENT03_01	キズナ	
+I17320	EVENT03_01		
+I17387	DOG		
+I17392	ITEM_04		
+I17402	NPC		
+I17404	SAKE_NPC	住人	
+I17406	SAKE_NPC	%NAME%	
+I17410	SAKE_NPC	住人	
+I17411	SAKE_NPC	%NAME%	
+I17412	SAKE_NPC	住人	
+I17413	SAKE_NPC	%NAME%	
+I17415	SAKE_NPC	アラストール	
+I17417	SAKE_NPC	%NAME%	
+I17418	SAKE_NPC	住人	
+I17419	SAKE_NPC		
+I17420	SAKE_NPC	住人	
+I17421	SAKE_NPC	%NAME%	
+I17428	SAKE_NPC2	住人	
+I17437	DIRTYCOUNTRY	%NAME%	
+I17438	DIRTYCOUNTRY	アラストール	
+I17439	DIRTYCOUNTRY	イリヤ	
+I17441	DIRTYCOUNTRY	%NAME%	
+I17458	ITEM_05		
+I17488	KAIWA_ACCELERATOR	一方通行	futeki
+I17491	KAIWA_ACCELERATOR	一方通行	futeki
+I17493	KAIWA_ACCELERATOR	一方通行	futeki
+I17495	KAIWA_ACCELERATOR	一方通行	futeki
+I17498	KAIWA_ACCELERATOR	一方通行	sakebi
+I17500	KAIWA_ACCELERATOR	一方通行	futeki
+I17502	KAIWA_ACCELERATOR	一方通行	sakebi
+I17523	ACC_RESULT	一方通行	futeki
+I17529	ACC_RESULT	%NAME%	komari
+I17531	ACC_RESULT	一方通行	futeki
+I17534	ACC_RESULT	シャナ	sinken
+I17536	ACC_RESULT	%NAME%	sinken
+I17537	ACC_RESULT	%NAME%	sinken
+I17612	NPC1		
+I17621	SWITCH_CC		GOTO_NEXTMAP
+I17624	SWITCH_CC		STOP
+I17628	SWITCH_CC		
+I17630	SWITCH_CC		
+I17635	GOTO_NEXTMAP		
+I17640	UP_BRIDGE		
+I17667	BASCULE_BRIDGE	%NAME%	
+I17670	BASCULE_BRIDGE	シャナ	
+I17685	EVENT02_03	%NAME%	
+I17690	EVENT02_03	%NAME%	
+I17691	EVENT02_03	%NAME%	
+I17695	EVENT02_03	シャナ	
+I17697	EVENT02_03	シャナ	
+I17698	EVENT02_03	%NAME%	
+I17700	EVENT02_03	アラストール	
+I17703	EVENT02_03	シャナ	
+I17710	EVENT02_04_1	シズ	
+I17713	EVENT02_04_1	シャナ	
+I17715	EVENT02_04_1	シズ	
+I17718	EVENT02_04_1	アラストール	
+I17720	EVENT02_04_1	アラストール	
+I17722	EVENT02_04_1	偽・シズ	
+I17724	EVENT02_04_1	偽・シズ	
+I17726	EVENT02_04_1	偽・シズ	
+I17727	EVENT02_04_1	%NAME%	
+I17729	EVENT02_04_1	シャナ	
+I17738	EVENT02_04_2	偽・シズ	
+I17740	EVENT02_04_2	偽・シズ	
+I17744	EVENT02_04_2	シャナ	
+I17749	ME01		
+I17750	ME01	%NAME%	
+I17758	SAKE		
+I17760	SAKE	%NAME%	
+I17761	SAKE	%NAME%	
+I17765	GATE		
+I17768	CLOSE_DOOR		
+I17772	GOTO_NEXTMAP1		
+I17775	SWITCH2_PLR		
+I17778	ITEM_06		
+I17782	OPEN_DOOR1		
+I17845	EVENT03_02	シャナ	sinken
+I17849	EVENT03_02		
+I17857	EVENT03_02	キノ	muhyoujou
+I17859	EVENT03_02	シャナ	sinken
+I17861	EVENT03_02	キノ	muhyoujou
+I17870	EVENT03_02	キズナ	emi
+I17873	EVENT03_02	キズナ	emi
+I17875	EVENT03_02	キズナ	emi
+I17878	EVENT03_02	%NAME%	komari
+I17879	EVENT03_02	キノ	muhyoujou
+I17881	EVENT03_02	シャナ	sinken
+I17883	EVENT03_02	キノ	muhyoujou
+I17885	EVENT03_02	%NAME%	emi
+I17886	EVENT03_02	キズナ	emi
+I17888	EVENT03_02	%NAME%	sinken
+I17890	EVENT03_02	キズナ	tokuige
+I17892	EVENT03_02	シャナ	sinken
+I17897	EVENT03_06	キズナ	
+I17902	EVENT03_06	%NAME%	
+I17905	EVENT03_06	キノ	
+I17908	EVENT03_06	シャナ	
+I17910	EVENT03_06	%NAME%	
+I17911	EVENT03_06	%NAME%	
+I17920	EVENT03_06	インデックス	
+I17922	EVENT03_06	%NAME%	
+I17926	EVENT03_06_2	%NAME%	
+I17929	EVENT03_06_2	インデックス	
+I17931	EVENT03_06_2	%NAME%	
+I17934	EVENT03_06_2	インデックス	
+I17936	EVENT03_06_2	キズナ	
+I17939	EVENT03_06_2	%NAME%	
+I17947	EVENT04_01	インデックス	
+I17949	EVENT04_01	%NAME%	
+I17951	EVENT04_01	インデックス	
+I17952	EVENT04_01	インデックス	
+I17954	EVENT04_01	%NAME%	
+I17956	EVENT04_01	インデックス	
+I17957	EVENT04_01	%NAME%	
+I17958	EVENT04_01	%NAME%	
+I17960	EVENT04_01	インデックス	
+I17961	EVENT04_01	%NAME%	
+I17963	EVENT04_01	シャナ	
+I17965	EVENT04_01	%NAME%	
+I17967	EVENT04_01	シャナ	
+I17970	EVENT04_01	キズナ	
+I17972	EVENT04_01	シャナ	
+I17973	EVENT04_01	%NAME%	
+I17975	EVENT04_01	シャナ	
+I17977	EVENT04_01	アラストール	
+I17980	EVENT04_01	キノ	
+I17981	EVENT04_01	%NAME%	
+I17983	EVENT04_01	キズナ	
+I17985	EVENT04_01	キズナ	
+I17988	EVENT04_01		
+I17990	EVENT04_01		
+I17991	EVENT04_01		
+I17993	EVENT04_01		
+I17994	EVENT04_01		
+I18042	EVENT03_03	キノ	
+I18047	EVENT03_03	%NAME%	
+I18050	EVENT03_03	キノ	
+I18051	EVENT03_03	%NAME%	
+I18052	EVENT03_03	%NAME%	
+I18056	EVENT03_03	シャナ	
+I18059	EVENT03_03	キノ	
+I18062	EVENT03_03	イリヤ	
+I18064	EVENT03_03	%NAME%	
+I18067	EVENT03_03	シャナ	
+I18070	EVENT03_03	キノ	
+I18071	EVENT03_03	%NAME%	
+I18080	CARD_GET	%NAME%	
+I18083	CARD_GET		
+I18084	CARD_GET	%NAME%	
+I18085	CARD_GET	%NAME%	
+I18086	CARD_GET	アラストール	
+I18088	CARD_GET	%NAME%	
+I18089	CARD_GET	シャナ	
+I18090	CARD_GET	%NAME%	
+I18092	ITEM_01		
+I18097	ITEM_02		
+I18100	GET_CARD	%NAME%	
+I18101	GET_CARD	キノ	
+I18102	GET_CARD	%NAME%	
+I18103	GET_CARD		
+I18104	GET_CARD	%NAME%	
+I18105	GET_CARD	キノ	
+I18106	GET_CARD	%NAME%	
+I18107	GET_CARD	キノ	
+I18109	GET_CARD	シャナ	
+I18110	GET_CARD	%NAME%	
+I18111	GET_CARD		
+I18112	GET_CARD	%NAME%	
+I18118	GET_CARD	？？？	
+I18120	GET_CARD	%NAME%	
+I18121	GET_CARD	？？？	
+I18124	GET_CARD	%NAME%	
+I18125	GET_CARD	アラストール	
+I18126	GET_CARD	キノ	
+I18130	GET_CARD	%NAME%	
+I18132	GET_CARD	？？？	
+I18133	GET_CARD	%NAME%	
+I18134	GET_CARD	キノ	
+I18137	GOTO_BACK	%NAME%	
+I18138	GOTO_BACK	アラストール	
+I18139	GOTO_BACK	キノ	
+I18142	YOMIGAWA	キノ	
+I18143	YOMIGAWA	シャナ	
+I18144	YOMIGAWA	%NAME%	
+I18145	YOMIGAWA	アラストール	
+I18146	YOMIGAWA	キノ	
+I18151	YOMIGAWA	黄泉川	
+I18152	YOMIGAWA	%NAME%	
+I18153	YOMIGAWA	黄泉川	
+I18156	BACK_003_00	%NAME%	
+I18176	CARD_GET	%NAME%	
+I18182	CARD_GET		
+I18184	CARD_GET	%NAME%	
+I18186	CARD_GET	%NAME%	
+I18187	CARD_GET	アラストール	
+I18189	CARD_GET	%NAME%	
+I18191	CARD_GET	シャナ	
+I18193	CARD_GET	%NAME%	
+I18199	UNTISKILL	警備ロボ	
+I18203	UNTISKILL	%NAME%	emi
+I18205	UNTISKILL		
+I18206	UNTISKILL	警備ロボ	
+I18208	UNTISKILL	キノ	muhyoujou
+I18211	UNTISKILL	？？？	
+I18214	UNTISKILL	？？？	
+I18218	UNTISKILL	%NAME%	komari
+I18219	UNTISKILL	キノ	muhyoujou
+I18221	UNTISKILL	？？？	
+I18227	UNTISKILL	%NAME%	
+I18233	UNTISKILL	？？？	
+I18235	UNTISKILL	%NAME%	tukkomi
+I18236	UNTISKILL	？？？	
+I18239	UNTISKILL	%NAME%	komari
+I18240	UNTISKILL	%NAME%	komari
+I18242	UNTISKILL	シャナ	sinken
+I18246	UNTISKILL	警備ロボ	
+I18247	UNTISKILL	警備ロボ	
+I18248	UNTISKILL	%NAME%	komari
+I18249	UNTISKILL	キノ	muhyoujou
+I18250	UNTISKILL		
+I18251	UNTISKILL	%NAME%	
+I18254	UNTISKILL	警備ロボ	
+I18255	UNTISKILL	%NAME%	
+I18256	UNTISKILL	シャナ	
+I18257	UNTISKILL	キノ	
+I18314	EVENT03_04	%NAME%	
+I18321	EVENT03_04	ステイル	
+I18327	EVENT03_04	シャナ	
+I18330	EVENT03_04	ステイル	
+I18332	EVENT03_04	キノ	
+I18335	EVENT03_04	偽・ステイル	
+I18337	EVENT03_04	偽・ステイル	
+I18339	EVENT03_04	偽・ステイル	
+I18341	EVENT03_04	偽・ステイル	
+I18357	EVENT03_05	偽・ステイル	
+I18359	EVENT03_05	偽・ステイル	
+I18363	EVENT03_05	%NAME%	
+I18369	EVENT03_05_2	%NAME%	
+I18372	EVENT03_05_2	キノ	
+I18374	EVENT03_05_2	シャナ	
+I18377	EVENT03_05_3	%NAME%	
+I18379	EVENT03_05_3	%NAME%	
+I18381	EVENT03_05_3	アラストール	
+I18384	EVENT03_05_3	アラストール	
+I18386	EVENT03_05_3	シャナ	
+I18393	EVENT03_BACKTRAP	%NAME%	
+I18399	EVENT03_BACKTRAP	%NAME%	
+I18400	EVENT03_BACKTRAP	シャナ	
+I18401	EVENT03_BACKTRAP	キノ	
+I18403	EVENT03_BACKTRAP	アラストール	
+I18404	EVENT03_BACKTRAP	シャナ	
+I18405	EVENT03_BACKTRAP	%NAME%	
+I18408	CARD_GET03	%NAME%	
+I18409	CARD_GET03		
+I18410	CARD_GET03	%NAME%	
+I18411	CARD_GET03	%NAME%	
+I18412	CARD_GET03	アラストール	
+I18413	CARD_GET03	%NAME%	
+I18414	CARD_GET03	シャナ	
+I18415	CARD_GET03	%NAME%	
+I18417	CARD_GET04	%NAME%	
+I18418	CARD_GET04		
+I18419	CARD_GET04	アラストール	
+I18420	CARD_GET04	%NAME%	
+I18421	CARD_GET04	シャナ	
+I18423	CARD_GET04	キノ	
+I18425	CARD_GET04	イリヤ	
+I18427	CARD_GET04	アラストール	
+I18428	CARD_GET04	%NAME%	
+I18431	BACK_L1	%NAME%	
+I18435	ITEM_03		
+I18439	ITEM_04		
+I18442	ITEM_05		
+I18444	ITEM_06		
+I18446	ITEM_07		
+I18450	OVERHEAT	警備ロボ	
+I18454	BREAK	掃除ロボ	
+I18459	YOMIGAWA_AFTER	%NAME%	
+I18460	YOMIGAWA_AFTER		
+I18461	YOMIGAWA_AFTER	黄泉川	
+I18462	YOMIGAWA_AFTER		
+I18463	YOMIGAWA_AFTER	黄泉川	
+I18465	YOMIGAWA_AFTER	黄泉川	
+I18466	YOMIGAWA_AFTER	黄泉川	
+I18468	YOMIGAWA_AFTER	%NAME%	
+I18469	YOMIGAWA_AFTER	黄泉川	
+I18470	YOMIGAWA_AFTER	黄泉川	
+I18471	YOMIGAWA_AFTER		
+I18472	YOMIGAWA_AFTER	%NAME%	
+I18473	YOMIGAWA_AFTER	黄泉川	
+I18474	YOMIGAWA_AFTER	黄泉川	
+I18475	YOMIGAWA_AFTER	黄泉川	
+I18477	YOMIGAWA_AFTER	黄泉川	
+I18507	MINORI	実乃梨	
+I18513	MINORI	実乃梨	
+I18515	MINORI	実乃梨	
+I18578	EVENT05_01	春香	
+I18584	EVENT05_01	春香	
+I18585	EVENT05_01	%NAME%	
+I18588	EVENT05_01	春香	
+I18590	EVENT05_01	%NAME%	
+I18592	EVENT05_01	春香	
+I18593	EVENT05_01	%NAME%	
+I18596	EVENT05_01	キズナ	
+I18600	EVENT05_01	%NAME%	
+I18602	EVENT05_01	キノ	
+I18605	EVENT05_01	シャナ	
+I18607	EVENT05_01	%NAME%	
+I18609	EVENT05_01	キズナ	
+I18611	EVENT05_01	%NAME%	
+I18614	EVENT05_01	キズナ	
+I18617	EVENT05_01	キズナ	
+I18622	EVENT05_01		
+I18631	EVENT04_02	シャナ	sinken
+I18635	EVENT04_02		
+I18640	EVENT04_02	%NAME%	
+I18645	EVENT04_02	キズナ	emi
+I18648	EVENT04_02	キズナ	
+I18650	EVENT04_02	キズナ	
+I18652	EVENT04_02	キノ	
+I18654	EVENT04_02	シャナ	
+I18656	EVENT04_02	インデックス	
+I18659	EVENT04_02	キズナ	
+I18660	EVENT04_02	%NAME%	
+I18662	EVENT04_02	キズナ	
+I18664	EVENT04_02	シャナ	
+I18667	EVENT04_06	キズナ	
+I18670	EVENT04_06	アラストール	
+I18673	EVENT04_06	シャナ	
+I18674	EVENT04_06	%NAME%	
+I18676	EVENT04_06	キズナ	
+I18677	EVENT04_06	%NAME%	
+I18682	EVENT04_06	春香	
+I18687	EVENT04_06_2	%NAME%	
+I18690	EVENT04_06_2	春香	
+I18691	EVENT04_06_2	%NAME%	
+I18693	EVENT04_06_2	キズナ	
+I18731	Mansion		
+I18733	Mansion	%NAME%	
+I18738	Mansion	シャナ	
+I18740	Mansion	%NAME%	
+I18741	Mansion	キノ	
+I18743	Mansion	%NAME%	
+I18745	Mansion	イリヤ	
+I18751	Mansion		
+I18752	Mansion		
+I18753	Mansion	%NAME%	
+I18755	Mansion	%NAME%	
+I18758	GOTO_SCHOOL		
+I18760	GOTO_SCHOOL		
+I18775	GOTO_SCHOOL	%NAME%	
+I18776	GOTO_SCHOOL	キノ	
+I18777	GOTO_SCHOOL	シャナ	
+I18784	ITEM_00		
+I18789	ITEM_18		
+I18818	ITEM_03		
+I18828	ITEM_03	%NAME%	
+I18831	ITEM_03	インデックス	
+I18836	ITEM_04		
+I18844	INOSISI	%NAME%	
+I18853	INOSISI	%NAME%	
+I18855	INOSISI	%NAME%	
+I18875	MAID_TO_KAIWA	メイド	
+I18876	MAID_TO_KAIWA	メイド	
+I18877	MAID_TO_KAIWA	メイド	
+I18879	ITEM_05		
+I18880	ITEM_05	%NAME%	
+I18881	ITEM_05	インデックス	
+I18883	ITEM_05	%NAME%	
+I18884	HAZUKI_TO_KAIWA	葉月	
+I18885	HAZUKI_TO_KAIWA	春香	
+I18887	HAZUKI_TO_KAIWA	葉月	
+I18888	HAZUKI_TO_KAIWA	葉月	
+I18934	MAID_FOGET_DROPPOINT	メイド	
+I18938	MAID_FOGET_DROPPOINT	%NAME%	
+I18942	MAID_FOGET_DROPPOINT	メイド	
+I18943	MAID_FOGET_DROPPOINT	インデックス	
+I18945	MAID_FOGET_DROPPOINT	%NAME%	
+I18946	MAID_FOGET_DROPPOINT	インデックス	
+I18947	MAID_FOGET_DROPPOINT	%NAME%	
+I18948	MAID_FOGET_DROPPOINT	%NAME%	
+I18949	MAID_FOGET_DROPPOINT	メイド	
+I18950	MAID_FOGET_DROPPOINT	メイド	
+I18951	MAID_FOGET_DROPPOINT	メイド	
+I18952	MAID_FOGET_DROPPOINT	%NAME%	
+I18954	MAID_FOGET_DROPPOINT	キノ	
+I18956	MAID_FOGET_DROPPOINT	メイド	
+I18957	MAID_FOGET_DROPPOINT	メイド	
+I18959	MAID_FOGET_DROPPOINT	%NAME%	
+I18965	MIKA_TO_KAIWA1	美夏	
+I18967	MIKA_TO_KAIWA1	美夏	
+I18968	MIKA_TO_KAIWA1	%NAME%	
+I18969	MIKA_TO_KAIWA1	美夏	
+I18974	MIKA_TO_KAIWA2	美夏	
+I18975	MIKA_TO_KAIWA2	%NAME%	
+I18977	MIKA_TO_KAIWA2	美夏	
+I18978	MIKA_TO_KAIWA2	美夏	
+I18979	MIKA_TO_KAIWA2	%NAME%	
+I18980	MIKA_TO_KAIWA2	美夏	
+I18981	MIKA_TO_KAIWA2	美夏	
+I18982	MIKA_TO_KAIWA2	美夏	
+I18983	MIKA_TO_KAIWA2	美夏	
+I18984	MIKA_TO_KAIWA2	春香	
+I18986	MIKA_TO_KAIWA2	美夏	
+I18987	MIKA_TO_KAIWA2	美夏	
+I18988	MIKA_TO_KAIWA2	美夏	
+I18990	MAID_TO_KAIWA	メイド	
+I18991	MAID_TO_KAIWA	メイド	
+I18993	ITEM_14		
+I19025	ITEM_13		
+I19035	ITEM_13	%NAME%	
+I19038	ITEM_13	インデックス	
+I19040	ITEM_13	%NAME%	
+I19045	ITEM_11		
+I19051	MAID_GET_ITEM		
+I19052	MAID_GET_ITEM	メイド	
+I19053	MAID_GET_ITEM	メイド	
+I19054	MAID_GET_ITEM	メイド	
+I19055	MAID_GET_ITEM	%NAME%	
+I19056	MAID_GET_ITEM	メイド	
+I19060	MAID_GET_ITEM	%NAME%	
+I19062	MAID_GET_ITEM	インデックス	
+I19064	MAID_GET_ITEM	キノ	
+I19066	MAID_GET_ITEM	%NAME%	
+I19068	MAID_GET_ITEM		
+I19069	MAID_GET_ITEM	シャナ	
+I19071	MAID_GET_ITEM	メイド	
+I19072	MAID_GET_ITEM	メイド	
+I19110	toMap004_13	%NAME%	
+I19124	toMap004_13	シャナ	
+I19126	toMap004_13	学生	
+I19127	toMap004_13	学生	
+I19128	toMap004_13	学生	
+I19129	toMap004_13	学生	
+I19130	toMap004_13	学生	
+I19131	toMap004_13	%NAME%	
+I19133	toMap004_13	%NAME%	
+I19134	toMap004_13	アラストール	
+I19136	toMap004_13	シャナ	
+I19139	toMap004_13	学生	
+I19151	EVENT04_03	%NAME%	
+I19156	EVENT04_03	インデックス	
+I19159	EVENT04_03	キノ	
+I19161	EVENT04_03	%NAME%	
+I19163	EVENT04_03	イリヤ	
+I19165	EVENT04_03	%NAME%	
+I19167	EVENT04_03	シャナ	
+I19169	EVENT04_03	アラストール	
+I19170	EVENT04_03	%NAME%	
+I19171	EVENT04_03	%NAME%	
+I19175	NPC_TALK1	学生	
+I19177	NPC_TALK2	学生	
+I19179	NPC_TALK3	学生	
+I19181	NPC_TALK4	学生	
+I19187	ACT_BACK_C	キノ	emi
+I19222	FIRST	%NAME%	
+I19227	FIRST	インデックス	
+I19229	FIRST	%NAME%	
+I19230	FIRST	シャナ	
+I19232	FIRST	シャナ	
+I19233	FIRST	%NAME%	
+I19238	toMap004_14		
+I19239	toMap004_14	%NAME%	
+I19240	toMap004_14	シャナ	
+I19257	toMap004_14	%NAME%	
+I19259	toMap004_14		
+I19260	toMap004_14	%NAME%	
+I19261	toMap004_14	インデックス	
+I19263	toMap004_14	イリヤ	
+I19265	toMap004_14	キノ	
+I19267	toMap004_14	%NAME%	
+I19269	toMap004_14	シャナ	
+I19270	toMap004_14	%NAME%	
+I19280	ACT_BACK_C	シャナ	sinken
+I19321	EVENT04_04	親衛隊長	
+I19325	EVENT04_04	親衛隊長	
+I19327	EVENT04_04	親衛隊長	
+I19331	EVENT04_04	親衛隊長	
+I19334	EVENT04_04	%NAME%	
+I19338	EVENT04_04	シャナ	
+I19341	EVENT04_04	アラストール	
+I19344	EVENT04_04	シャナ	
+I19346	EVENT04_04	アラストール	
+I19349	EVENT04_04	親衛隊長	
+I19351	EVENT04_04	シャナ	
+I19368	EVENT04_05	親衛隊長	
+I19374	EVENT04_05	%NAME%	
+I19376	EVENT04_05	アラストール	
+I19378	EVENT04_05	シャナ	
+I19380	EVENT04_05	キノ	
+I19385	EVENT04_05_2	%NAME%	
+I19388	EVENT04_05_2	シャナ	
+I19390	EVENT04_05_2	%NAME%	
+I19392	EVENT04_05_2	%NAME%	
+I19394	EVENT04_05_2	アラストール	
+I19396	EVENT04_05_2	キノ	
+I19398	EVENT04_05_2	シャナ	
+I19400	EVENT04_05_2	%NAME%	
+I19460	EVENT06_01	ドクロ	emi
+I19463	EVENT06_01	キズナ	emi
+I19465	EVENT06_01	%NAME%	emi
+I19467	EVENT06_01	ドクロ	warai
+I19469	EVENT06_01	ドクロ	warai
+I19472	EVENT06_01	%NAME%	komari
+I19474	EVENT06_01	キノ	muhyoujou
+I19477	EVENT06_01	シャナ	sinken
+I19479	EVENT06_01	春香	emi
+I19481	EVENT06_01	シャナ	sinken
+I19484	EVENT06_01	%NAME%	sinken
+I19485	EVENT06_01	キズナ	emi
+I19487	EVENT06_01	キズナ	emi
+I19493	EVENT06_01		
+I19503	EVENT05_06_2	%NAME%	sinken
+I19505	EVENT05_06_2	%NAME%	tukkomi
+I19506	EVENT05_06_2	アラストール	
+I19508	EVENT05_06_2	ドクロ	emi
+I19510	EVENT05_06_2	シャナ	sinken
+I19512	EVENT05_06_2	ドクロ	emi
+I19514	EVENT05_06_2	%NAME%	emi
+I19515	EVENT05_06_2	キズナ	sinken
+I19517	EVENT05_06_2	%NAME%	komari
+I19523	EVENT05_06	%NAME%	emi
+I19524	EVENT05_06	キズナ	sinken
+I19529	EVENT05_06	%NAME%	odoroki
+I19531	EVENT05_06	ドクロ	ikari
+I19533	EVENT05_06	%NAME%	tukkomi
+I19534	EVENT05_06	ドクロ	ikari
+I19536	EVENT05_06	%NAME%	tukkomi
+I19537	EVENT05_06	ドクロ	ikari
+I19541	EVENT05_02	シャナ	sinken
+I19544	EVENT05_02		
+I19551	EVENT05_02	キズナ	kangae
+I19553	EVENT05_02	%NAME%	sinken
+I19554	EVENT05_02	%NAME%	sinken
+I19555	EVENT05_02	キズナ	kangae
+I19557	EVENT05_02	%NAME%	komari
+I19558	EVENT05_02	キズナ	kangae
+I19560	EVENT05_02	キズナ	kangae
+I19562	EVENT05_02	キノ	muhyoujou
+I19564	EVENT05_02	キズナ	kangae
+I19566	EVENT05_02	%NAME%	komari
+I19567	EVENT05_02	シャナ	sinken
+I19569	EVENT05_02	%NAME%	komari
+I19570	EVENT05_02	シャナ	sinken
+I19598	STOP_IN		
+I19612	ADDEVENT_OK_DGAKUEN	%NAME%	sinken
+I19616	ADDEVENT_OK_DGAKUEN	インデックス	emi
+I19617	ADDEVENT_OK_DGAKUEN	%NAME%	sinken
+I19623	ADDEVENT_OK_DGAKUEN	%NAME%	odoroki
+I19630	RETURN	%NAME%	
+I19654	EVENT05_05_2	%NAME%	
+I19659	EVENT05_05_2	インデックス	
+I19662	EVENT05_05_2	春香	
+I19664	EVENT05_05_2	%NAME%	
+I19666	EVENT05_05_2	%NAME%	
+I19676	EVENT05_05	サバト	
+I19682	EVENT05_05	%NAME%	
+I19685	EVENT05_05	アラストール	
+I19688	EVENT05_05	シャナ	
+I19691	EVENT05_05	シャナ	
+I19702	EVENT05_04	サバト	
+I19703	EVENT05_04	%NAME%	
+I19705	EVENT05_04	サバト	
+I19707	EVENT05_04	サバト	
+I19708	EVENT05_04	%NAME%	
+I19710	EVENT05_04	サバト	
+I19712	EVENT05_04	キノ	
+I19715	EVENT05_04	アラストール	
+I19716	EVENT05_04	%NAME%	
+I19718	EVENT05_04	シャナ	
+I19719	EVENT05_04	%NAME%	
+I19721	EVENT05_04	キノ	
+I19722	EVENT05_04	%NAME%	
+I19724	EVENT05_04	サバト	
+I19726	EVENT05_04	サバト	
+I19727	EVENT05_04	%NAME%	
+I19729	EVENT05_04	サバト	
+I19731	EVENT05_04	サバト	
+I19743	EVENT05_03	%NAME%	
+I19744	EVENT05_03	%NAME%	
+I19746	EVENT05_03	キノ	
+I19748	EVENT05_03	シャナ	
+I19752	RURU_SHOT	？？？	
+I19754	RURU_SHOT	%NAME%	sinken
+I19756	RURU_SHOT	%NAME%	
+I19757	RURU_SHOT	？？？	
+I19770	ACT_BACK	キノ	emi
+I19807	ADDEVENT_OK_RURU01_F	%NAME%	komari
+I19809	ADDEVENT_OK_RURU01_F	イリヤ	kintyo
+I19811	ADDEVENT_OK_RURU01_F	シャナ	sinken
+I19830	RURUNERUGU	%NAME%	komari
+I19831	RURUNERUGU	アラストール	
+I19833	RURUNERUGU	春香	odoroki
+I19834	RURUNERUGU	シャナ	sinken
+I19835	RURUNERUGU	%NAME%	sinken
+I19837	RURUNERUGU	インデックス	emi
+I19840	RURUNERUGU	春香	odoroki
+I19841	RURUNERUGU	キノ	sinken
+I19846	WRONG	%NAME%	komari
+I19847	WRONG	春香	odoroki
+I19848	WRONG	%NAME%	komari
+I19849	WRONG	シャナ	sinken
+I19850	WRONG	%NAME%	komari
+I19852	HENTEKO	インデックス	emi
+I19853	HENTEKO	%NAME%	sinken
+I19854	HENTEKO	インデックス	emi
+I19855	HENTEKO	%NAME%	komari
+I19892	ADDEVENT_OK_RURU02_F	%NAME%	komari
+I19914	TAKARA_FLAG		
+I19919	TAKARA		
+I19929	E_SU	%NAME%	emi
+I19930	E_SU	キノ	emi
+I19931	E_SU	春香	emi
+I19934	HENTEKO2	キノ	sinken
+I19935	HENTEKO2	シャナ	sinken
+I19937	HENTEKO2	インデックス	odoroki
+I19938	HENTEKO2	キノ	sinken
+I19968	ADDEVENT_OK_RURU03_F	%NAME%	sinken
+I19995	TAKARA_FLAG1		
+I19999	TAKARA_FLAG1		
+I20002	TAKARA_FLAG2		
+I20004	TAKARA1		
+I20011	TAKARA2		
+I20040	ADDEVENT_OK_RURU04_F	%NAME%	sinken
+I20067	TAKARA_FLAG1		
+I20071	TAKARA_FLAG1		
+I20073	TAKARA1		
+I20106	ADDEVENT_OK_RURU05_F	%NAME%	sinken
+I20136	TAKARA_FLAG1		
+I20140	TAKARA_FLAG1		
+I20142	TAKARA_FLAG2		
+I20144	TAKARA_FLAG3		
+I20146	TAKARA2		
+I20180	ADDEVENT_OK_RURU06_F	%NAME%	sinken
+I20203	TAKARA_FLAG		
+I20207	TAKARA_FLAG		
+I20209	TAKARA		
+I20237	ADDEVENT_OK_RURU07_F	%NAME%	emi
+I20244	ADDEVENT_OK_RURU07_E	%NAME%	sinken
+I20246	ADDEVENT_OK_RURU07_E		
+I20252	ADDEVENT_OK_RURU07_E	春香	warai
+I20253	ADDEVENT_OK_RURU07_E		
+I20255	ADDEVENT_OK_RURU07_E	%NAME%	komari
+I20264	OK_END_EVENT		
+I20266	OK_END_EVENT	%NAME%	sinken
+I20267	OK_END_EVENT	シャナ	emi
+I20277	SWITCH_E		
+I20281	SWITCH_E		
+I20285	SWITCH_E		
+I20287	SWITCH_SU		
+I20294	SWITCH_KA		
+I20296	SWITCH_RI		
+I20298	SWITCH_BO		
+I20300	SWITCH_RU		
+I20302	SWITCH_GU		
+I20317	RURU_END	春香	emi
+I20318	RURU_END	インデックス	emi
+I20319	RURU_END	%NAME%	komari
+I20322	HINT		
+I20330	RAND_AEOK	シャナ	sinken
+I20332	RAND_AEOK	イリヤ	kintyo
+I20334	RAND_AEOK	インデックス	emi
+I20336	RAND_AEOK	キノ	odoroki
+I20337	RAND_AEOK	春香	odoroki
+I20339	RAND_AEOK	ドクロ	ti
+I20340	RAND_AEOK	%NAME%	sinken
+I20342	RAND_AEOK_2	%NAME%	sinken
+I20344	RAND_AEOK2	%NAME%	sinken
+I20345	RAND_AEOK2	シャナ	sinken
+I20346	RAND_AEOK2	イリヤ	kintyo
+I20347	RAND_AEOK2	インデックス	emi
+I20348	RAND_AEOK2	キノ	odoroki
+I20349	RAND_AEOK2	春香	odoroki
+I20350	RAND_AEOK2	ドクロ	ti
+I20351	RAND_AEOK2	%NAME%	sinken
+I20357	Ev03	春香	odoroki
+I20360	Ev03	%NAME%	komari
+I20369	Ev03	%NAME%	komari
+I20373	Ev03	%NAME%	komari
+I20374	Ev03	%NAME%	komari
+I20375	Ev03		
+I20401	Ev04		
+I20405	Ev05		
+I20411	Ev06		
+I20416	Ev07		
+I20435	FIRST	%NAME%	komari
+I20436	FIRST	キノ	sinken
+I20437	FIRST	%NAME%	komari
+I20443	SELECT_YES	%NAME%	komari
+I20445	SELECT_NO	キズナ	emi
+I20512	EVENT06_02	シャナ	sinken
+I20517	EVENT06_02		
+I20526	EVENT06_02	ドクロ	
+I20540	EVENT06_02	キズナ	emi
+I20544	EVENT06_02	キズナ	
+I20547	EVENT06_02	キノ	
+I20550	EVENT06_02	春香	
+I20553	EVENT06_02	キズナ	
+I20555	EVENT06_02	%NAME%	
+I20558	EVENT06_02	キズナ	
+I20561	EVENT06_02	ドクロ	
+I20563	EVENT06_02	%NAME%	
+I20566	EVENT06_02	シャナ	
+I20570	EVENT06_06_1	%NAME%	
+I20573	EVENT06_06_1	キズナ	
+I20574	EVENT06_06_1	%NAME%	
+I20577	EVENT06_06_1	イリヤ	
+I20580	EVENT06_06_1	シャナ	
+I20582	EVENT06_06_1	ドクロ	
+I20584	EVENT06_06_1	春香	
+I20586	EVENT06_06_1	キノ	
+I20588	EVENT06_06_1	キズナ	
+I20589	EVENT06_06_1	%NAME%	
+I20599	EVENT06_06_1	大河	
+I20601	EVENT06_06_1		
+I20603	EVENT06_06_1	%NAME%	
+I20609	EVENT06_06_2	%NAME%	
+I20616	EVENT07_01	%NAME%	
+I20618	EVENT07_01	大河	
+I20620	EVENT07_01	%NAME%	
+I20622	EVENT07_01	大河	
+I20623	EVENT07_01	%NAME%	
+I20624	EVENT07_01	%NAME%	
+I20626	EVENT07_01	大河	
+I20628	EVENT07_01	キズナ	
+I20630	EVENT07_01	%NAME%	
+I20632	EVENT07_01	インデックス	
+I20634	EVENT07_01	%NAME%	
+I20635	EVENT07_01	%NAME%	
+I20637	EVENT07_01	大河	
+I20639	EVENT07_01	シャナ	
+I20641	EVENT07_01	キノ	
+I20642	EVENT07_01	%NAME%	
+I20643	EVENT07_01	%NAME%	
+I20645	EVENT07_01	キズナ	
+I20646	EVENT07_01	%NAME%	
+I20647	EVENT07_01	%NAME%	
+I20650	EVENT07_01		
+I20665	SHUTTER		
+I20672	ELE		
+I20678	FALL_FLOOR	%NAME%	
+I20682	FALL_FLOOR	春香	emi
+I20683	FALL_FLOOR	キノ	
+I20685	FALL_FLOOR	キノ	
+I20686	FALL_FLOOR	春香	emi
+I20705	EVENT_DOOR_1F		
+I20715	ELE		
+I20719	TENORITAIGA	%NAME%	
+I20722	TENORITAIGA	キノ	
+I20737	EVENT_TRAP_EVENT_TRAP_END_TAIGA		
+I20738	OCHIRU	%NAME%	
+I20740	OCHIRU	%NAME%	
+I20770	DOCSWI		
+I20776	ELE		
+I20781	STUDENT	シャナ	
+I20791	STUDENT	%NAME%	
+I20793	STUDENT	シャナ	
+I20794	STUDENT	%NAME%	
+I20811	BATTLE_END	シャナ	
+I20812	BATTLE_END	%NAME%	
+I20825	PoisonousGus	ドクロ	
+I20827	PoisonousGus	%NAME%	
+I20832	PoisonousGus	イリヤ	
+I20834	PoisonousGus	%NAME%	
+I20835	PoisonousGus	%NAME%	
+I20836	PoisonousGus	シャナ	
+I20868	DOCSWI		
+I20873	ELE		
+I20895	BOM		
+I20898	STOP_DOWNFLOOR	%NAME%	
+I20905	GUS_AFTER	%NAME%	
+I20912	GUS_AFTER	キノ	
+I20914	GUS_AFTER	シャナ	
+I20916	GUS_AFTER	ドクロ	
+I20919	GUS_AFTER	%NAME%	
+I20922	GUS_AFTER	%NAME%	
+I20923	GUS_AFTER	ドクロ	
+I20924	GUS_AFTER	%NAME%	
+I20925	GUS_AFTER	ドクロ	
+I20926	GUS_AFTER	キノ	
+I20928	GUS_AFTER	%NAME%	
+I20929	GUS_AFTER	ドクロ	
+I20953	DOCSWI		
+I20959	ELE		
+I20984	ITEM_NA		
+I20993	TRAP_FALL	%NAME%	
+I21002	TRAP_FALL	ドクロ	
+I21005	TRAP_FALL	%NAME%	
+I21009	TRAP_FALL	%NAME%	
+I21015	TRAP_FALL	%NAME%	
+I21016	TRAP_FALL	ドクロ	
+I21018	TRAP_FALL	%NAME%	
+I21019	TRAP_FALL	春香	
+I21021	TRAP_FALL	%NAME%	
+I21022	TRAP_FALL	ドクロ	
+I21048	DOCSWI		
+I21053	LOCK		
+I21056	ELE		
+I21059	NONE_UP		
+I21072	GOOD_POINT		
+I21074	GOOD_POINT	%NAME%	
+I21090	BAD_POINT		
+I21100	TRAP_FALL	%NAME%	
+I21102	TRAP_FALL	ドクロ	
+I21105	TRAP_FALL	%NAME%	
+I21109	TRAP_FALL	%NAME%	
+I21113	TRAP_FALL	%NAME%	
+I21135	GOOD		
+I21143	GOOD		
+I21147	GOOD	%NAME%	
+I21152	GOOD		
+I21179	GOOD		
+I21187	GOOD		
+I21191	GOOD	%NAME%	
+I21196	GOOD		
+I21220	GURUGURU		
+I21228	GURUGURU		
+I21233	GURUGURU	%NAME%	
+I21236	GURUGURU	イリヤ	
+I21239	GURUGURU	キノ	
+I21242	GURUGURU		
+I21244	GOOD		
+I21245	GOOD	%NAME%	
+I21265	ITEM_12		
+I21285	EVENT06_03	%NAME%	
+I21291	EVENT06_03	シャナ	
+I21293	EVENT06_03	%NAME%	
+I21303	DIRTY	イリヤ	
+I21305	DIRTY	春香	
+I21307	DIRTY	%NAME%	
+I21308	DIRTY	インデックス	
+I21310	DIRTY	%NAME%	
+I21344	EVENT06_04	実乃梨	
+I21350	EVENT06_04	シャナ	
+I21353	EVENT06_04	偽・実乃梨	
+I21357	EVENT06_04	シャナ	
+I21359	EVENT06_04	偽・実乃梨	
+I21362	EVENT06_04	偽・実乃梨	
+I21364	EVENT06_04	偽・実乃梨	
+I21366	EVENT06_04	偽・実乃梨	
+I21367	EVENT06_04	%NAME%	
+I21370	EVENT06_04	偽・実乃梨	
+I21372	EVENT06_04	偽・実乃梨	
+I21390	EVENT06_05	偽・実乃梨	
+I21392	EVENT06_05	偽・実乃梨	
+I21399	EVENT06_05	春香	
+I21401	EVENT06_05	%NAME%	
+I21403	EVENT06_05	シャナ	
+I21405	EVENT06_05	キノ	
+I21407	EVENT06_05	%NAME%	
+I21410	EVENT06_05	ドクロ	
+I21424	EVENT06_05_2	春香	
+I21425	EVENT06_05_2	%NAME%	
+I21453	EVENT_START	佐伯	
+I21459	EVENT_START	佐伯	
+I21461	EVENT_START	アウレオルス	
+I21464	EVENT_START	佐伯	
+I21466	EVENT_START	フリアグネ	
+I21469	EVENT_START	佐伯	
+I21471	EVENT_START	佐伯	
+I21485	BAD_LEVER		
+I21494	BAD_LEVER		
+I21570	EVENT08_01	%NAME%	
+I21577	EVENT08_01	操緒	
+I21579	EVENT08_01	%NAME%	
+I21581	EVENT08_01	%NAME%	
+I21584	EVENT08_01	操緒	
+I21585	EVENT08_01	%NAME%	
+I21587	EVENT08_01	操緒	
+I21588	EVENT08_01	%NAME%	
+I21590	EVENT08_01	キズナ	
+I21592	EVENT08_01	%NAME%	
+I21594	EVENT08_01	シャナ	
+I21596	EVENT08_01	%NAME%	
+I21603	EVENT08_01		
+I21612	EVENT07_01	シャナ	
+I21614	EVENT07_01		
+I21621	EVENT07_01	大河	
+I21627	EVENT07_01	キズナ	emi
+I21631	EVENT07_01	キズナ	
+I21633	EVENT07_01	キズナ	
+I21635	EVENT07_01	春香	
+I21638	EVENT07_01	キズナ	
+I21639	EVENT07_01	%NAME%	
+I21642	EVENT07_01	キズナ	
+I21645	EVENT07_01	シャナ	
+I21647	EVENT07_01	大河	
+I21649	EVENT07_01	%NAME%	
+I21652	EVENT07_01	%NAME%	
+I21654	EVENT07_01	大河	
+I21656	EVENT07_06	%NAME%	
+I21657	EVENT07_06	%NAME%	
+I21659	EVENT07_06	キズナ	
+I21661	EVENT07_06	操緒	
+I21667	EVENT07_06	%NAME%	
+I21670	EVENT07_06	キズナ	
+I21672	EVENT07_06	キズナ	
+I21674	EVENT07_06	キズナ	
+I21675	EVENT07_06	%NAME%	
+I21677	EVENT07_06	操緒	
+I21679	EVENT07_06	%NAME%	
+I21683	EVENT07_07	%NAME%	
+I21687	EVENT07_08		
+I21689	EVENT07_08		
+I21713	EVENT07_01	%NAME%	
+I21720	EVENT07_01	キノ	
+I21723	EVENT07_01	シャナ	
+I21731	EVENT07_02	%NAME%	
+I21734	EVENT07_02	ドクロ	
+I21736	EVENT07_02	大河	
+I21738	EVENT07_02	%NAME%	
+I21740	EVENT07_02	大河	
+I21743	EVENT07_02		
+I21747	EVENT07_02	%NAME%	
+I21748	EVENT07_02	ドクロ	
+I21749	EVENT07_02	%NAME%	
+I21750	EVENT07_02	大河	
+I21752	EVENT07_02	%NAME%	
+I21758	MAGICCIRCLE		
+I21774	PASSWORD	%NAME%	
+I21786	PASSWORD		
+I21797	PASSWORD		
+I21798	PASSWORD	%NAME%	
+I21800	PASSWORD	春香	
+I21804	PASSWORD		
+I21810	PASSWORD		
+I21812	PASSWORD		
+I21813	PASSWORD	春香	
+I21818	EVENT07_11	%NAME%	
+I21820	EVENT07_11		
+I21821	EVENT07_11	春香	
+I21822	EVENT07_11	大河	
+I21824	EVENT07_11		
+I21831	EVENT07_13		
+I21832	EVENT07_13		
+I21834	EVENT07_13		EVENT07_13_0
+I21837	EVENT07_13		EVENT07_13_1
+I21839	EVENT07_13		EVENT07_13_2
+I21841	EVENT07_13		EVENT07_13_3
+I21843	EVENT07_13		EVENT07_13_4
+I21847	EVENT07_13		
+I21849	EVENT07_13_0		
+I21850	EVENT07_13_1		
+I21851	EVENT07_13_2		
+I21852	EVENT07_13_3		
+I21877	EVENT07_22	%NAME%	
+I21882	EVENT07_22	インデックス	
+I21887	EVENT07_24		
+I21888	EVENT07_24	%NAME%	
+I21889	EVENT07_24	シャナ	
+I21891	EVENT07_24	シャナ	
+I21892	EVENT07_24		
+I21893	EVENT07_24	%NAME%	
+I21897	EVENT07_25	%NAME%	
+I21900	EVENT07_26	インデックス	
+I21901	EVENT07_26	大河	
+I21907	EVENT07_26	ドクロ	
+I21909	EVENT07_26	%NAME%	
+I21914	EVENT07_27	%NAME%	
+I21915	EVENT07_27	イリヤ	
+I21918	EVENT07_27		
+I21920	EVENT07_27	%NAME%	
+I21921	EVENT07_27	キノ	
+I21923	EVENT07_27	%NAME%	
+I21924	EVENT07_27	キノ	
+I21928	EVENT07_27	ドクロ	
+I21929	EVENT07_27	シャナ	
+I21932	EVENT07_27	%NAME%	
+I21933	EVENT07_27	ドクロ	
+I21935	EVENT07_27	%NAME%	
+I21937	EVENT07_27	%NAME%	
+I21943	EVENT07_27_1	キノ	
+I21945	EVENT07_27_4	%NAME%	
+I21950	EVENT07_27_8	%NAME%	
+I21952	EVENT07_SD3	%NAME%	
+I21954	EVENT07_SD3		
+I21965	EVENT07_SD3		
+I21967	EVENT07_SD3		
+I21968	EVENT07_SD3		
+I21971	EVENT07_SD3		
+I21978	EVENT07_SD3	%NAME%	
+I21979	EVENT07_SD3		
+I21982	EVENT07_SD3	%NAME%	
+I21983	EVENT07_SD3		
+I21984	EVENT07_SD3_1	%NAME%	
+I21985	EVENT07_SD3_1	キノ	
+I21987	EVENT07_SD3_1		
+I21988	EVENT07_SD3_1	%NAME%	
+I22007	EVENT07_31	%NAME%	
+I22012	EVENT07_31	ドクロ	
+I22014	EVENT07_31	%NAME%	
+I22020	EVENT07_32	%NAME%	
+I22023	EVENT07_32		
+I22024	EVENT07_32	キノ	
+I22026	EVENT07_32	%NAME%	
+I22027	EVENT07_32	春香	
+I22029	EVENT07_32		
+I22030	EVENT07_32	春香	
+I22032	EVENT07_33	%NAME%	
+I22034	EVENT07_41	%NAME%	
+I22035	EVENT07_41		
+I22036	EVENT07_41	%NAME%	
+I22037	EVENT07_41	春香	
+I22038	EVENT07_41	春香	
+I22039	EVENT07_41	%NAME%	
+I22040	EVENT07_41	ドクロ	
+I22042	EVENT07_41	%NAME%	
+I22044	ITEM_05		
+I22063	EVENT07_42	%NAME%	
+I22068	EVENT07_42	%NAME%	
+I22072	EVENT07_42		
+I22079	EVENT07_42		
+I22083	EVENT07_42	%NAME%	
+I22085	EVENT07_42	%NAME%	
+I22087	ITEM_04		
+I22111	NO_INTO		
+I22134	EVENT07_51	%NAME%	
+I22142	EVENT07_51	佐伯	
+I22145	EVENT07_51	佐伯	
+I22147	EVENT07_51	佐伯	
+I22162	EVENT07_51	%NAME%	
+I22164	EVENT07_51	シャナ	
+I22167	EVENT07_51	キノ	
+I22170	EVENT07_51	シャナ	
+I22172	EVENT07_51	佐伯	
+I22174	EVENT07_51	佐伯	
+I22176	EVENT07_51	佐伯	
+I22182	EVENT07_52	佐伯	
+I22184	EVENT07_52	佐伯	
+I22188	EVENT07_52	%NAME%	
+I22189	EVENT07_52	%NAME%	
+I22190	EVENT07_52	%NAME%	
+I22192	EVENT07_52	%NAME%	
+I22201	ITEM_06		
+I22231	EVENT07_21	%NAME%	
+I22236	EVENT07_21	キノ	
+I22241	EVENT07_22	%NAME%	
+I22243	EVENT07_22	インデックス	
+I22246	EVENT07_23	%NAME%	
+I22247	EVENT07_23	大河	
+I22250	EVENT07_24		
+I22251	EVENT07_24	%NAME%	
+I22252	EVENT07_24	シャナ	
+I22254	EVENT07_24	シャナ	
+I22255	EVENT07_24		
+I22256	EVENT07_24	%NAME%	
+I22260	EVENT07_25	%NAME%	
+I22262	EVENT07_SD2	%NAME%	
+I22264	EVENT07_SD2		
+I22275	EVENT07_SD2		
+I22277	EVENT07_SD2		
+I22278	EVENT07_SD2		
+I22282	EVENT07_SD2		
+I22289	EVENT07_SD2	%NAME%	
+I22290	EVENT07_SD2	大河	
+I22292	EVENT07_SD2	インデックス	
+I22293	EVENT07_SD2		
+I22299	EVENT07_SD2	%NAME%	
+I22302	EVENT07_SD2		
+I22306	EVENT07_SD2_1	%NAME%	
+I22307	EVENT07_SD2_1	キノ	
+I22309	EVENT07_SD2_1		
+I22310	EVENT07_SD2_1	%NAME%	
+I22313	EVENT07_SD3	%NAME%	
+I22314	EVENT07_SD3		
+I22315	EVENT07_SD3		
+I22318	EVENT07_SD3	%NAME%	
+I22320	EVENT07_SD3_1	%NAME%	
+I22321	EVENT07_SD3_1		
+I22350	Instruction	%NAME%	sinken
+I22351	Instruction	キノ	sinken
+I22353	Instruction	ドクロ	emi
+I22358	RANDOM_COMENT_MARI	マリアンヌ	
+I22359	RANDOM_COMENT_MARI	マリアンヌ	
+I22360	RANDOM_COMENT_MARI	マリアンヌ	
+I22361	RANDOM_COMENT_MARI	マリアンヌ	
+I22362	RANDOM_COMENT_MARI	マリアンヌ	
+I22363	RANDOM_COMENT_MARI	マリアンヌ	
+I22364	RANDOM_COMENT_MARI	マリアンヌ	
+I22365	RANDOM_COMENT_MARI	マリアンヌ	
+I22366	RANDOM_COMENT_MARI	マリアンヌ	
+I22367	RANDOM_COMENT_MARI	マリアンヌ	
+I22368	RANDOM_COMENT_MARI	マリアンヌ	
+I22369	RANDOM_COMENT_MARI	マリアンヌ	
+I22378	CHANGE_TF		
+I22382	CHANGE_TF	春香	
+I22385	CHANGE_TF	操緒	
+I22387	CHANGE_TF	%NAME%	
+I22389	CHANGE_TF	大河	
+I22394	ELE		
+I22446	EVENT09_01	%NAME%	
+I22453	EVENT09_01	キズナ	
+I22456	EVENT09_01	キズナ	
+I22459	EVENT09_01	キズナ	
+I22461	EVENT09_01	キズナ	
+I22464	EVENT09_01	シャナ	
+I22467	EVENT09_01	アラストール	
+I22470	EVENT09_01	シャナ	
+I22472	EVENT09_01	キノ	
+I22475	EVENT09_01	アラストール	
+I22477	EVENT09_01	操緒	
+I22480	EVENT09_01	キズナ	
+I22483	EVENT09_01	イリヤ/春香	
+I22486	EVENT09_01	キズナ	
+I22487	EVENT09_01	%NAME%	
+I22489	EVENT09_01	キズナ	
+I22497	EVENT08_01	キズナ	
+I22499	EVENT08_01		
+I22506	EVENT08_01	%NAME%	
+I22512	EVENT08_01	キズナ	emi
+I22516	EVENT08_01	キズナ	
+I22518	EVENT08_01	シャナ	
+I22520	EVENT08_01	春香	
+I22523	EVENT08_01	キズナ	
+I22524	EVENT08_01	%NAME%	
+I22526	EVENT08_01	アラストール	
+I22528	EVENT08_01	シャナ	
+I22529	EVENT08_01	%NAME%	
+I22532	EVENT08_01	キズナ	
+I22533	EVENT08_01	%NAME%	
+I22536	EVENT08_01	シャナ	
+I22537	EVENT08_01	%NAME%	
+I22539	EVENT08_01	キズナ	
+I22540	EVENT08_01	%NAME%	
+I22541	EVENT08_01	%NAME%	
+I22543	EVENT08_01	%NAME%	
+I22545	EVENT08_01	キノ	
+I22547	EVENT08_01	キズナ	
+I22550	EVENT08_01	キズナ	
+I22553	EVENT08_06	%NAME%	
+I22555	EVENT08_06	インデックス	
+I22557	EVENT08_06	%NAME%	
+I22558	EVENT08_06	%NAME%	
+I22560	EVENT08_06	操緒	
+I22561	EVENT08_06	%NAME%	
+I22564	EVENT08_06	キズナ	
+I22566	EVENT08_06	キズナ	
+I22568	EVENT08_06	キノ	
+I22570	EVENT08_06	ドクロ	
+I22573	EVENT08_06	シャナ	
+I22589	SHUTTER		
+I22595	ITEM_02		
+I22611	MAGICCIRCLE_FIND	%NAME%	sinken
+I22612	MAGICCIRCLE_FIND	シャナ	sinken
+I22620	MAGICCIRCLE_EXAMINE	%NAME%	sinken
+I22625	MAGICCIRCLE_EXAMINE		
+I22628	MAGICCIRCLE_EXAMINE	春香	odoroki
+I22629	MAGICCIRCLE_EXAMINE	インデックス	odoroki
+I22630	MAGICCIRCLE_EXAMINE	%NAME%	sinken
+I22632	MAGICCIRCLE_EXAMINE	インデックス	emi
+I22633	MAGICCIRCLE_EXAMINE	シャナ	sinken
+I22634	MAGICCIRCLE_EXAMINE	インデックス	emi
+I22635	MAGICCIRCLE_EXAMINE	アラストール	
+I22636	MAGICCIRCLE_EXAMINE	操緒	emi
+I22637	MAGICCIRCLE_EXAMINE	%NAME%	emi
+I22638	MAGICCIRCLE_EXAMINE	春香	odoroki
+I22639	MAGICCIRCLE_EXAMINE	大河	sinken
+I22640	MAGICCIRCLE_EXAMINE	%NAME%	sinken
+I22642	MAGICCIRCLE_CHANGE	インデックス	
+I22645	MAGICCIRCLE_CHANGE	インデックス	
+I22646	MAGICCIRCLE_CHANGE	%NAME%	sinken
+I22647	MAGICCIRCLE_CHANGE	インデックス	odoroki
+I22648	MAGICCIRCLE_CHANGE	%NAME%	sinken
+I22677	DOOR		
+I22683	ITEM_03		
+I22702	APART2	シャナ	sinken
+I22703	APART2	アラストール	
+I22704	APART2	%NAME%	sinken
+I22705	APART2	シャナ	sinken
+I22707	APART2	マリアンヌ	
+I22715	APART2	%NAME%	sinken
+I22721	APART	シャナ	sinken
+I22723	APART	春香	odoroki
+I22727	APART	%NAME%	sinken
+I22729	APART	アラストール	
+I22730	APART	アラストール	
+I22731	APART	シャナ	sinken
+I22732	APART	アラストール	
+I22733	APART	%NAME%	sinken
+I22734	APART	シャナ	sinken
+I22761	DOOR		
+I22791	DOOR		
+I22837	EVENT08_05_3	%NAME%	
+I22844	EVENT08_05_3	シャナ	
+I22848	EVENT08_05_3	%NAME%	
+I22856	EVENT08_05_2	%NAME%	
+I22858	EVENT08_05_2	シャナ	
+I22866	EVENT08_05	フリアグネ	
+I22869	EVENT08_05	アウレオルス	
+I22874	EVENT08_05	アウレオルス	
+I22877	EVENT08_05	アラストール	
+I22880	EVENT08_05	シャナ	
+I22883	EVENT08_05	アウレオルス	
+I22885	EVENT08_05	アウレオルス	
+I22888	EVENT08_05	シャナ	
+I22890	EVENT08_05	アラストール	
+I22891	EVENT08_05	%NAME%	
+I22901	EVENT08_04	アラストール	
+I22903	EVENT08_04	シャナ	
+I22904	EVENT08_04	%NAME%	
+I22907	EVENT08_04	アラストール	
+I22909	EVENT08_04	フリアグネ	
+I22912	EVENT08_04	フリアグネ	
+I22913	EVENT08_04	%NAME%	
+I22915	EVENT08_04	アラストール	
+I22917	EVENT08_04	アラストール	
+I22918	EVENT08_04	%NAME%	
+I22920	EVENT08_04	シャナ	
+I22922	EVENT08_04	フリアグネ	
+I22924	EVENT08_04	フリアグネ	
+I22954	DOOR		
+I22981	DOOR		
+I22987	ITEM_04		
+I23017	DOOR		
+I23044	DOOR		
+I23074	DOOR		
+I23079	ITEM_05		
+I23108	ITEM_00		
+I23120	ITEM_01		
+I23125	APART		
+I23129	APART	%NAME%	sinken
+I23132	BLOCK_BREAK	%NAME%	
+I23141	BLOCK_BREAK	%NAME%	emi
+I23142	BLOCK_BREAK	春香	emi
+I23143	BLOCK_BREAK	%NAME%	emi
+I23144	BLOCK_BREAK	%NAME%	emi
+I23147	BLOCK_BREAK	キノ	sinken
+I23148	BLOCK_BREAK	%NAME%	sinken
+I23149	BLOCK_BREAK	操緒	emi
+I23150	BLOCK_BREAK		
+I23152	PICK	%NAME%	sinken
+I23153	PICK	ドクロ	emi
+I23154	PICK		
+I23155	PICK	%NAME%	emi
+I23166	EVENT_MARIANNE_PUT_A	%NAME%	sinken
+I23173	EVENT_MARIANNE_PUT_B	大河	sinken
+I23176	EVENT_MARIANNE_PUT_C	操緒	sinken
+I23179	EVENT_MARIANNE_PUT_D	シャナ	sinken
+I23200	EVENT_MARIANNE_BATTLE_A	%NAME%	sinken
+I23201	EVENT_MARIANNE_BATTLE_A	インデックス	emi
+I23202	EVENT_MARIANNE_BATTLE_A	操緒	sinken
+I23203	EVENT_MARIANNE_BATTLE_A	大河	sinken
+I23205	EVENT_MARIANNE_BATTLE_A	春香	odoroki
+I23207	EVENT_MARIANNE_BATTLE_A	%NAME%	sinken
+I23208	EVENT_MARIANNE_BATTLE_A	シャナ	sinken
+I23217	EVENT_F_CORNER	マリアンヌ	
+I23219	EVENT_F_CORNER	シャナ	
+I23221	EVENT_F_CORNER	%NAME%	
+I23223	EVENT_F_CORNER	シャナ	
+I23224	EVENT_F_CORNER	%NAME%	
+I23229	EVENT08_03	%NAME%	
+I23234	EVENT08_03	インデックス	
+I23236	EVENT08_03	%NAME%	
+I23239	EVENT08_03	シャナ	
+I23241	EVENT08_03	%NAME%	
+I23258	ITEM_06		
+I23272	EVENT08_NONEBATLE	%NAME%	
+I23283	EVENT08_NONEBATLE	シャナ	sinken
+I23285	EVENT08_NONEBATLE	ドクロ	emi
+I23286	EVENT08_NONEBATLE	シャナ	sinken
+I23287	EVENT08_NONEBATLE	アラストール	
+I23288	EVENT08_NONEBATLE	シャナ	sinken
+I23289	EVENT08_NONEBATLE	%NAME%	sinken
+I23297	TALK_NPC		
+I23301	TALK_NPC	%NAME%	emi
+I23302	TALK_NPC	%NAME%	emi
+I23304	TALK_NPC	シャナ	sinken
+I23305	TALK_NPC	アラストール	
+I23307	TALK_NPC	%NAME%	komari
+I23308	TALK_NPC	シャナ	sinken
+I23309	TALK_NPC	アラストール	
+I23310	TALK_NPC	%NAME%	emi
+I23311	TALK_NPC	%NAME%	emi
+I23312	TALK_NPC		
+I23313	TALK_NPC	%NAME%	emi
+I23314	TALK_NPC	%NAME%	emi
+I23349	TALK_BKAE	%NAME%	sinken
+I23351	TALK_BKAE		
+I23352	TALK_BKAE		
+I23354	TALK_BKAE2	シャナ	sinken
+I23356	TALK_BKAE2	イリヤ	kintyo
+I23357	TALK_BKAE2	キノ	sinken
+I23359	TALK_BKAE2	大河	musi
+I23361	TALK_BKAE2	操緒	emi
+I23362	TALK_BKAE2	インデックス	emi
+I23363	TALK_BKAE2	春香	emi
+I23365	TALK_BKAE2	ドクロ	ti
+I23366	TALK_BKAE2	%NAME%	sinken
+I23369	KONJOU		
+I23375	TAIIKUKAN		
+I23377	ITEM_00		
+I23388	FURO		
+I23391	ICHIGO		
+I23397	ASABA_ENOMOTO	シャナ	sinken
+I23399	ASABA_ENOMOTO	%NAME%	emi
+I23409	ITEM_11		
+I23421	ITEM_14		
+I23426	KONJOU		
+I23432	TAIIKUKAN		
+I23434	ITEM_00		
+I23445	ITEM_11		
+I23509	EVENT09_01	シャナ	
+I23517	EVENT09_01		
+I23524	EVENT09_01	%NAME%	
+I23532	EVENT09_01	キズナ	emi
+I23537	EVENT09_01	キズナ	
+I23539	EVENT09_01	%NAME%	
+I23541	EVENT09_01	キズナ	
+I23544	EVENT09_01	キノ	
+I23547	EVENT09_01	キズナ	
+I23548	EVENT09_01	%NAME%	
+I23550	EVENT09_01	キズナ	
+I23552	EVENT09_01	シャナ	
+I23557	EVENT09_05	イリヤ	
+I23559	EVENT09_05	%NAME%	
+I23562	EVENT09_05	シャナ	
+I23564	EVENT09_05	アラストール	
+I23567	EVENT09_05	シャナ	
+I23569	EVENT09_05	操緒	
+I23572	EVENT09_05	キズナ	
+I23575	EVENT09_05	シャナ	
+I23577	EVENT09_05	シャナ	
+I23579	EVENT09_05	イリヤ	
+I23586	EVENT09_07	キズナ	
+I23588	EVENT09_07	キズナ	
+I23590	EVENT09_07	イリヤ	
+I23592	EVENT09_07	%NAME%	
+I23593	EVENT09_07	%NAME%	
+I23596	EVENT09_07	キズナ	
+I23597	EVENT09_07	%NAME%	
+I23598	EVENT09_07	%NAME%	
+I23634	ITEM_09		
+I23641	ITEM_10		
+I23647	FIELD_IN	%NAME%	sinken
+I23649	FIELD_IN	シャナ	rsinken
+I23776	ADDEVENT_BK06	%NAME%	emi
+I23777	ADDEVENT_BK06	%NAME%	emi
+I23778	ADDEVENT_BK06	ドクロ	emi
+I23779	ADDEVENT_BK06		
+I23780	ADDEVENT_BK06		
+I23789	BATTLE_AFTER		
+I23795	BATTLE_AFTER		
+I23797	BATTLE_AFTER	%NAME%	emi
+I23811	EVENT09_05	シュドナイ	
+I23817	EVENT09_05	シュドナイ	
+I23819	EVENT09_05	シャナ	
+I23828	EVENT09_05	春香	
+I23831	EVENT09_05	キノ	
+I23833	EVENT09_05	%NAME%	
+I23842	EVENT09_04	シュドナイ	
+I23844	EVENT09_04	アラストール	
+I23847	EVENT09_04	シャナ	
+I23848	EVENT09_04	%NAME%	
+I23851	EVENT09_04	アラストール	
+I23853	EVENT09_04	アラストール	
+I23855	EVENT09_04	シュドナイ	
+I23857	EVENT09_04	シュドナイ	
+I23859	EVENT09_04	シュドナイ	
+I23897	ADDEVENT_BK00	%NAME%	sinken
+I23899	ADDEVENT_BK00	インデックス	emi
+I23900	ADDEVENT_BK00	%NAME%	sinken
+I23901	ADDEVENT_BK00	シャナ	sinken
+I23918	TETUYA		
+I23920	ZIKKOUIIN		
+I23922	ZIKKOUIIN2		
+I23935	EVENT09_03	イリヤ	
+I23940	EVENT09_03	%NAME%	
+I23942	EVENT09_03	%NAME%	
+I23953	EV09_03_AFTER	%NAME%	emi
+I23956	EV09_03_AFTER	春香	emi
+I23957	EV09_03_AFTER	%NAME%	emi
+I23966	LOCK	ドクロ	ikari
+I23970	SCHOOL		
+I24022	SEARCH_SCHOOL	%NAME%	emi
+I24023	SEARCH_SCHOOL	春香	emi
+I24024	SEARCH_SCHOOL	%NAME%	emi
+I24055	ITEM_03		
+I24066	ITEM_04		
+I24068	ITEM_05		
+I24096	CLOSE_DOOR		
+I24127	CLOSE_DOOR		
+I24131	ITEM_06		
+I24139	ITEM_07		
+I24141	ITEM_08		
+I24146	LAMIES	アラストール	
+I24148	LAMIES	シャナ	sinken
+I24149	LAMIES	%NAME%	sinken
+I24150	LAMIES	ラミー	
+I24151	LAMIES	シャナ	sinken
+I24152	LAMIES	アラストール	
+I24153	LAMIES	%NAME%	sinken
+I24154	LAMIES	ラミー	
+I24155	LAMIES	ラミー	
+I24156	LAMIES		
+I24159	LAMIES	%NAME%	emi
+I24160	LAMIES	アラストール	
+I24161	LAMIES	ラミー	
+I24162	LAMIES	%NAME%	emi
+I24163	LAMIES	ラミー	
+I24195	TETUYA		
+I24198	ZIKKOUIIN		
+I24200	ZIKKOUIIN2		
+I24207	LOCK	ドクロ	ikari
+I24218	SCHOOL		
+I24228	BATTLE	%NAME%	emi
+I24230	BATTLE	シャナ	sinken
+I24248	OFF_FIRE	イリヤ	sinken
+I24250	OFF_FIRE	%NAME%	emi
+I24251	OFF_FIRE	%NAME%	sinken
+I24253	OFF_FIRE	操緒	sinken
+I24254	OFF_FIRE	キノ	sinken
+I24255	OFF_FIRE	シャナ	sinken
+I24258	OFF_FIRE	シャナ	sinken
+I24265	OFF_FIRE	%NAME%	
+I24275	OFF_FIRE	%NAME%	odoroki
+I24276	OFF_FIRE	シャナ	sinken
+I24277	OFF_FIRE	シャナ	sinken
+I24316	ADDEVENT_BK01		
+I24321	ADDEVENT_BK01	%NAME%	komari
+I24325	LOCK		
+I24334	FUZETSU	%NAME%	emi
+I24336	FUZETSU	インデックス	odoroki
+I24337	FUZETSU	%NAME%	emi
+I24340	FUZETSU	%NAME%	sinken
+I24342	FUZETSU	シャナ	rsinken
+I24365	BATTLE_AFTER	%NAME%	sinken
+I24366	BATTLE_AFTER	操緒	emi
+I24403	ADDEVENT_BK01		
+I24408	ADDEVENT_BK01	%NAME%	komari
+I24412	LOCK		
+I24484	GOTO_FLOOR31		
+I24494	SEARCH_SCHOOL	%NAME%	emi
+I24495	SEARCH_SCHOOL	春香	emi
+I24496	SEARCH_SCHOOL	%NAME%	emi
+I24550	KAIWA_HECATE	シャナ	sinken
+I24553	KAIWA_HECATE	アラストール	
+I24556	KAIWA_HECATE	%NAME%	komari
+I24558	KAIWA_HECATE	%NAME%	sinken
+I24560	KAIWA_HECATE	ヘカテー	muhyoujou
+I24562	KAIWA_HECATE	シャナ	sinken
+I24564	KAIWA_HECATE	シャナ	sinken
+I24566	KAIWA_HECATE	ヘカテー	muhyoujou
+I24590	HEC_RESULT		
+I24596	HEC_RESULT	シュドナイ	futeki
+I24598	HEC_RESULT	ヘカテー	muhyoujou
+I24600	HEC_RESULT	シュドナイ	futeki
+I24602	HEC_RESULT	シュドナイ	futeki
+I24604	HEC_RESULT	ヘカテー	muhyoujou
+I24606	HEC_RESULT	シャナ	sinken
+I24608	HEC_RESULT	シュドナイ	futeki
+I24611	HEC_RESULT	シュドナイ	
+I24613	HEC_RESULT	アラストール	
+I24616	HEC_RESULT	シャナ	sinken
+I24618	HEC_RESULT	%NAME%	komari
+I24661	EVENT09_06	シュドナイ	
+I24673	EVENT09_06	偽・ステイル	
+I24676	EVENT09_06	偽・ステイル	
+I24683	EVENT09_06	偽・ステイル	
+I24685	EVENT09_06	ステイル	
+I24691	EVENT09_06	偽・ステイル	
+I24693	EVENT09_06	偽・ステイル	
+I24698	EVENT09_06	ステイル	
+I24701	EVENT09_06	ステイル	
+I24703	EVENT09_06	ステイル	
+I24729	ITEM_09		
+I24740	ITEM_10		
+I24854	EVENT10_01	シャナ	sinken
+I24858	EVENT10_01		
+I24864	EVENT10_01	%NAME%	sinken
+I24873	EVENT10_01	キズナ	emi
+I24876	EVENT10_01	キズナ	emi
+I24878	EVENT10_01	%NAME%	sinken
+I24880	EVENT10_01	キズナ	tokuige
+I24883	EVENT10_01	春香	odoroki
+I24885	EVENT10_01	シャナ	sinken
+I24888	EVENT10_01	キノ	muhyoujou
+I24890	EVENT10_01	キノ	muhyoujou
+I24892	EVENT10_01	%NAME%	sinken
+I24893	EVENT10_01	%NAME%	sinken
+I24894	EVENT10_01	キズナ	tokuige
+I24896	EVENT10_01	シャナ	sinken
+I24900	EVENT10_06	%NAME%	emi
+I24901	EVENT10_06	%NAME%	sinken
+I24902	EVENT10_06	シャナ	sinken
+I24904	EVENT10_06	シャナ	sinken
+I24906	EVENT10_06	インデックス	emi
+I24908	EVENT10_06	%NAME%	emi
+I24909	EVENT10_06	春香	emi
+I24911	EVENT10_06	キズナ	emi
+I24914	EVENT10_06	%NAME%	komari
+I24915	EVENT10_06	%NAME%	komari
+I24920	EVENT10_12	キズナ	sinken
+I24923	EVENT10_12	%NAME%	emi
+I24924	EVENT10_12	キズナ	sinken
+I24926	EVENT10_12	ドクロ	emi
+I24928	EVENT10_12	シャナ	sinken
+I24930	EVENT10_12	%NAME%	emi
+I24931	EVENT10_12	%NAME%	emi
+I24932	EVENT10_12	キズナ	sinken
+I24934	EVENT10_12	%NAME%	emi
+I24935	EVENT10_12	キズナ	sinken
+I24937	EVENT10_12	%NAME%	emi
+I24969	EVENT10_03	%NAME%	sinken
+I24970	EVENT10_03	シャナ	sinken
+I24974	EVENT10_03	キノ	muhyoujou
+I24976	EVENT10_03	シャナ	sinken
+I24979	EVENT10_03	春香	odoroki
+I24981	EVENT10_03	操緒	sinken
+I24983	EVENT10_03	シャナ	sinken
+I24985	EVENT10_03	%NAME%	sinken
+I25000	EVENT_SUTEIRU	ステイル	
+I25005	EVENT_SUTEIRU	%NAME%	sinken
+I25007	EVENT_SUTEIRU	シャナ	sinken
+I25009	EVENT_STOP	シャナ	sinken
+I25041	MANHOLE_DASSHUTU	%NAME%	komari
+I25044	MANHOLE_DASSHUTU	操緒	sinken
+I25049	MANHOLE_DASSHUTU	ステイル	
+I25055	MANHOLE_DASSHUTU	%NAME%	sinken
+I25066	MEIRO_DASSHUTU	%NAME%	komari
+I25067	MEIRO_DASSHUTU	操緒	sinken
+I25079	MEIRO_DASSHUTU	%NAME%	odoroki
+I25082	MEIRO_DASSHUTU		
+I25084	MEIRO_DASSHUTU	%NAME%	odoroki
+I25085	MEIRO_DASSHUTU	春香	odoroki
+I25086	MEIRO_DASSHUTU	シャナ	sinken
+I25104	VS_BOSS	%NAME%	emi
+I25105	VS_BOSS	？？？	
+I25107	VS_BOSS	%NAME%	emi
+I25115	VS_BOSS	%NAME%	sinken
+I25118	VS_BOSS	ステイル	
+I25123	VS_BOSS	ステイル	
+I25125	VS_BOSS	キノ	
+I25128	VS_BOSS	ステイル	
+I25130	VS_BOSS	ステイル	
+I25133	VS_BOSS	ステイル	
+I25135	VS_BOSS	ステイル	
+I25137	VS_BOSS	ステイル	
+I25151	EVENT10_05	ステイル	
+I25153	EVENT10_05	ステイル	
+I25156	EVENT10_05	%NAME%	sinken
+I25157	EVENT10_05	シャナ	sinken
+I25160	EVENT10_05	春香	emi
+I25193	MEIRO_SINNYU	%NAME%	sinken
+I25195	MEIRO_SINNYU	キノ	sinken
+I25237	MANHOLE_SINNYU	%NAME%	sinken
+I25239	MANHOLE_SINNYU	シャナ	sinken
+I25270	MEIRO_DASSHUTU2	%NAME%	emi
+I25273	MEIRO_DASSHUTU2	%NAME%	komari
+I25275	MEIRO_DASSHUTU2	キノ	sinken
+I25276	MEIRO_DASSHUTU2	操緒	emi
+I25277	MEIRO_DASSHUTU2	%NAME%	komari
+I25278	MEIRO_DASSHUTU2	春香	emi
+I25279	MEIRO_DASSHUTU2	%NAME%	emi
+I25280	MEIRO_DASSHUTU2	インデックス	emi
+I25286	MEIRO_DASSHUTU2	%NAME%	emi
+I25287	MEIRO_DASSHUTU2		
+I25299	VS_ROBO2	%NAME%	emi
+I25303	VS_ROBO2	春香	warai
+I25304	VS_ROBO2	インデックス	warai
+I25305	VS_ROBO2	操緒	emi
+I25306	VS_ROBO2	インデックス	warai
+I25317	VS_ROBO2	春香	mekira
+I25318	VS_ROBO2	%NAME%	emi
+I25341	EVENT_ITEM01		
+I25352	EVENT_ITEM02		
+I25370	EVENT_ITEM01		
+I25398	DENKI		
+I25408	DENKI		
+I25412	DENKI	%NAME%	sinken
+I25416	ITEM_HANI		
+I25420	ITEM_01		
+I25423	ITEM_02		
+I25434	ITEM_05		
+I25442	NPC11_05		
+I25443	NPC11_05		
+I25446	NPC11_16		
+I25447	NPC11_16		
+I25448	NPC11_16		
+I25450	NPC11_16	%NAME%	emi
+I25451	NPC11_16		
+I25452	NPC11_16		
+I25454	NPC11_16		
+I25455	NPC11_16		
+I25456	NPC11_16	%NAME%	emi
+I25462	NPC11_11		
+I25475	NPC11_04		
+I25476	NPC11_04		
+I25478	NPC11_04		
+I25481	NPC11_04		
+I25482	NPC11_04		
+I25483	NPC11_04		
+I25484	NPC11_04		
+I25490	NPC11_07		
+I25491	NPC11_07		
+I25507	EVENT11_31	キノ	sinken
+I25509	EVENT11_31	%NAME%	emi
+I25511	EVENT11_31	キノ	muhyoujou
+I25512	EVENT11_31	キノ	muhyoujou
+I25516	NPC11_15		
+I25517	NPC11_15	%NAME%	emi
+I25518	NPC11_15		
+I25519	NPC11_15		
+I25520	NPC11_15	ドクロ	emi
+I25521	NPC11_15	%NAME%	emi
+I25522	NPC11_15		
+I25523	NPC11_15		
+I25524	NPC11_15		
+I25525	NPC11_15		
+I25526	NPC11_15		
+I25527	NPC11_15	%NAME%	emi
+I25528	NPC11_15		
+I25537	EVENT11_32	%NAME%	emi
+I25538	EVENT11_32	キノ	sinken
+I25542	EVENT11_32		
+I25549	EVENT11_32	キノ	sinken
+I25552	EVENT11_32	師匠	emi
+I25554	EVENT11_32	キノ	sinken
+I25556	EVENT11_32	師匠	emi
+I25558	EVENT11_32	キノ	sinken
+I25562	EVENT11_32	キノ	gun
+I25564	EVENT11_32	偽・師匠	emi
+I25567	EVENT11_32	偽・師匠	futeki
+I25569	EVENT11_32	%NAME%	sinken
+I25570	EVENT11_32	偽・師匠	futeki
+I25572	EVENT11_32	偽・師匠	futeki
+I25574	EVENT11_32	シャナ	sinken
+I25576	EVENT11_32	偽・師匠	futeki
+I25578	EVENT11_32	偽・師匠	futeki
+I25580	EVENT11_32	キノ	gun
+I25582	EVENT11_32	偽・師匠	futeki
+I25584	EVENT11_32	偽・師匠	futeki
+I25595	EVENT11_33	偽・師匠	futeki
+I25597	EVENT11_33	偽・師匠	futeki
+I25601	EVENT11_33	シャナ	sinken
+I25603	EVENT11_33	キノ	emi
+I25605	EVENT11_33	春香	emi
+I25611	NPC11_06		
+I25613	NPC11_06	%NAME%	komari
+I25614	NPC11_06		
+I25615	NPC11_06	大河	sinken
+I25616	NPC11_06		
+I25617	NPC11_06	%NAME%	emi
+I25618	NPC11_06		
+I25619	NPC11_06		
+I25620	NPC11_06	%NAME%	emi
+I25628	NPC11_06	インデックス	emi
+I25629	NPC11_06	%NAME%	emi
+I25630	NPC11_06	%NAME%	komari
+I25631	NPC11_06		
+I25638	INDEX_CIRCLE_UP	インデックス	emi
+I25642	INDEX_CIRCLE_UP	インデックス	emi
+I25643	INDEX_CIRCLE_UP	%NAME%	emi
+I25644	INDEX_CIRCLE_UP	%NAME%	emi
+I25645	INDEX_CIRCLE_UP	%NAME%	emi
+I25646	INDEX_CIRCLE_UP	%NAME%	emi
+I25647	INDEX_CIRCLE_UP	%NAME%	emi
+I25649	INDEX_CIRCLE_UP	インデックス	emi
+I25650	INDEX_CIRCLE_UP	%NAME%	emi
+I25661	NPC11_11	操緒	sinken
+I25671	NPC11_11	%NAME%	sinken
+I25689	NPC11_11_2	%NAME%	sinken
+I25704	EVENT11_132	シャナ	rsinken
+I25705	EVENT11_132	%NAME%	sinken
+I25712	EVENT11_131_1	%NAME%	sinken
+I25713	EVENT11_131_1	%NAME%	sinken
+I25721	ITEM_05		
+I25784	EVENT12_01	キズナ	sinken
+I25791	EVENT12_01	キノ	emi
+I25793	EVENT12_01	%NAME%	sinken
+I25794	EVENT12_01	キノ	emi
+I25796	EVENT12_01	キズナ	sinken
+I25798	EVENT12_01	キノ	emi
+I25800	EVENT12_01	キズナ	sinken
+I25802	EVENT12_01	%NAME%	emi
+I25803	EVENT12_01	%NAME%	emi
+I25807	EVENT11_01	シャナ	sinken
+I25810	EVENT11_01		
+I25816	EVENT11_01	%NAME%	sinken
+I25821	EVENT11_01	キズナ	emi
+I25823	EVENT11_01	キズナ/%NAME%	sinken
+I25826	EVENT11_01	%NAME%	emi
+I25827	EVENT11_01	シャナ	sinken
+I25829	EVENT11_01	キズナ	sinken
+I25831	EVENT11_01	%NAME%	emi
+I25832	EVENT11_01	キズナ	sinken
+I25834	EVENT11_01	%NAME%	emi
+I25837	EVENT11_06	%NAME%	sinken
+I25838	EVENT11_06	キノ	emi
+I25840	EVENT11_06	キノ	emi
+I25843	EVENT11_06	%NAME%	sinken
+I25844	EVENT11_06	大河	sinken
+I25846	EVENT11_06	シャナ	sinken
+I25848	EVENT11_06	シャナ	sinken
+I25851	EVENT11_06	春香	odoroki
+I25853	EVENT11_06	シャナ	sinken
+I25855	EVENT11_06	シャナ	sinken
+I25857	EVENT11_06	インデックス	odoroki
+I25859	EVENT11_06	アラストール	
+I25862	EVENT11_06	アラストール	
+I25864	EVENT11_06	操緒	sinken
+I25897	EVENT11_07	キズナ	emi
+I25902	EVENT11_07	キズナ	sinken
+I25904	EVENT11_07	%NAME%	sinken
+I25905	EVENT11_07	%NAME%	sinken
+I25910	EVENT11_07	キズナ	
+I25914	EVENT11_07	%NAME%	emi
+I25915	EVENT11_07	%NAME%	sinken
+I25916	EVENT11_07	%NAME%	emi
+I25917	EVENT11_07	%NAME%	emi
+I25918	EVENT11_07	キズナ	emi
+I25920	EVENT11_07	%NAME%	emi
+I25925	EVENT11_07	キズナ	ikari
+I25928	EVENT11_07	%NAME%	komari
+I25929	EVENT11_07	%NAME%	komari
+I25930	EVENT11_07	キズナ	ikari
+I25976	EVENT11_01	キノ	sinken
+I25980	EVENT11_01	%NAME%	odoroki
+I25981	EVENT11_01	キノ	sinken
+I25984	EVENT11_01	%NAME%	sinken
+I25988	EVENT11_01	キノ	emi
+I26009	EVENT11_02	%NAME%	sinken
+I26011	EVENT11_02	春香	emi
+I26012	EVENT11_02	%NAME%	emi
+I26018	EVENT11_02	シャナ	sinken
+I26019	EVENT11_02	操緒	sinken
+I26020	EVENT11_02	アラストール	
+I26021	EVENT11_02	インデックス	emi
+I26022	EVENT11_02	%NAME%	emi
+I26023	EVENT11_02	インデックス	emi
+I26024	EVENT11_02	シャナ	sinken
+I26033	EVENT11_02_3	%NAME%	komari
+I26034	EVENT11_02_3	大河	sinken
+I26035	EVENT11_02_3	%NAME%	komari
+I26036	EVENT11_02_3	インデックス	emi
+I26037	EVENT11_02_3	%NAME%	emi
+I26038	EVENT11_02_3	インデックス	emi
+I26045	EVENT11_05	%NAME%	emi
+I26047	EVENT11_05	インデックス	warai
+I26050	EVENT11_05	イリヤ	sinken
+I26051	EVENT11_05	ドクロ	emi
+I26052	EVENT11_05	%NAME%	komari
+I26053	EVENT11_05	インデックス	odoroki
+I26054	EVENT11_05	操緒	emi
+I26055	EVENT11_05	%NAME%	emi
+I26058	NPC11_01		
+I26060	NPC11_02		
+I26061	NPC11_02		
+I26063	NPC11_02		
+I26064	NPC11_02	%NAME%	emi
+I26066	NPC11_02		
+I26081	EVENT11_04	シャナ	emi
+I26094	SCENE_REQ_SIS0		
+I26102	SCENE_REQ_SIS0	キノ	
+I26108	SCENE_REQ_SIS0	師匠	
+I26111	SCENE_REQ_SIS0	キノ	
+I26113	SCENE_REQ_SIS0	師匠	
+I26116	SCENE_REQ_SIS0	キノ	
+I26164	EVENT11_100	%NAME%	emi
+I26170	EVENT11_100	操緒	sinken
+I26172	EVENT11_100	シャナ	rsinken
+I26173	EVENT11_100	%NAME%	sinken
+I26190	EVENT11_100_3	%NAME%	sinken
+I26191	EVENT11_100_3	操緒	sinken
+I26401	EVENT12_01	シャナ	sinken
+I26405	EVENT12_01		
+I26415	EVENT12_01	キズナ	emi
+I26417	EVENT12_01	%NAME%	emi
+I26419	EVENT12_01	キズナ	ikari
+I26421	EVENT12_01	%NAME%	emi
+I26422	EVENT12_01	キズナ	emi
+I26424	EVENT12_01	%NAME%	sinken
+I26425	EVENT12_01	キズナ	ikari
+I26427	EVENT12_01	%NAME%	sinken
+I26429	EVENT12_01	キズナ	kangae
+I26431	EVENT12_01	ドクロ	emi
+I26433	EVENT12_01	キズナ	kangae
+I26435	EVENT12_01	%NAME%	emi
+I26441	EVENT12_06	%NAME%	tukkomi
+I26442	EVENT12_06	%NAME%	tukkomi
+I26444	EVENT12_06	シャナ	tereikari
+I26446	EVENT12_06	シャナ	tereikari
+I26448	EVENT12_06	アラストール	
+I26450	EVENT12_06	%NAME%	sinken
+I26451	EVENT12_06	キズナ	sinken
+I26453	EVENT12_06	アラストール	
+I26455	EVENT12_06	%NAME%	sinken
+I26456	EVENT12_06	%NAME%	sinken
+I26462	EVENT12_15	シャナ	sinken
+I26464	EVENT12_15	シャナ	sinken
+I26466	EVENT12_15	アラストール	
+I26468	EVENT12_15	アラストール	
+I26470	EVENT12_15	シャナ	sinken
+I26472	EVENT12_15	キズナ	emi
+I26474	EVENT12_15	シャナ	sinken
+I26476	EVENT12_15	アラストール	
+I26479	EVENT12_15	%NAME%	komari
+I26480	EVENT12_15	%NAME%	komari
+I26481	EVENT12_15	キズナ	emi
+I26483	EVENT12_15	%NAME%	emi
+I26487	SELECT_OK	%NAME%	sinken
+I26491	SELECT_NO	キズナ	emi
+I26501	Initialize		
+I26515	FROM_MAP12	%NAME%	komari
+I26518	FROM_MAP12	操緒	emi
+I26519	FROM_MAP12	%NAME%	komari
+I26526	Initialize		
+I26540	TO_MAP12		
+I26551	TO_MAP12	%NAME%	emi
+I26554	TO_MAP12	%NAME%	odoroki
+I26555	TO_MAP12	操緒	emi
+I26556	TO_MAP12	%NAME%	emi
+I26558	TO_MAP12	%NAME%	komari
+I26560	TO_MAP12	シャナ	sinken
+I26573	MISAO_BACK	操緒	emi
+I26620	STREAM	%NAME%	emi
+I26622	STREAM	春香	emi
+I26623	STREAM	ドクロ	emi
+I26641	NAGASARETA	%NAME%	komari
+I26643	NAGASARETA	大河	sinken
+I26644	NAGASARETA	アラストール	
+I26645	NAGASARETA	%NAME%	sinken
+I26651	NAGASARERU	%NAME%	odoroki
+I26652	NAGASARERU	%NAME%	odoroki
+I26653	NAGASARERU	%NAME%	odoroki
+I26654	NAGASARERU	%NAME%	odoroki
+I26655	GO_TO_AC_WORLD	%NAME%	emi
+I26657	GO_TO_AC_WORLD	キノ	muhyoujou
+I26658	GO_TO_AC_WORLD	%NAME%	emi
+I26659	GO_TO_AC_WORLD	%NAME%	emi
+I26660	GO_TO_AC_WORLD	インデックス	emi
+I26661	GO_TO_AC_WORLD	%NAME%	emi
+I26662	GO_TO_AC_WORLD	インデックス	emi
+I26663	GO_TO_AC_WORLD	操緒	sinken
+I26664	GO_TO_AC_WORLD	インデックス	emi
+I26665	GO_TO_AC_WORLD	操緒	emi
+I26666	GO_TO_AC_WORLD	%NAME%	emi
+I26667	GO_TO_AC_WORLD	シャナ	sinken
+I26668	GO_TO_AC_WORLD	%NAME%	emi
+I26684	BACK_TO_AC_WORLD	%NAME%	emi
+I26685	BACK_TO_AC_WORLD	インデックス	emi
+I26686	BACK_TO_AC_WORLD	%NAME%	komari
+I26687	BACK_TO_AC_WORLD	シャナ	sinken
+I26688	BACK_TO_AC_WORLD	%NAME%	komari
+I26689	BACK_TO_AC_WORLD	シャナ	sinken
+I26690	BACK_TO_AC_WORLD	春香	emi
+I26691	BACK_TO_AC_WORLD	インデックス	emi
+I26692	BACK_TO_AC_WORLD	%NAME%	emi
+I26695	SWITCH_A		
+I26698	SWITCH_A	%NAME%	emi
+I26700	SWITCH_A		
+I26710	MAGIC_1	%NAME%	emi
+I26711	MAGIC_1	シャナ	sinken
+I26712	MAGIC_1	%NAME%	emi
+I26713	MAGIC_1	インデックス	emi
+I26714	MAGIC_1	%NAME%	komari
+I26715	MAGIC_1	インデックス	emi
+I26717	MAGIC_1	春香	mekira
+I26722	MAGIC_1	春香	mekira
+I26723	MAGIC_1	%NAME%	komari
+I26724	MAGIC_1	春香	mekira
+I26731	MAGIC_3	%NAME%	sinken
+I26732	MAGIC_3	シャナ	sinken
+I26733	MAGIC_3	%NAME%	emi
+I26755	KITYOHIN_1		
+I26779	EVENT12_02	%NAME%	sinken
+I26782	EVENT12_02	シャナ	tereikari
+I26785	EVENT12_02	%NAME%	sinken
+I26788	SAKKI	%NAME%	sinken
+I26790	SAKKI	シャナ	sinken
+I26791	SAKKI	アラストール	sinken
+I26795	SHURI_TO_SOUGU1	操緒	sinken
+I26796	SHURI_TO_SOUGU1	朱浬	
+I26799	SHURI_TO_SOUGU1	%NAME%	odoroki
+I26801	SHURI_TO_SOUGU1	操緒	emi
+I26802	SHURI_TO_SOUGU1	大河	sinken
+I26804	SHURI_TO_SOUGU1		
+I26830	ESCAPE1	%NAME%	sinken
+I26833	ESCAPE1	%NAME%	odoroki
+I26840	ESCAPE1	%NAME%	komari
+I26841	ESCAPE1	大河	sinken
+I26842	ESCAPE1	操緒	sinken
+I26843	ESCAPE1	%NAME%	komari
+I26846	ESCAPE_NOMAL	朱浬	
+I26847	ESCAPE_NOMAL	%NAME%	odoroki
+I26858	NAMAHAGE	%NAME%	emi
+I26859	NAMAHAGE	シャナ	sinken
+I26860	NAMAHAGE	シャナ	sinken
+I26861	NAMAHAGE	シャナ	sinken
+I26863	GO_TO_MANHOL	ドクロ	warai
+I26865	GO_TO_MANHOL	%NAME%	tukkomi
+I26866	GO_TO_MANHOL	朱浬	
+I26867	GO_TO_MANHOL	シャナ	sinken
+I26873	GO_TO_MANHOL	朱浬	
+I26882	BOSS_1	朱浬	
+I26884	BOSS_1	%NAME%	sinken
+I26889	BOSS_2	%NAME%	komari
+I26892	BOSS_2	マージョリー	futeki
+I26898	BOSS_2	シャナ	sinken
+I26900	BOSS_2	アラストール	
+I26902	BOSS_2	アラストール	
+I26904	BOSS_2	マルコシアス	
+I26906	BOSS_2	マージョリー	futeki
+I26908	BOSS_2	マージョリー	emi
+I26910	BOSS_2	アラストール	
+I26912	BOSS_2	マルコシアス	
+I26914	BOSS_2	マージョリー	futeki
+I26916	BOSS_2	マージョリー	futeki
+I26918	BOSS_2	%NAME%	sinken
+I26919	BOSS_2	%NAME%	sinken
+I26920	BOSS_2	シャナ	sinken
+I26924	LAST_EVENT	マージョリー	futeki
+I26926	LAST_EVENT	マルコシアス	
+I26928	LAST_EVENT	マージョリー	sinken
+I26930	LAST_EVENT	マージョリー	emi
+I26933	LAST_EVENT	%NAME%	sinken
+I26934	LAST_EVENT	アラストール	
+I26936	LAST_EVENT	%NAME%	komari
+I26937	LAST_EVENT	ドクロ	emi
+I26990	FirstManhole	%NAME%	emi
+I26993	FirstManhole	キノ	muhyoujou
+I26994	FirstManhole	%NAME%	emi
+I26995	FirstManhole	%NAME%	emi
+I26996	FirstManhole	インデックス	emi
+I26997	FirstManhole	%NAME%	emi
+I26998	FirstManhole	インデックス	emi
+I27000	FirstManhole	操緒	sinken
+I27001	FirstManhole	インデックス	emi
+I27002	FirstManhole	操緒	emi
+I27003	FirstManhole	%NAME%	emi
+I27004	FirstManhole	シャナ	sinken
+I27005	FirstManhole	%NAME%	emi
+I27013	FromMap07	%NAME%	emi
+I27014	FromMap07	インデックス	emi
+I27016	FromMap07	%NAME%	komari
+I27025	FromMap07	%NAME%	komari
+I27026	FromMap07	シャナ	sinken
+I27027	FromMap07	春香	emi
+I27028	FromMap07	インデックス	emi
+I27049	SuiroNagareru	%NAME%	odoroki
+I27050	SuiroNagareru	%NAME%	odoroki
+I27051	SuiroNagareru	%NAME%	odoroki
+I27052	SuiroNagareru	%NAME%	odoroki
+I27053	SuiroNagareru	%NAME%	komari
+I27054	SuiroNagareru	大河	sinken
+I27055	SuiroNagareru	アラストール	
+I27056	SuiroNagareru	%NAME%	sinken
+I27059	Switch		
+I27062	Switch	%NAME%	emi
+I27063	Switch		
+I27065	SecondManhole	%NAME%	emi
+I27085	SELECT_OK	%NAME%	sinken
+I27087	SELECT_NO	キズナ	emi
+I27104	funcLandInfo2	%NAME%	
+I27112	EVENT_LAND_INFO1_0010		
+I27113	EVENT_LAND_INFO1_0010		
+I27116	EVENT_LAND_INFO2_0010		
+I27117	EVENT_LAND_INFO2_0010		
+I27120	EVENT_LAND_INFO3_0010		
+I27121	EVENT_LAND_INFO3_0010		
+I27123	ITEM_01		
+I27136	ITEM_02		
+I27144	MAGICCIRCLE		
+I27151	EVENT_LAND_INFO1_0011		
+I27152	EVENT_LAND_INFO1_0011		
+I27155	EVENT_LAND_INFO2_0011		
+I27156	EVENT_LAND_INFO2_0011		
+I27158	EVENT_LAND_INFO3_0011		
+I27159	EVENT_LAND_INFO3_0011		
+I27165	EVENT_LAND_INFO1_0012		
+I27166	EVENT_LAND_INFO1_0012		
+I27169	EVENT_LAND_INFO2_0012		
+I27170	EVENT_LAND_INFO2_0012		
+I27172	EVENT_LAND_INFO3_0012		
+I27173	EVENT_LAND_INFO3_0012		
+I27179	EVENT_LAND_INFO1_0013		
+I27180	EVENT_LAND_INFO1_0013		
+I27183	EVENT_LAND_INFO2_0013		
+I27184	EVENT_LAND_INFO2_0013		
+I27186	ITEM_05		
+I27205	EVENT_LAND_INFO1_0014		
+I27206	EVENT_LAND_INFO1_0014		
+I27213	EVENT_LAND_INFO1_0015		
+I27214	EVENT_LAND_INFO1_0015		
+I27218	EVENT_LAND_INFO2_0015		
+I27219	EVENT_LAND_INFO2_0015		
+I27226	EVENT_LAND_INFO1_0016		
+I27227	EVENT_LAND_INFO1_0016		
+I27230	EVENT_LAND_INFO2_0016		
+I27231	EVENT_LAND_INFO2_0016		
+I27232	EVENT_LAND_INFO2_0016		
+I27235	ITEM_06		
+I27255	MAGICCIRCLE		
+I27263	EVENT_2_FIRST	%NAME%	
+I27268	EVENT_2_FIRST	インデックス	
+I27274	EVENT_RETURN_TUJO	キノ	
+I27276	EVENT_RETURN_TUJO	%NAME%	
+I27280	Event_2_2	%NAME%	
+I27281	Event_2_2	インデックス	
+I27309	funcEvent9Break1	%NAME%	
+I27314	funcEvent9Break1	シャナ	
+I27316	funcEvent9Break1	%NAME%	
+I27322	funcEvent9Break1		
+I27323	funcEvent9Break1	キノ	
+I27325	funcEvent9Break1	春香	
+I27327	funcEvent9Break1	%NAME%	
+I27331	funcEvent9Break2_5	%NAME%	
+I27332	funcEvent9Break2_5	キノ	
+I27333	funcEvent9Break2_5	操緒	
+I27346	funcEvent9Break6	キノ	
+I27347	funcEvent9Break6	ドクロ	
+I27349	funcEvent9Break6	%NAME%	
+I27355	funcEvent24_1	%NAME%	
+I27356	funcEvent24_1	シャナ	
+I27357	funcEvent24_1	%NAME%	
+I27368	funcEvent24_2	%NAME%	
+I27370	funcEvent24_2	シャナ	
+I27371	funcEvent24_2	シャナ	
+I27427	EVENT13_12	キズナ	sinken
+I27430	EVENT13_12	シャナ	sinken
+I27433	EVENT13_12	春香	odoroki
+I27435	EVENT13_12	%NAME%	sinken
+I27436	EVENT13_12	キノ	sinken
+I27439	EVENT13_12	キズナ	emi
+I27441	EVENT13_12	キズナ	emi
+I27449	EVENT13_01	シャナ	
+I27457	EVENT13_01		
+I27463	EVENT13_01	%NAME%	
+I27468	EVENT13_01	キズナ	emi
+I27471	EVENT13_01	キズナ	
+I27473	EVENT13_01	%NAME%	
+I27475	EVENT13_01	%NAME%	
+I27477	EVENT13_01	キズナ	
+I27480	EVENT13_01	キズナ	
+I27481	EVENT13_01	%NAME%	
+I27484	EVENT13_01	キズナ	
+I27485	EVENT13_01	%NAME%	
+I27489	EVENT13_06	インデックス	
+I27492	EVENT13_06	シャナ	
+I27494	EVENT13_06	インデックス	
+I27496	EVENT13_06	アラストール	
+I27499	EVENT13_06	インデックス	
+I27500	EVENT13_06	%NAME%	
+I27503	EVENT13_06	キズナ	
+I27504	EVENT13_06	%NAME%	
+I27505	EVENT13_06	%NAME%	
+I27544	EVENT_2_LOON1		
+I27554	EVENT_DEN13_03D	%NAME%	
+I27561	EVENT_DEN13_03D	シャナ	
+I27564	EVENT_DEN13_03D	アラストール	
+I27566	EVENT_DEN13_03D	%NAME%	
+I27569	EVENT_DEN13_03D	シャナ	
+I27585	EVENT_1	%NAME%	
+I27590	EVENT_1	インデックス	
+I27592	EVENT_1	アラストール	
+I27594	EVENT_1	シャナ	
+I27596	EVENT_1	%NAME%	
+I27597	EVENT_1	アラストール	
+I27601	EVENT_1	アラストール	
+I27602	EVENT_1	%NAME%	
+I27609	EVENT_3	シャナ	
+I27610	EVENT_3	%NAME%	
+I27619	EVENT_3	インデックス	
+I27621	EVENT_3	%NAME%	
+I27622	EVENT_3	%NAME%	
+I27623	EVENT_3	アラストール	
+I27624	EVENT_3	%NAME%	
+I27628	EVENT_4_2	アラストール	
+I27629	EVENT_4_2	%NAME%	
+I27633	EVENT_2_LOON2		
+I27636	EVENT_2_LOON3		
+I27638	EVENT_2_LOON4		
+I27640	EVENT_2_LOON5		
+I27649	EVENT_7	%NAME%	
+I27650	EVENT_7	シャナ	
+I27665	EVENT_2_LOON6		
+I27667	EVENT_2_LOON7		
+I27681	EVENT_DEN13_04_D	%NAME%	
+I27690	EVENT_DEN13_04_D	%NAME%	
+I27693	EVENT_DEN13_04_D	神裂	sinken
+I27696	EVENT_DEN13_04_D	%NAME%	
+I27699	EVENT_DEN13_04_D	アラストール	
+I27700	EVENT_DEN13_04_D	%NAME%	
+I27702	EVENT_DEN13_04_D	偽・神裂	nise
+I27704	EVENT_DEN13_04_D	偽・神裂	nise
+I27706	EVENT_DEN13_04_D	偽・神裂	nise
+I27722	EVENT_DEN013_05_D	偽・神裂	nise
+I27724	EVENT_DEN013_05_D	偽・神裂	nise
+I27726	EVENT_DEN013_05_D	偽・神裂	nise
+I27730	EVENT_DEN013_05_D	%NAME%	
+I27733	EVENT_DEN013_05_D	春香	
+I27735	EVENT_DEN013_05_D	%NAME%	
+I27737	EVENT_DEN013_05_D	キノ	
+I27739	EVENT_DEN013_05_D	%NAME%	
+I27740	EVENT_DEN013_05_D	%NAME%	
+I27745	EVENT_5	アラストール	
+I27768	EVENT_2_LOON2		
+I27771	ITEM_03		
+I27789	EVENT_1	%NAME%	
+I27792	EVENT_1	インデックス	
+I27794	EVENT_1	アラストール	
+I27796	EVENT_1	シャナ	
+I27798	EVENT_1	%NAME%	
+I27799	EVENT_1	アラストール	
+I27800	EVENT_1	アラストール	
+I27801	EVENT_1	%NAME%	
+I27805	EVENT_3	シャナ	
+I27806	EVENT_3	%NAME%	
+I27807	EVENT_3	インデックス	
+I27808	EVENT_3	%NAME%	
+I27809	EVENT_3	%NAME%	
+I27810	EVENT_3	アラストール	
+I27811	EVENT_3	%NAME%	
+I27829	EVENT_2_LOON3		
+I27848	EVENT_2_LOON4		
+I27869	EVENT_2_LOON5		
+I27885	EVENT_7	%NAME%	
+I27890	EVENT_7	シャナ	
+I27924	EVENT_2_LOON6		
+I27954	EVENT_2_LOON7		
+I27974	EVENT_DEN13_04_D	%NAME%	
+I27986	EVENT_DEN13_04_D	%NAME%	
+I27989	EVENT_DEN13_04_D	神裂	sinken
+I27992	EVENT_DEN13_04_D	%NAME%	
+I27995	EVENT_DEN13_04_D	アラストール	
+I27997	EVENT_DEN13_04_D	%NAME%	
+I28000	EVENT_DEN13_04_D	偽・神裂	nise
+I28002	EVENT_DEN13_04_D	偽・神裂	nise
+I28004	EVENT_DEN13_04_D	偽・神裂	nise
+I28021	EVENT_DEN013_05_D	偽・神裂	nise
+I28023	EVENT_DEN013_05_D	偽・神裂	nise
+I28025	EVENT_DEN013_05_D	偽・神裂	nise
+I28030	EVENT_DEN013_05_D	%NAME%	
+I28033	EVENT_DEN013_05_D	春香	
+I28035	EVENT_DEN013_05_D	%NAME%	
+I28037	EVENT_DEN013_05_D	キノ	
+I28039	EVENT_DEN013_05_D	%NAME%	
+I28040	EVENT_DEN013_05_D	%NAME%	
+I28075	EVENT_17_NPC1	？？？	
+I28078	EVENT_17_NPC1	春香	
+I28081	EVENT_17_NPC1	？？？	
+I28085	EVENT_17_NPC2	？？？	
+I28086	EVENT_17_NPC2	？？？	
+I28103	EVENT_18_NPC1	？？？	
+I28106	EVENT_18_NPC1	春香	
+I28109	EVENT_18_NPC1	？？？	
+I28113	EVENT_18_NPC2	？？？	
+I28114	EVENT_18_NPC2	？？？	
+I28121	ITEM_03		
+I28131	EVENT_20_NPC1	？？？	
+I28132	EVENT_20_NPC1	？？？	
+I28134	EVENT_20_NPC2	？？？	
+I28135	EVENT_20_NPC2	？？？	
+I28136	EVENT_20_NPC2	春香	
+I28140	EVENT_21_NPC1	？？？	
+I28141	EVENT_21_NPC1	春香	
+I28153	EVENT_7_2	春香	
+I28155	EVENT_7_2	%NAME%	
+I28157	EVENT_7_2	シャナ	
+I28159	EVENT_7_2	インデックス	
+I28161	EVENT_7_2	操緒	
+I28163	EVENT_7_2	操緒	
+I28164	EVENT_7_2	シャナ	
+I28166	EVENT_7_2	%NAME%	
+I28168	EVENT_7_2	インデックス	
+I28170	EVENT_7_2	%NAME%	
+I28175	EVENT_7_2	インデックス	
+I28176	EVENT_7_2	インデックス	
+I28177	EVENT_7_2	%NAME%	
+I28179	EVENT_7_2	インデックス	
+I28180	EVENT_7_2	大河	
+I28182	EVENT_7_2	インデックス	
+I28183	EVENT_7_2	インデックス	
+I28184	EVENT_7_2	%NAME%	
+I28185	EVENT_7_2	アラストール	
+I28187	EVENT_7_2	アラストール	
+I28188	EVENT_7_2	ドクロ	
+I28190	EVENT_7_2	%NAME%	
+I28191	EVENT_7_2	%NAME%	
+I28192	EVENT_7_2	インデックス	
+I28193	EVENT_7_2	%NAME%	
+I28198	EVENT_22_NPC1	？？？	
+I28199	EVENT_22_NPC1	？？？	
+I28200	EVENT_22_NPC1	春香	
+I28207	EVENT_23_NPC1	？？？	
+I28208	EVENT_23_NPC1	？？？	
+I28210	EVENT_23_NPC2	？？？	
+I28211	EVENT_23_NPC2	？？？	
+I28241	EVENT_18_NPC1	？？？	
+I28244	EVENT_18_NPC1	春香	
+I28247	EVENT_18_NPC1	？？？	
+I28251	EVENT_18_NPC2	？？？	
+I28252	EVENT_18_NPC2	？？？	
+I28258	ITEM_03		
+I28391	EVENT_23_NPC1	？？？	
+I28394	EVENT_23_NPC1	春香	
+I28397	EVENT_23_NPC1	？？？	
+I28401	EVENT_23_NPC2	？？？	
+I28402	EVENT_23_NPC2	？？？	
+I28412	ADDEVENT_IK_FIRSTTALK	%NAME%	sinken
+I28415	ADDEVENT_IK_FINALTALK	%NAME%	sinken
+I28423	ADDEVENT_IK_FINALTALK	春香	emi
+I28425	ADDEVENT_IK_FINALTALK	大河	musi
+I28426	ADDEVENT_IK_FINALTALK	操緒	emi
+I28428	ADDEVENT_IK_FINALTALK	%NAME%	emi
+I28431	ADDEVENT_IK_RANDOMTALK	シャナ/操緒	sinken
+I28433	ADDEVENT_IK_RANDOMTALK	イリヤ	kintyo
+I28434	ADDEVENT_IK_RANDOMTALK	キノ/春香	sinken
+I28435	ADDEVENT_IK_RANDOMTALK	インデックス	emi
+I28438	ADDEVENT_IK_RANDOMTALK	ドクロ	ti
+I28439	ADDEVENT_IK_RANDOMTALK	大河	sinken
+I28447	ADDEVENT_IK_START	%NAME%	sinken
+I28448	ADDEVENT_IK_START	%NAME%	sinken
+I28449	ADDEVENT_IK_START	大河	sinken
+I28450	ADDEVENT_IK_START	春香	emi
+I28451	ADDEVENT_IK_START	%NAME%	sinken
+I28464	BATTLE_14	%NAME%	sinken
+I28466	BATTLE_14	%NAME%	sinken
+I28469	BATTLE_14	%NAME%	sinken
+I28470	BATTLE_14	シャナ	sinken
+I28471	BATTLE_14	イリヤ	sinken
+I28473	BATTLE_14	キノ	gun
+I28475	BATTLE_14	インデックス	odoroki
+I28476	BATTLE_14	春香	odoroki
+I28478	BATTLE_14	ドクロ	ikari
+I28479	BATTLE_14	大河	sinken
+I28480	BATTLE_14	操緒	sinken
+I28501	GOTO_DOORMAP		
+I28510	GOTO_DOORMAP	%NAME%	emi
+I28514	GOTO_DOORMAP	%NAME%	odoroki
+I28518	THIRD_14	インデックス	odoroki
+I28519	THIRD_14	%NAME%	emi
+I28520	THIRD_14	インデックス	odoroki
+I28521	THIRD_14	インデックス	odoroki
+I28522	THIRD_14	操緒	emi
+I28523	THIRD_14	インデックス	odoroki
+I28524	THIRD_14	インデックス	odoroki
+I28525	THIRD_14	ドクロ	emi
+I28526	THIRD_14	インデックス	odoroki
+I28527	THIRD_14	インデックス	emi
+I28528	THIRD_14	インデックス	emi
+I28529	THIRD_14	インデックス	emi
+I28530	THIRD_14	インデックス	emi
+I28531	THIRD_14	インデックス	emi
+I28532	THIRD_14	インデックス	emi
+I28536	CARD_14		
+I28537	CARD_14		
+I28539	CARD_14		
+I28541	CARD_14	%NAME%	komari
+I28542	CARD_14	%NAME%	komari
+I28543	CARD_14		
+I28544	CARD_14		
+I28545	CARD_14		
+I28546	CARD_14	%NAME%	komari
+I28547	CARD_14	ドクロ	emi
+I28548	CARD_14	%NAME%	komari
+I28549	CARD_14		
+I28550	CARD_14	%NAME%	emi
+I28551	CARD_14	春香	emi
+I28552	CARD_14	春香	emi
+I28553	CARD_14	春香	emi
+I28554	CARD_14	%NAME%	komari
+I28556	REVELATION	春香	emi
+I28557	REVELATION	春香	emi
+I28558	REVELATION	春香	emi
+I28559	REVELATION	春香	emi
+I28560	REVELATION	%NAME%	komari
+I28561	REVELATION	春香	emi
+I28562	REVELATION	春香	emi
+I28563	REVELATION	%NAME%	emi
+I28564	REVELATION	大河	emi
+I28567	ONE_ON_THREE	春香	tere
+I28568	ONE_ON_THREE	操緒	sinken
+I28569	ONE_ON_THREE	%NAME%	sinken
+I28571	FIRST_14	%NAME%	sinken
+I28572	FIRST_14	春香	odoroki
+I28573	FIRST_14	%NAME%	sinken
+I28574	FIRST_14	春香	emi
+I28575	FIRST_14	操緒	sinken
+I28576	FIRST_14	大河	sinken
+I28577	FIRST_14	シャナ	sinken
+I28578	FIRST_14	春香	odoroki
+I28579	FIRST_14	%NAME%	sinken
+I28633	EVENT14_12	%NAME%	sinken
+I28634	EVENT14_12	%NAME%	sinken
+I28635	EVENT14_12	%NAME%	sinken
+I28637	EVENT14_12	キズナ	emi
+I28640	EVENT14_12	%NAME%	emi
+I28641	EVENT14_12	シャナ	emi
+I28643	EVENT14_12	%NAME%	sinken
+I28645	EVENT14_12	春香	odoroki
+I28647	EVENT14_12	キノ	sinken
+I28649	EVENT14_12	シャナ	sinken
+I28651	EVENT14_12	%NAME%	sinken
+I28652	EVENT14_12	シャナ	sinken
+I28654	EVENT14_12	%NAME%	sinken
+I28655	EVENT14_12	キズナ	emi
+I28657	EVENT14_12	%NAME%	emi
+I28663	EVENT14_01	シャナ	sinken
+I28666	EVENT14_01		
+I28675	EVENT14_01	%NAME%	sinken
+I28680	EVENT14_01	キズナ	emi
+I28683	EVENT14_01	キズナ	kangae
+I28685	EVENT14_01	%NAME%	sinken
+I28686	EVENT14_01	ドクロ	emi
+I28688	EVENT14_01	キズナ	emi
+I28690	EVENT14_01	春香	odoroki
+I28692	EVENT14_01	%NAME%	sinken
+I28693	EVENT14_01	キズナ	sinken
+I28695	EVENT14_01	キズナ	kangae
+I28697	EVENT14_01	シャナ	emi
+I28703	EVENT14_06	春香	tere
+I28705	EVENT14_06	%NAME%	emi
+I28706	EVENT14_06	春香	tere
+I28708	EVENT14_06	%NAME%	emi
+I28709	EVENT14_06	アラストール	
+I28711	EVENT14_06	キズナ	emi
+I28731	MAIN_EVENT	%NAME%	sinken
+I28733	MAIN_EVENT	キノ	sinken
+I28734	MAIN_EVENT	%NAME%	sinken
+I28736	MAIN_EVENT	%NAME%	odoroki
+I28752	MAIN_EVENT	%NAME%	sinken
+I28753	MAIN_EVENT	キノ	sinken
+I28754	MAIN_EVENT	%NAME%	odoroki
+I28756	MAIN_EVENT	%NAME%	komari
+I28806	EVENT14_03	春香	tere
+I28810	EVENT14_03	%NAME%	emi
+I28811	EVENT14_03	%NAME%	emi
+I28812	EVENT14_03	春香	tere
+I28817	EVENT14_03	春香	emi
+I28819	EVENT14_03	%NAME%	emi
+I28821	EVENT14_03	操緒	sinken
+I28822	EVENT14_03	シャナ	sinken
+I28827	EVENT14_IN	%NAME%	sinken
+I28828	EVENT14_IN	%NAME%	emi
+I28832	DOOR		
+I28878	EVENT14_IN	春香	emi
+I28881	EVENT14_IN	大河	emi
+I28882	EVENT14_IN	インデックス	emi
+I28884	EVENT14_IN	大河	emi
+I28886	EVENT14_IN	%NAME%	sinken
+I28887	EVENT14_IN	シャナ	sinken
+I28891	DOOR		
+I28940	EVENT14_IN	春香	emi
+I28944	EVENT14_IN	シャナ	sinken
+I28945	EVENT14_IN	インデックス	emi
+I28947	EVENT14_IN	シャナ	sinken
+I28948	EVENT14_IN	%NAME%	sinken
+I28949	EVENT14_IN	ドクロ	emi
+I28956	ITEM_02		
+I28987	EVENT14_IN	春香	odoroki
+I28990	EVENT14_IN	ドクロ	emi
+I28992	EVENT14_IN	春香	tere
+I28994	EVENT14_IN	ドクロ	emi
+I28995	EVENT14_IN	インデックス	emi
+I28997	EVENT14_IN	ドクロ	emi
+I29028	EVENT14_IN	春香	emi
+I29031	EVENT14_IN	キノ	emi
+I29032	EVENT14_IN	インデックス	emi
+I29034	EVENT14_IN	キノ	emi
+I29042	DOOR		
+I29048	ITEM_04		
+I29079	EVENT14_IN	春香	emi
+I29083	EVENT14_IN	%NAME%	sinken
+I29084	EVENT14_IN	インデックス	emi
+I29086	EVENT14_IN	%NAME%	emi
+I29094	DOOR		
+I29123	EVENT14_IN	春香	emi
+I29127	EVENT14_IN	イリヤ	sinken
+I29128	EVENT14_IN	インデックス	emi
+I29130	EVENT14_IN	%NAME%	sinken
+I29138	DOOR		
+I29178	DOOR		
+I29188	EVENT14_IN	春香	emi
+I29191	EVENT14_IN	ドクロ	emi
+I29192	EVENT14_IN	インデックス	emi
+I29194	EVENT14_IN	インデックス	odoroki
+I29196	EVENT14_IN	%NAME%	sinken
+I29197	EVENT14_IN	キノ	sinken
+I29240	EVENT14_IN	春香	emi
+I29244	EVENT14_IN	キノ	sinken
+I29245	EVENT14_IN	インデックス	emi
+I29247	EVENT14_IN	インデックス	odoroki
+I29248	EVENT14_IN	%NAME%	sinken
+I29291	EVENT14_IN	春香	emi
+I29294	EVENT14_IN	%NAME%	emi
+I29295	EVENT14_IN	インデックス	emi
+I29297	EVENT14_IN	%NAME%	sinken
+I29298	EVENT14_IN	%NAME%	emi
+I29299	EVENT14_IN	イリヤ	sinken
+I29328	ADDEVENT_IK_NEKO_07_AFTER		
+I29341	ADDEVENT_IK_NEKO_07_AFTER		
+I29344	ADDEVENT_IK_NEKO_07_AFTER	%NAME%	sinken
+I29357	KOUEN	%NAME%	sinken
+I29359	KOUEN	春香	emi
+I29360	KOUEN	%NAME%	sinken
+I29382	EVENT14_04	アウレオルス	muhyoujou
+I29385	EVENT14_04	%NAME%	sinken
+I29386	EVENT14_04	%NAME%	sinken
+I29387	EVENT14_04	アウレオルス	muhyoujou
+I29389	EVENT14_04	%NAME%	sinken
+I29390	EVENT14_04	アウレオルス	muhyoujou
+I29392	EVENT14_04	アウレオルス	muhyoujou
+I29406	EVENT14_05	アウレオルス	sinken
+I29408	EVENT14_05	%NAME%	sinken
+I29409	EVENT14_05	%NAME%	sinken
+I29410	EVENT14_05	シャナ	sinken
+I29412	EVENT14_05	%NAME%	emi
+I29413	EVENT14_05	キノ	emi
+I29422	EVENT14_05_2	%NAME%	emi
+I29424	EVENT14_05_2	ブギーポップ	muhyoujou
+I29426	EVENT14_05_2	ブギーポップ	muhyoujou
+I29428	EVENT14_05_2	ブギーポップ	muhyoujou
+I29430	EVENT14_05_2	ブギーポップ	muhyoujou
+I29432	EVENT14_05_2	ブギーポップ	muhyoujou
+I29519	EVENT15_01	シャナ	
+I29527	EVENT15_01		
+I29534	EVENT15_01	%NAME%	
+I29544	EVENT15_01	キズナ	emi
+I29549	EVENT15_01	キズナ	
+I29551	EVENT15_01	%NAME%	
+I29554	EVENT15_01	キズナ	
+I29555	EVENT15_01	%NAME%	
+I29557	EVENT15_01	%NAME%	
+I29560	EVENT15_01	キズナ	
+I29563	EVENT15_01	シャナ	
+I29565	EVENT15_01	%NAME%	
+I29567	EVENT15_01	キズナ	
+I29570	EVENT15_01	アラストール	
+I29572	EVENT15_01	%NAME%	
+I29573	EVENT15_01	%NAME%	
+I29575	EVENT15_01	アラストール	
+I29577	EVENT15_01	キズナ	
+I29578	EVENT15_01	%NAME%	
+I29580	EVENT15_01	シャナ	
+I29584	EVENT15_06	%NAME%	
+I29585	EVENT15_06	%NAME%	
+I29587	EVENT15_06	キズナ	
+I29588	EVENT15_06	%NAME%	
+I29589	EVENT15_06	%NAME%	
+I29590	EVENT15_06	%NAME%	
+I29592	EVENT15_06	シャナ	
+I29595	EVENT15_06	シャナ	
+I29597	EVENT15_06	シャナ	
+I29603	EVENT16_01	%NAME%	
+I29605	EVENT16_01	シャナ	
+I29606	EVENT16_01	%NAME%	
+I29607	EVENT16_01	%NAME%	
+I29616	EVENT16_01_2	絶夢	
+I29618	EVENT16_01_2	%NAME%	
+I29620	EVENT16_01_2	絶夢	
+I29622	EVENT16_01_2	シャナ	
+I29623	EVENT16_01_2	%NAME%	
+I29625	EVENT16_01_2	絶夢	
+I29626	EVENT16_01_2	%NAME%	
+I29628	EVENT16_01_2	絶夢	
+I29630	EVENT16_01_2	絶夢	
+I29634	EVENT16_01_3	絶夢	
+I29636	EVENT16_01_3	絶夢	
+I29638	EVENT16_01_3	シャナ	
+I29646	EVENT16_01_4	絶夢	
+I29648	EVENT16_01_4	絶夢	
+I29650	EVENT16_01_4	絶夢	
+I29652	EVENT16_01_4	絶夢	
+I29654	EVENT16_01_4	絶夢	
+I29656	EVENT16_01_4	大河	
+I29659	EVENT16_01_4	絶夢	
+I29661	EVENT16_01_4	絶夢	
+I29663	EVENT16_01_4	絶夢	
+I29666	EVENT16_01_4	絶夢	
+I29667	EVENT16_01_4	%NAME%	
+I29668	EVENT16_01_4	%NAME%	
+I29670	EVENT16_01_4	シャナ	
+I29671	EVENT16_01_4	%NAME%	
+I29673	EVENT16_01_4	キズナ	
+I29674	EVENT16_01_4	%NAME%	
+I29676	EVENT16_01_4	シャナ	
+I29677	EVENT16_01_4	%NAME%	
+I29679	EVENT16_01_4	シャナ	
+I29683	EVENT16_03	%NAME%	
+I29685	EVENT16_03	アラストール	
+I29687	EVENT16_03	シャナ	
+I29688	EVENT16_03	%NAME%	
+I29690	EVENT16_03	キズナ	
+I29692	EVENT16_03	キズナ	
+I29694	EVENT16_03	キズナ	
+I29714	EVENT15_11	%NAME%	
+I29721	EVENT15_11	シャナ	
+I29723	EVENT15_11	%NAME%	
+I29733	EVENT15_BOSS1	%NAME%	
+I29735	EVENT15_BOSS1	%NAME%	
+I29750	EVENT15_BOSS1_AFTER	%NAME%	
+I29752	EVENT15_BOSS1_AFTER	シャナ	
+I29756	URIBA_ACCE		
+I29758	URIBA_ACCE	%NAME%	emi
+I29761	URIBA_ACCE	シャナ	sinken
+I29762	URIBA_ACCE		
+I29764	URIBA_ZAKKA		
+I29765	URIBA_ZAKKA	%NAME%	
+I29792	EVENT15_BOSS2	%NAME%	
+I29797	EVENT15_BOSS2	%NAME%	
+I29816	EVENT15_BOSS2_AFTER	%NAME%	
+I29818	EVENT15_BOSS2_AFTER	インデックス	
+I29822	EVENT15_21		
+I29823	EVENT15_21	%NAME%	
+I29824	EVENT15_21	大河	
+I29826	EVENT15_21	ドクロ	
+I29828	EVENT15_21	%NAME%	
+I29829	EVENT15_21	%NAME%	
+I29831	EVENT15_28		
+I29832	EVENT15_28	%NAME%	
+I29834	EVENT15_28	ドクロ	
+I29835	EVENT15_28	%NAME%	
+I29836	EVENT15_28	%NAME%	
+I29838	EVENT15_22	%NAME%	
+I29840	EVENT15_26	操緒	
+I29843	EVENT15_25	%NAME%	
+I29844	EVENT15_25	操緒	
+I29847	EVENT15_24	%NAME%	
+I29848	EVENT15_24	春香	
+I29882	EVENT15_BOSS3	%NAME%	
+I29887	EVENT15_BOSS3	%NAME%	
+I29906	EVENT15_BOSS3_AFTER	%NAME%	
+I29908	EVENT15_BOSS3_AFTER	ドクロ	
+I29911	EVENT15_BOSS3_AFTER		
+I29913	EVENT15_BOSS3_AFTER	%NAME%	
+I29916	EVENT15_BOSS4	シャナ	
+I29918	EVENT15_BOSS4	マリアンヌ	
+I29920	EVENT15_BOSS4_AFTER	マリアンヌ	
+I29921	EVENT15_BOSS4_AFTER	%NAME%	
+I29922	EVENT15_BOSS4_AFTER	シャナ	
+I29923	EVENT15_BOSS4_AFTER	キノ	
+I29925	EVENT15_BOSS4_AFTER	ドクロ	
+I29926	EVENT15_BOSS4_AFTER	%NAME%	
+I29929	EVENT15_31		
+I29930	EVENT15_31	%NAME%	
+I29932	EVENT15_31	イリヤ	tere
+I29934	EVENT15_31	ドクロ	
+I29935	EVENT15_31	%NAME%	
+I29936	EVENT15_31	%NAME%	
+I29938	EVENT15_33	%NAME%	
+I29939	EVENT15_33	%NAME%	
+I29946	EVENT15_32	%NAME%	
+I29948	EVENT15_35	%NAME%	
+I29971	EVENT15_41	%NAME%	
+I29976	EVENT15_41	シャナ	
+I29982	EVENT15_43	%NAME%	
+I29983	EVENT15_43		
+I30008	EVENT15_44	%NAME%	sinken
+I30014	EVENT15_44	%NAME%	odoroki
+I30031	EVENT15_44_3	%NAME%	
+I30033	EVENT15_44_3	操緒	
+I30035	EVENT15_44_3	%NAME%	
+I30036	EVENT15_44_3	大河	
+I30061	EVENT15_5_0	フリアグネ	
+I30075	EVENT15_5_0	アラストール	
+I30080	EVENT15_5_0	シャナ	
+I30082	EVENT15_5_0	%NAME%	
+I30084	EVENT15_5_0	%NAME%	
+I30085	EVENT15_5_0	操緒	
+I30087	EVENT15_5_0	シャナ	
+I30112	TRAP_MESSAGE	%NAME%	
+I30113	TRAP_MESSAGE	シャナ	
+I30117	LOST_PLEASURE	%NAME%	
+I30119	LOST_PLEASURE	%NAME%	
+I30131	EVENT15_5_1	フリアグネ	
+I30134	EVENT15_5_1	%NAME%	
+I30136	EVENT15_5_1	アラストール	
+I30137	EVENT15_5_1	%NAME%	
+I30139	EVENT15_5_1	シャナ	
+I30141	EVENT15_5_1	フリアグネ	
+I30143	EVENT15_5_1	フリアグネ	
+I30145	EVENT15_5_1	フリアグネ	
+I30162	EVENT15_5_2	フリアグネ	
+I30166	EVENT15_5_2	アラストール	normal
+I30170	EVENT15_5_2	%NAME%	sinken
+I30171	EVENT15_5_2	%NAME%	sinken
+I30173	EVENT15_5_2	大河	emi
+I30180	ITEM_11		
+I30206	EVENT16_02	絶夢	
+I30212	EVENT16_02	絶夢	
+I30214	EVENT16_02	絶夢	
+I30216	EVENT16_02	絶夢	
+I30218	EVENT16_02	絶夢	
+I30231	FALL_CATWALK6	%NAME%	
+I30251	FALL_HINT	%NAME%	
+I30271	MAP_CHANGE_16		
+I30275	MAP_NONECHANGE_16		
+I30278	MAP_NONECHANGE_16		
+I30279	MAP_NONECHANGE_16		
+I30280	MAP_NONECHANGE_16		
+I30281	MAP_NONECHANGE_16		
+I30282	MAP_NONECHANGE_16		
+I30283	MAP_NONECHANGE_16		
+I30284	MAP_NONECHANGE_16		
+I30285	MAP_NONECHANGE_16		
+I30315	RETURN_MAP	アラストール	
+I30318	RETURN_MAP	%NAME%	sinken
+I30319	RETURN_MAP	アラストール	
+I30320	RETURN_MAP	アラストール	
+I30321	RETURN_MAP	アラストール	
+I30322	RETURN_MAP	操緒	sinken
+I30323	RETURN_MAP	イリヤ	sinken
+I30324	RETURN_MAP	%NAME%	sinken
+I30325	RETURN_MAP	%NAME%	sinken
+I30327	RETURN_MAP	キノ	sinken
+I30328	RETURN_MAP	%NAME%	sinken
+I30332	RETURN_MAP	インデックス	odoroki
+I30333	RETURN_MAP	%NAME%	sinken
+I30334	RETURN_MAP	インデックス	odoroki
+I30335	RETURN_MAP	春香	odoroki
+I30336	RETURN_MAP	春香	odoroki
+I30338	RETURN_MAP	ドクロ	emi
+I30339	RETURN_MAP	アラストール	
+I30340	RETURN_MAP	%NAME%	sinken
+I30341	RETURN_MAP	大河	sinken
+I30342	RETURN_MAP	%NAME%	sinken
+I30343	RETURN_MAP	操緒	sinken
+I30344	RETURN_MAP	操緒	sinken
+I30345	RETURN_MAP		
+I30346	RETURN_MAP	アラストール	sinken
+I30347	RETURN_MAP	シャナ	sinken
+I30348	RETURN_MAP	操緒	sinken
+I30349	RETURN_MAP	大河	sinken
+I30350	RETURN_MAP	%NAME%	sinken
+I30351	RETURN_MAP	%NAME%	sinken
+I30352	RETURN_MAP	%NAME%	sinken
+I30366	STONE_SET_EVENT		
+I30367	STONE_SET_EVENT		
+I30369	STONE_SET_EVENT		
+I30371	STONE_SET_EVENT		
+I30372	STONE_SET_EVENT	キノ	sinken
+I30373	STONE_SET_EVENT		
+I30374	STONE_SET_EVENT	インデックス	odoroki
+I30375	STONE_SET_EVENT		
+I30376	STONE_SET_EVENT		
+I30377	STONE_SET_EVENT	ドクロ	emi
+I30378	STONE_SET_EVENT		
+I30379	STONE_SET_EVENT		
+I30380	STONE_SET_EVENT	操緒	sinken
+I30381	STONE_SET_EVENT		
+I30477	Ending_Final	キズナ/インデックス/シャナ/イリヤ/キノ/春香/操緒/大河/ドクロ	
+I30479	Ending_Final	キズナ	
+I30482	Ending_Final	キズナ	
+I30488	Ending_Final	キズナ	kangae
+I30497	Ending_Final	キズナ	kangae
+I30505	Ending_Final	キズナ	kangae
+I30507	Ending_Final	キズナ	kangae
+I30511	Ending_Final	キズナ	kangae
+I30517	Ending_Final	キズナ	kangae
+I30519	Ending_Final	キズナ	
+I30521	Ending_Final	キズナ	
+I30524	Ending_Final	キズナ	
+I30526	Ending_Final	キズナ	
+I30528	Ending_Final	キズナ	
+I30530	Ending_Final	キズナ	
+I30531	Ending_Final	キズナ	
+I30576	EVENT16_04	シャナ	
+I30584	EVENT16_04		
+I30587	EVENT16_04		
+I30588	EVENT16_04		
+I30593	EVENT16_04	%NAME%	sinken
+I30602	EVENT16_04	キズナ	emi
+I30605	EVENT16_04	キズナ	emi
+I30611	EVENT16_04	キズナ	emi
+I30615	EVENT16_04	キズナ	
+I30617	EVENT16_04	%NAME%	
+I30620	EVENT16_04	シャナ	
+I30635	Ending_Final2	キズナ	kangae
+I30637	Ending_Final2	%NAME%	sinken
+I30639	Ending_Final2	キズナ	kangae
+I30640	Ending_Final2	%NAME%	sinken
+I30643	Ending_Final2	キズナ	kangae
+I30644	Ending_Final2	%NAME%	sinken
+I30646	Ending_Final2	キズナ	kangae
+I30647	Ending_Final2	%NAME%	sinken
+I30648	Ending_Final2	%NAME%	sinken
+I30650	Ending_Final2	キズナ	emi
+I30652	Ending_Final2	%NAME%	odoroki
+I30654	Ending_Final2	キズナ	kangae
+I30656	Ending_Final2	キズナ	emi
+I30658	Ending_Final2	キズナ	emi
+I30659	Ending_Final2	%NAME%	emi
+I30661	Ending_Final2	キズナ	kangae
+I30662	Ending_Final2	%NAME%	emi
+I30664	Ending_Final2	キズナ	kangae
+I30665	Ending_Final2	%NAME%	emi
+I30668	Ending_Final2	キズナ	ikari
+I30669	Ending_Final2	%NAME%	emi
+I30671	Ending_Final2	キズナ	ikari
+I30673	Ending_Final2	キズナ	kangae
+I30674	Ending_Final2	%NAME%	
+I30680	Ending_Final2	キズナ	kangae
+I30681	Ending_Final2	%NAME%	sinken
+I30685	Ending_Final2	キズナ	kangae
+I30686	Ending_Final2	%NAME%	sinken
+I30688	Ending_Final2	%NAME%	emi
+I30690	Ending_Final2	キズナ	emi
+I30714	EVENT16_01		
+I30727	EVENT16_01	シャナ	
+I30732	EVENT16_01	%NAME%	
+I30742	EVENT16_02		
+I30744	EVENT16_02	%NAME%	sinken
+I30757	EVENT16_03	ドクロ	emi
+I30758	EVENT16_03	大河	sinken
+I30759	EVENT16_03	%NAME%	sinken
+I30764	EVENT16_03	%NAME%	sinken
+I30766	EVENT16_04		
+I30767	EVENT16_04	%NAME%	sinken
+I30769	EVENT16_05		
+I30770	EVENT16_05	%NAME%	sinken
+I30772	EVENT16_06		
+I30776	EVENT16_07	ドクロ	emi
+I30777	EVENT16_07	%NAME%	sinken
+I30779	EVENT16_07		
+I30780	EVENT16_07	%NAME%	sinken
+I30782	EVENT16_07	%NAME%	sinken
+I30783	EVENT16_07	操緒	
+I30786	EVENT16_07	%NAME%	
+I30788	EVENT16_07		
+I30797	EVENT16_07	インデックス	
+I30799	EVENT16_07	%NAME%	
+I30813	ITEM_01		
+I30825	EVENT16_11		
+I30827	EVENT16_11	%NAME%	
+I30833	EVENT16_12_D		
+I30837	EVENT16_11_D_EV		
+I30840	EVENT16_13	%NAME%	
+I30842	EVENT16_13		
+I30848	EVENT16_13	%NAME%	
+I30881	EVENT16_21	%NAME%	
+I30887	EVENT16_21		
+I30893	EVENT16_21	操緒	
+I30895	EVENT16_21	操緒	
+I30902	EVENT16_21	%NAME%	
+I30920	EVENT16_22		
+I30924	EVENT16_22	%NAME%	
+I30926	EVENT16_23	%NAME%	
+I30935	EVENT16_24	%NAME%/キノ	sinken
+I30937	EVENT16_24	シャナ	sinken
+I30939	EVENT16_24	イリヤ	sinken
+I30943	EVENT16_25	%NAME%	sinken
+I30952	EVENT16_25	ドクロ	emi
+I30953	EVENT16_25	%NAME%	sinken
+I30956	EVENT16_26	シャナ	
+I30959	EVENT16_27	%NAME%	
+I30962	EVENT16_28	%NAME%	
+I30965	EVENT16_29		
+I30969	EVENT16_29		
+I30970	EVENT16_29		
+I30972	EVENT16_210	%NAME%	
+I30973	EVENT16_210		
+I31002	SWITCHLOCK		
+I31012	EVENT16_22		
+I31018	EVENT16_22	%NAME%	
+I31024	EVENT16_23	%NAME%	
+I31028	EVENT16_26	シャナ	
+I31031	EVENT16_27	%NAME%	
+I31051	EVENT16_28	%NAME%	
+I31054	EVENT16_210	%NAME%	
+I31056	EVENT16_210		
+I31080	EVENT16_11_D		
+I31085	EVENT16_11_D	%NAME%	
+I31096	EVENT16_42		
+I31099	EVENT16_42		
+I31100	EVENT16_42	%NAME%	
+I31104	EVENT16_43	%NAME%	
+I31129	EVENT16_51	%NAME%	
+I31139	EVENT16_52	キノ	
+I31162	EVENT16_53	%NAME%	
+I31164	EVENT16_53_1	大河	
+I31168	EVENT16_54	%NAME%	
+I31196	EVENT16_61	%NAME%	
+I31215	EVENT16_67	%NAME%	
+I31258	EVENT16_71	%NAME%	
+I31275	EVENT16_79	イリヤ	
+I31341	EVENT16_81	%NAME%	
+I31354	EVENT16_81	シャナ	
+I31356	EVENT16_81	春香	
+I31359	EVENT16_81	%NAME%	sinken
+I31367	EVENT16_82		
+I31368	EVENT16_82		
+I31405	NEXT_STAGE	%NAME%	sinken
+I31463	EVENT16_101	絶夢	
+I31468	EVENT16_101	%NAME%	
+I31470	EVENT16_101	%NAME%	
+I31472	EVENT16_101	絶夢	
+I31474	EVENT16_101	絶夢	
+I31476	EVENT16_101	絶夢	
+I31479	EVENT16_101	絶夢	
+I31481	EVENT16_101	絶夢	
+I31483	EVENT16_101	絶夢	
+I31485	EVENT16_101	絶夢	
+I31487	EVENT16_101	絶夢	
+I31506	EVENT16_102	絶夢	
+I31516	EVENT16_102	絶夢	
+I31519	EVENT16_102	絶夢	
+I31526	EVENT16_103	絶夢	
+I31529	EVENT16_103	絶夢	
+I31531	EVENT16_103	絶夢	
+I31533	EVENT16_103	絶夢	
+I31534	EVENT16_103	%NAME%	
+I31535	EVENT16_103	%NAME%	
+I31536	EVENT16_103	%NAME%	
+I31547	EVENT16_02	絶夢	
+I31549	EVENT16_02	絶夢	
+I31551	EVENT16_02	絶夢	
+I31553	EVENT16_02	絶夢	
+I31555	EVENT16_02	絶夢	
+I31580	FIRST	イリヤ	
+I31586	FIRST	%NAME%	sinken
+I31592	FIRST	アラストール	
+I31593	FIRST		
+I31594	FIRST	%NAME%	sinken
+I31595	FIRST	イリヤ	sinken
+I31596	FIRST	%NAME%	sinken
+I31598	FIRST	キノ	sinken
+I31599	FIRST	%NAME%	sinken
+I31600	FIRST	キノ	sinken
+I31601	FIRST		
+I31602	FIRST	キノ	sinken
+I31603	FIRST	%NAME%	sinken
+I31605	FIRST	インデックス	odoroki
+I31606	FIRST	%NAME%	sinken
+I31607	FIRST		
+I31608	FIRST	インデックス	odoroki
+I31609	FIRST		
+I31610	FIRST	インデックス	odoroki
+I31611	FIRST	%NAME%	sinken
+I31612	FIRST	春香	odoroki
+I31613	FIRST	春香	odoroki
+I31614	FIRST	アラストール	
+I31620	FIRST	春香	odoroki
+I31624	FIRST	葉月	
+I31628	FIRST	春香	odoroki
+I31629	FIRST	アラストール	
+I31630	FIRST	春香	odoroki
+I31631	FIRST	%NAME%	sinken
+I31634	FIRST		
+I31635	FIRST	%NAME%	sinken
+I31636	FIRST	%NAME%	sinken
+I31638	FIRST	ドクロ	emi
+I31639	FIRST	%NAME%	sinken
+I31640	FIRST	%NAME%	sinken
+I31641	FIRST	%NAME%	sinken
+I31642	FIRST		
+I31643	FIRST	大河	sinken
+I31647	FIRST	大河	sinken
+I31648	FIRST	%NAME%	sinken
+I31650	FIRST	操緒	sinken
+I31651	FIRST	%NAME%	sinken
+I31652	FIRST	%NAME%	sinken
+I31653	FIRST	操緒	sinken
+I31654	FIRST		
+I31655	FIRST	操緒	sinken
+I31656	FIRST	%NAME%	sinken
+I31657	FIRST	シャナ	sinken
+I31658	FIRST	シャナ/大河	sinken
+I31660	FIRST		
+I31661	FIRST	%NAME%	sinken
+I31662	FIRST	シャナ	sinken
+I31663	FIRST	%NAME%	sinken
+I31664	FIRST	悠二	
+I31665	FIRST	シャナ	sinken
+I31667	FIRST	%NAME%	sinken
+I31688	LAST	イリヤ	sinken
+I31689	LAST	浅羽	emi
+I31690	LAST		
+I31691	LAST	浅羽	emi
+I31692	LAST	イリヤ	sinken
+I31693	LAST	エルメス	
+I31694	LAST	キノ	sinken
+I31695	LAST	エルメス	
+I31696	LAST	キノ	emi
+I31697	LAST	エルメス	
+I31698	LAST	エルメス	
+I31699	LAST		
+I31700	LAST	上条	emi
+I31701	LAST	インデックス	emi
+I31702	LAST	上条	emi
+I31703	LAST		
+I31704	LAST	インデックス	odoroki
+I31705	LAST	美夏	emi
+I31706	LAST	春香	odoroki
+I31707	LAST	美夏	emi
+I31708	LAST	春香	odoroki
+I31709	LAST	裕人	emi
+I31710	LAST		
+I31711	LAST	裕人	emi
+I31712	LAST	美夏	emi
+I31713	LAST	桜	emi
+I31714	LAST	桜	emi
+I31715	LAST	桜	emi
+I31716	LAST		
+I31717	LAST	桜	emi
+I31718	LAST	桜	emi
+I31720	LAST	竜児	emi
+I31721	LAST	竜児	emi
+I31722	LAST	大河	sinken
+I31725	LAST	大河	sinken
+I31726	LAST	大河	sinken
+I31727	LAST	竜児	emi
+I31728	LAST	竜児	emi
+I31729	LAST		
+I31730	LAST	操緒	emi
+I31731	LAST	智春	emi
+I31732	LAST	操緒	sinken
+I31733	LAST	智春	emi
+I31734	LAST		
+I31735	LAST	智春	emi
+I31741	LAST	シャナ	sinken
+I31742	LAST	%NAME%	sinken
+I31743	LAST		
+I31744	LAST		
+I31764	DARK_HALL	%NAME%	
+I31782	SCHOOL		
+I31788	LOCK		
+I31792	KONJOU		
+I31797	TAIIKUKAN		
+I31808	KONJOU		
+I31814	TAIIKUKAN		
+I31832	ITEM_05		
+I31907	GOTO_SCHOOL		
+I31951	BACK_POINT_EVENT	操緒	sinken
+I31952	BACK_POINT_EVENT	%NAME%	sinken
+I31954	DUMMY	%NAME%	sinken
+I31956	DUMMY	%NAME%	komari
+I31959	BACK_TO	ドクロ	
+I31967	BACK_TO	ドクロ	
+I31968	BACK_TO	%NAME%	sinken
+I31976	BACK_TO	ドクロ	emi
+I31977	BACK_TO	%NAME%	sinken
+I31979	BACK_TO	ドクロ	ikari
+I31984	BACK_TO	%NAME%	sinken
+I31985	BACK_TO	ドクロ	ikari
+I31987	BACK_TO	ドクロ	emi
+I31988	BACK_TO	%NAME%	sinken
+I31989	BACK_TO	ドクロ	emi
+I32000	BATTLE	桜	sinken
+I32001	BATTLE	%NAME%	sinken
+I32055	ELE		
+I32078	ELE		
+I32086	STOP	大河	sinken
+I32087	STOP	%NAME%	sinken
+I32112	ELE		
+I32134	ELE		
+I32154	DOOR_ROCK		
+I32159	afterMap016_75	大河	
+I32217	toMap016_75	大河	sinken
+I32225	toMap016_75		
+I32230	toMap016_75	%NAME%	sinken
+I32231	toMap016_75	%NAME%	
+I32263	SITAI		
+I32273	PASSWORD	%NAME%	sinken
+I32275	PASSWORD		
+I32286	PASSWORD		
+I32287	PASSWORD		
+I32292	PASSWORD		
+I32298	PASSWORD		
+I32300	PASSWORD	%NAME%	sinken
+I32301	PASSWORD		
+I32344	ITEM_06		
+I32359	EVENT16_90_SY	シャナ	sinken
+I32360	EVENT16_90_SY		
+I32361	EVENT16_90_SY	シャナ	sinken
+I32405	BACK_CIRCLE		
+I32411	BACK_CIRCLE	%NAME%	emi
+I32434	BACK_CIRCLE	シャナ	emi
+I32436	HAZURE	シャナ	
+I32450	OPENING2	%NAME%	
+I32452	OPENING2	アラストール	
+I32454	OPENING2	%NAME%	
+I32455	OPENING2	シャナ	
+I32456	OPENING2	%NAME%	
+I32457	OPENING2	シャナ	
+I32458	OPENING2	アラストール	
+I32459	OPENING2	シャナ	
+I32460	OPENING2	%NAME%	
+I32461	OPENING2	アラストール	
+I32462	OPENING2	%NAME%	
+I32463	OPENING2	%NAME%	
+I32465	OPENING2	シャナ	
+I32466	OPENING2	%NAME%	
+I32476	GET_TANE		
+I32477	GET_TANE	%NAME%	
+I32478	GET_TANE	シャナ	
+I32479	GET_TANE	%NAME%	
+I32483	GET_TANE	ホロ	
+I32485	GET_TANE	ロレンス	
+I32486	GET_TANE	ホロ	
+I32487	GET_TANE	ホロ	
+I32488	GET_TANE	ロレンス	
+I32489	GET_TANE	ホロ	
+I32490	GET_TANE	ロレンス	
+I32491	GET_TANE	ホロ	
+I32492	GET_TANE	ロレンス	
+I32493	GET_TANE	ホロ	
+I32494	GET_TANE	ホロ	
+I32496	GET_TANE	シャナ	
+I32497	GET_TANE	%NAME%	
+I32499	GET_TANE	%NAME%	
+I32500	GET_TANE	%NAME%	
+I32503	TOSYO	キズナ	
+I32505	TOSYO	キズナ	
+I32507	TOSYO		
+I32508	TOSYO	キズナ	
+I32510	TOSYO	アラストール	
+I32511	TOSYO	%NAME%	
+I32515	MAGICCIRCLE		
+I32536	BACK_CIRCLE		
+I32542	BACK_CIRCLE	%NAME%	emi
+I32565	BACK_CIRCLE	シャナ	emi
+I32567	HAZURE	%NAME%	
+I32578	OPENING2	%NAME%	
+I32579	OPENING2	%NAME%	
+I32580	OPENING2	アラストール	
+I32582	OPENING2	春香	
+I32584	OPENING2	キノ	
+I32586	OPENING2	アラストール	
+I32587	OPENING2	%NAME%	
+I32600	GET_TANE	%NAME%	
+I32602	GET_TANE		
+I32603	GET_TANE	%NAME%	
+I32605	GET_TANE	フィーロ	
+I32607	GET_TANE	マイザー	
+I32608	GET_TANE	フィーロ	
+I32609	GET_TANE	マイザー	
+I32613	GET_TANE	エニス	
+I32614	GET_TANE	エニス	
+I32615	GET_TANE	フィーロ	
+I32616	GET_TANE	フィーロ	
+I32617	GET_TANE	エニス	
+I32619	GET_TANE	%NAME%	
+I32620	GET_TANE	%NAME%	
+I32621	GET_TANE	？？？	
+I32622	GET_TANE	？？？	
+I32624	GET_TANE	%NAME%	
+I32625	GET_TANE	？？？	
+I32626	GET_TANE	？？？	
+I32627	GET_TANE	？？？	
+I32628	GET_TANE		
+I32631	GET_TANE	？？？	
+I32632	GET_TANE	？？？	
+I32633	GET_TANE	%NAME%	
+I32634	GET_TANE	？？？	
+I32635	GET_TANE	？？？	
+I32636	GET_TANE	%NAME%	
+I32637	GET_TANE	%NAME%	
+I32640	TOSYO	キズナ	
+I32642	TOSYO	キズナ	
+I32644	TOSYO	キズナ	
+I32645	TOSYO		
+I32649	MAGICCIRCLE		
+I32670	BACK_CIRCLE		
+I32676	BACK_CIRCLE	%NAME%	emi
+I32699	BACK_CIRCLE	シャナ	emi
+I32701	HAZURE	%NAME%	
+I32715	OPENING2	%NAME%	
+I32716	OPENING2	%NAME%	
+I32727	GET_TANE	%NAME%	
+I32728	GET_TANE		
+I32729	GET_TANE	アラストール	
+I32731	GET_TANE	%NAME%	
+I32732	GET_TANE	%NAME%	
+I32733	GET_TANE	%NAME%	
+I32734	GET_TANE	川平啓太	
+I32736	GET_TANE	川平啓太	
+I32737	GET_TANE	川平啓太	
+I32738	GET_TANE	川平啓太	
+I32742	GET_TANE	川平啓太	
+I32743	GET_TANE	ようこ	
+I32744	GET_TANE	川平啓太	
+I32745	GET_TANE	川平啓太	
+I32746	GET_TANE	ようこ	
+I32747	GET_TANE	川平啓太	
+I32748	GET_TANE	川平啓太	
+I32749	GET_TANE	ようこ	
+I32750	GET_TANE	川平啓太	
+I32752	GET_TANE	操緒	
+I32754	GET_TANE	%NAME%	
+I32756	GET_TANE	キノ	
+I32759	TOSYO	キズナ	
+I32761	TOSYO	%NAME%	
+I32762	TOSYO	キズナ	
+I32763	TOSYO		
+I32767	MAGICCIRCLE		
+I32787	Setup		
+I32836	Setup		
+I32873	Setup		
+I32910	Setup		
+I32946	Setup		
+I32986	Setup		
+I33028	Setup		
+I33032	Setup		
+I33058	Setup		
+I33086	Setup		
+I33105	Setup		
+I33136	Setup		
+I33141	Setup		
+I33162	Setup		
+I33167	Setup		
+I33209	Setup		
+I33214	Setup		
+I33231	toMapNONE		
+I33253	Setup		
+I33258	Setup		
+I33280	Setup		
+I33285	Setup		
+I33321	Setup		
+I33326	Setup		
+I33327	Setup		
+I33355	Setup		
+I33360	Setup		
+I33361	Setup		
+I33379	Setup		
+I33384	Setup		
+I33385	Setup		
+I33413	Setup		
+I33418	Setup		
+I33419	Setup		
+I33469	Setup		
+I33474	Setup		
+I33517	Setup		
+I33522	Setup		
+I33542	Setup		
+I33547	Setup		
+I33607	Setup		
+I33612	Setup		
+I33653	Setup		
+I33672	Setup		
+I33690	Setup		
+I33709	Setup		
+I33714	Setup		
+I33735	Setup		
+I33740	Setup		
+I33760	Setup		
+I33765	Setup		
+I33785	Setup		
+I33790	Setup		
+I33810	Setup		
+I33815	Setup		
+I33835	Setup		
+I33840	Setup		
+I33870	Setup		
+I33875	Setup		
+I33897	Setup		
+I33902	Setup		
+I33932	Setup		
+I33937	Setup		
+I33968	Setup		
+I33973	Setup		
+I34010	Setup		
+I34015	Setup		
+I34037	Setup		
+I34042	Setup		
+I34065	Setup		
+I34070	Setup		
+I34093	Setup		
+I34098	Setup		
+I34118	Setup		
+I34123	Setup		
+I34144	Setup		
+I34149	Setup		
+I34184	Setup		
+I34189	Setup		
+I34215	Setup		
+I34220	Setup		
+I34242	Setup		
+I34247	Setup		
+I34275	Setup		
+I34280	Setup		
+I34306	Setup		
+I34311	Setup		
+I34341	Setup		
+I34346	Setup		
+I34361	Setup		
+I34366	Setup		
+I34388	Setup		
+I34393	Setup		
+I34417	Setup		
+I34422	Setup		
+I34438	Setup		
+I34443	Setup		
+I34478	Setup		
+I34483	Setup		
+I34517	Setup		
+I34522	Setup		
+I34561	Setup		
+I34566	Setup		
+I34605	Setup		
+I34610	Setup		
+I34645	Setup		
+I34650	Setup		
+I34686	Setup		
+I34691	Setup		
+I34710	Setup		
+I34715	Setup		
+I34739	Setup		
+I34744	Setup		
+I34771	Setup		
+I34776	Setup		
+I34813	Setup		
+I34818	Setup		
+I34853	Setup		
+I34858	Setup		
+I34895	Setup		
+I34900	Setup		
+I34930	Setup		
+I34935	Setup		
+I34964	Setup		
+I34969	Setup		
+I34997	Setup		
+I35002	Setup		
+I35030	Setup		
+I35035	Setup		
+I35065	Setup		
+I35070	Setup		
+I35092	Setup		
+I35097	Setup		
+I35098	Setup		
+I35124	Setup		
+I35129	Setup		
+I35130	Setup		
+I35154	Setup		
+I35159	Setup		
+I35180	Setup		
+I35185	Setup		
+I35213	Setup		
+I35218	Setup		
+I35254	Setup		
+I35259	Setup		
+I35284	Setup		
+I35289	Setup		
+I35311	Setup		
+I35316	Setup		
+I35343	Setup		
+I35348	Setup		
+I35377	Setup		
+I35382	Setup		
+I35411	Setup		
+I35416	Setup		
+I35444	Setup		
+I35449	Setup		
+I35466	Setup		
+I35471	Setup		
+I35500	Setup		
+I35505	Setup		
+I35534	Setup		
+I35539	Setup		
+I35568	Setup		
+I35573	Setup		
+I35602	Setup		
+I35607	Setup		
+I35638	Setup		
+I35643	Setup		
+I35663	Setup		
+I35668	Setup		
+I35689	Setup		
+I35694	Setup		
+I35717	Setup		
+I35722	Setup		
+I35746	Setup		
+I35751	Setup		
+I35774	Setup		
+I35779	Setup		
+I35804	Setup		
+I35809	Setup		
+I35831	Setup		
+I35836	Setup		
+I35858	Setup		
+I35863	Setup		
+I35884	Setup		
+I35889	Setup		
+I35908	Setup		
+I35927	Setup		
+I35932	Setup		
+I35949	toMapNONE		
+I35967	Setup		
+I35972	Setup		
+I35989	ITEM_01		
+I35998	ITEM_02		
+I36024	Setup		
+I36029	Setup		
+I36062	Setup		
+I36088	Setup		
+I36115	Setup		
+I36141	Setup		
+I36169	Setup		
+I36203	Setup		
+I36208	Setup		
+I36236	Setup		
+I36241	Setup		
+I36270	Setup		
+I36275	Setup		
+I36306	Setup		
+I36311	Setup		
+I36345	Setup		
+I36350	Setup		
+I36394	Setup		
+I36399	Setup		
+I36430	Setup		
+I36435	Setup		
+I36463	Setup		
+I36468	Setup		
+I36490	Setup		
+I36495	Setup		
+I36534	Setup		
+I36539	Setup		
+I36560	Setup		
+I36565	Setup		
+I36587	Setup		
+I36592	Setup		
+I36615	Setup		
+I36620	Setup		
+I36643	Setup		
+I36648	Setup		
+I36670	Setup		
+I36675	Setup		
+I36698	Setup		
+I36703	Setup		
+I36725	Setup		
+I36730	Setup		
+I36752	Setup		
+I36757	Setup		
+I36780	Setup		
+I36785	Setup		
+I36808	Setup		
+I36813	Setup		
+I36835	Setup		
+I36840	Setup		
+I36863	Setup		
+I36868	Setup		
+I36899	Setup		
+I36904	Setup		
+I36922	Setup		
+I36927	Setup		
+I36974	Setup		
+I36979	Setup		
+I37003	Setup		
+I37008	Setup		
+I37032	Setup		
+I37037	Setup		
+I37062	Setup		
+I37067	Setup		
+I37092	Setup		
+I37097	Setup		
+I37121	Setup		
+I37126	Setup		
+I37149	Setup		
+I37154	Setup		
+I37177	Setup		
+I37182	Setup		
+I37206	Setup		
+I37211	Setup		
+I37235	Setup		
+I37240	Setup		
+I37265	Setup		
+I37270	Setup		
+I37295	Setup		
+I37300	Setup		
+I37324	Setup		
+I37329	Setup		
+I37351	Setup		
+I37356	Setup		
+I37379	Setup		
+I37384	Setup		
+I37400	Setup		
+I37405	Setup		
+I37421	Setup		
+I37426	Setup		
+I37442	Setup		
+I37447	Setup		
+I37463	Setup		
+I37468	Setup		
+I37484	Setup		
+I37489	Setup		
+I37505	Setup		
+I37510	Setup		
+I37526	Setup		
+I37531	Setup		
+I37547	Setup		
+I37552	Setup		
+I37572	Setup		
+I37577	Setup		
+I37593	Setup		
+I37598	Setup		
+I37614	Setup		
+I37619	Setup		
+I37641	Setup		
+I37646	Setup		
+I37672	Setup		
+I37677	Setup		
+I37714	Setup		
+I37719	Setup		
+I37749	Setup		
+I37754	Setup		
+I37784	Setup		
+I37789	Setup		
+I37823	Setup		
+I37847	Setup		
+I37875	Setup		
+I37908	Setup		
+I37933	Setup		
+I37978	Setup		
+I38013	Setup		
+I38037	Setup		
+I38062	Setup		
+I38085	Setup		
+I38111	Setup		
+I38117	Setup		
+I38134	Setup		
+I38151	Setup		
+I38177	Setup		
+I38199	toMapNONE		
+I38213	Setup		
+I38245	Setup		
+I38265	Setup		
+I38293	Setup		
+I38313	Setup		
+I38329	Setup		
+I38346	Setup		
+I38369	Setup		
+I38402	Setup		
+I38434	Setup		
+I38466	Setup		
+I38496	Setup		
+I38523	Setup		
+I38549	Setup		
+I38578	Setup		
+I38599	Setup		
+I38618	Setup		
+I38658	Setup		
+I38696	Setup		
+I38721	Setup		
+I38771	Setup		
+I38794	Setup		
+I38817	Setup		
+I44444	CharName_IndexToNickName		
+I44445	CharName_IndexToNickName		
+I44446	CharName_IndexToNickName		
+I44447	CharName_IndexToNickName		
+I44448	CharName_IndexToNickName		
+I44449	CharName_IndexToNickName		
+I44450	CharName_IndexToNickName		
+I44451	CharName_IndexToNickName		
+I44452	CharName_IndexToNickName		
+I44453	CharName_IndexToNickName		
+I44454	CharName_IndexToNickName		
+I44455	CharName_IndexToNickName		
+I44456	CharName_IndexToNickName		
+I44457	CharName_IndexToNickName		
+I44458	CharName_IndexToNickName		
+I44459	CharName_IndexToNickName		
+I44460	CharName_IndexToNickName		
+I44461	CharName_IndexToNickName		
+I44462	CharName_IndexToNickName		
+I44463	CharName_IndexToNickName		
+I44464	CharName_IndexToNickName		
+I44465	CharName_IndexToNickName		
+I44466	CharName_IndexToNickName		
+I44467	CharName_IndexToNickName		
+I44468	CharName_IndexToNickName		
+I44469	CharName_IndexToNickName		
+I44470	CharName_IndexToNickName		
+I44471	CharName_IndexToNickName		
+I44472	CharName_IndexToNickName		
+I44473	CharName_IndexToNickName		
+I44474	CharName_IndexToNickName		
+I44475	CharName_IndexToNickName		
+I44476	CharName_IndexToNickName		
+I44477	CharName_IndexToNickName		
+I44478	CharName_IndexToNickName		
+I44479	CharName_IndexToNickName		
+I44480	CharName_IndexToNickName		
+I44481	CharName_IndexToNickName		
+I44482	CharName_IndexToNickName		
+I44483	CharName_IndexToNickName		
+I44484	CharName_IndexToNickName		
+I44485	CharName_IndexToNickName		
+I44486	CharName_IndexToNickName		
+I44487	CharName_IndexToNickName		
+I44488	CharName_IndexToNickName		
+I44489	CharName_IndexToNickName		
+I44490	CharName_IndexToNickName		
+I44491	CharName_IndexToNickName		
+I44492	CharName_IndexToNickName		
+I44493	CharName_IndexToNickName		
+I44494	CharName_IndexToNickName		
+I44495	CharName_IndexToNickName		
+I44496	CharName_IndexToNickName		
+I44497	CharName_IndexToNickName		
+I44498	CharName_IndexToNickName		
+I44499	CharName_IndexToNickName		
+I44500	CharName_IndexToNickName		
+I44501	CharName_IndexToNickName		
+I44502	CharName_IndexToNickName		
+I44503	CharName_IndexToNickName		
+I44504	CharName_IndexToNickName		
+I44505	CharName_IndexToNickName		
+I44506	CharName_IndexToNickName		
+I44507	CharName_IndexToNickName		
+I44508	CharName_IndexToNickName		
+I44509	CharName_IndexToNickName		
+I44510	CharName_IndexToNickName		
+I44511	CharName_IndexToNickName		
+I44512	CharName_IndexToNickName		
+I44513	CharName_IndexToNickName		
+I44514	CharName_IndexToNickName		
+I44515	CharName_IndexToNickName		
+I44516	CharName_IndexToNickName		
+I44517	CharName_IndexToNickName		
+I44518	CharName_IndexToNickName		
+I44519	CharName_IndexToNickName		
+I44521	CharName_IndexToNickName		
+I44522	CharName_IndexToNickName		
+I44523	CharName_IndexToNickName		
+I44524	CharName_IndexToNickName		
+I44525	CharName_IndexToNickName		
+I44526	CharName_IndexToNickName		
+I44527	CharName_IndexToNickName		
+I44528	CharName_IndexToNickName		
+I44529	CharName_IndexToNickName		
+I44530	CharName_IndexToNickName		
+I44531	CharName_IndexToNickName		
+I44532	CharName_IndexToNickName		
+I44533	CharName_IndexToNickName		
+I44534	CharName_IndexToNickName		
+I44535	CharName_IndexToNickName		
+I44536	CharName_IndexToNickName		
+I44537	CharName_IndexToNickName		
+I44538	CharName_IndexToNickName		
+I44539	CharName_IndexToNickName		
+I44540	CharName_IndexToNickName		
+I44541	CharName_IndexToNickName		
+I44542	CharName_IndexToNickName		
+I44543	CharName_IndexToNickName		
+I44544	CharName_IndexToNickName		
+I45215	DebugMenuBase		
+I45465	HEAL		
+I45517	ITEM_GET_FIRST	%NAME%	
+I45519	ITEM_GET_FIRST	シャナ	
+I45522	ITEM_NORMAL		
+I45523	ITEM_NORMAL		
+I45524	ITEM_NORMAL		
+I45525	ITEM_NORMAL		
+I45526	ITEM_NORMAL		
+I45527	ITEM_NORMAL		
+I45528	ITEM_NORMAL		
+I45529	ITEM_NORMAL		
+I45530	ITEM_NORMAL		
+I45531	ITEM_NORMAL		
+I45532	ITEM_NORMAL		
+I45533	ITEM_NORMAL		
+I45534	ITEM_NORMAL		
+I45535	ITEM_NORMAL		
+I45536	ITEM_NORMAL		
+I45537	ITEM_NORMAL		
+I45538	ITEM_NORMAL		
+I45539	ITEM_NORMAL		
+I45540	ITEM_NORMAL		
+I45541	ITEM_NORMAL		
+I45548	ITEM_ABILITY		
+I45549	ITEM_ABILITY		
+I45550	ITEM_ABILITY		
+I45551	ITEM_ABILITY		
+I45552	ITEM_ABILITY		
+I45553	ITEM_ABILITY		
+I45554	ITEM_ABILITY		
+I45555	ITEM_ABILITY		
+I45556	ITEM_ABILITY		
+I45557	ITEM_ABILITY		
+I45558	ITEM_ABILITY		
+I45559	ITEM_ABILITY		
+I45563	ITEM_UNIT		
+I45564	ITEM_UNIT		
+I45565	ITEM_UNIT		
+I45566	ITEM_UNIT		
+I45567	ITEM_UNIT		
+I45568	ITEM_UNIT		
+I45569	ITEM_UNIT		
+I45570	ITEM_UNIT		
+I45571	ITEM_UNIT		
+I45572	ITEM_UNIT		
+I45573	ITEM_UNIT		
+I45574	ITEM_UNIT		
+I45575	ITEM_UNIT		
+I45576	ITEM_UNIT		
+I45577	ITEM_UNIT		
+I45578	ITEM_UNIT		
+I45581	ITEM_CORE		
+I45582	ITEM_CORE		
+I45583	ITEM_CORE		
+I45584	ITEM_CORE		
+I45585	ITEM_CORE		
+I45586	ITEM_CORE		
+I45587	ITEM_CORE		
+I45588	ITEM_CORE		
+I45589	ITEM_CORE		
+I45590	ITEM_CORE		
+I45591	ITEM_CORE		
+I45592	ITEM_CORE		
+I45593	ITEM_CORE		
+I45594	ITEM_CORE		
+I45595	ITEM_CORE		
+I45602	PT_TALK_ALL	シャナ	sinken
+I45603	PT_TALK_ALL	アラストール	
+I45605	PT_TALK_ALL	イリヤ	kintyo
+I45607	PT_TALK_ALL	キノ	muhyoujou
+I45609	PT_TALK_ALL	大河	musi
+I45611	PT_TALK_ALL	操緒	emi
+I45612	PT_TALK_ALL	インデックス	emi
+I45613	PT_TALK_ALL	春香	emi
+I45615	PT_TALK_ALL	ドクロ	ti
+I45616	PT_TALK_ALL	シャナ	sinken
+I45617	PT_TALK_ALL	シャナ	sinken
+I45618	PT_TALK_ALL	シャナ	sinken
+I45619	PT_TALK_ALL	シャナ	sinken
+I45620	PT_TALK_ALL	アラストール	
+I45621	PT_TALK_ALL	アラストール	
+I45622	PT_TALK_ALL	アラストール	
+I45623	PT_TALK_ALL	イリヤ	kintyo
+I45624	PT_TALK_ALL	イリヤ	kintyo
+I45625	PT_TALK_ALL	イリヤ	kintyo
+I45626	PT_TALK_ALL	イリヤ	kintyo
+I45627	PT_TALK_ALL	キノ	muhyoujou
+I45628	PT_TALK_ALL	キノ	muhyoujou
+I45629	PT_TALK_ALL	キノ	muhyoujou
+I45630	PT_TALK_ALL	キノ	muhyoujou
+I45631	PT_TALK_ALL	インデックス	emi
+I45632	PT_TALK_ALL	インデックス	emi
+I45633	PT_TALK_ALL	インデックス	emi
+I45634	PT_TALK_ALL	インデックス	emi
+I45635	PT_TALK_ALL	春香	emi
+I45636	PT_TALK_ALL	春香	emi
+I45637	PT_TALK_ALL	春香	emi
+I45638	PT_TALK_ALL	春香	emi
+I45640	PT_TALK_ALL	ドクロ	warai
+I45641	PT_TALK_ALL	ドクロ	warai
+I45642	PT_TALK_ALL	ドクロ	warai
+I45643	PT_TALK_ALL	ドクロ	warai
+I45644	PT_TALK_ALL	大河	musi
+I45645	PT_TALK_ALL	大河	musi
+I45646	PT_TALK_ALL	大河	musi
+I45647	PT_TALK_ALL	大河	musi
+I45648	PT_TALK_ALL	操緒	emi
+I45649	PT_TALK_ALL	操緒	emi
+I45650	PT_TALK_ALL	操緒	emi
+I45651	PT_TALK_ALL	操緒	emi
+I45652	PT_TALK_ALL	シャナ	sinken
+I45653	PT_TALK_ALL	%NAME%	emi
+I45654	PT_TALK_ALL	シャナ	sinken
+I45655	PT_TALK_ALL	アラストール	
+I45656	PT_TALK_ALL	%NAME%	emi
+I45657	PT_TALK_ALL	アラストール	
+I45659	PT_TALK_ALL	%NAME%/イリヤ	komari
+I45660	PT_TALK_ALL	イリヤ	kintyo
+I45661	PT_TALK_ALL	%NAME%	emi
+I45662	PT_TALK_ALL	イリヤ	kintyo
+I45663	PT_TALK_ALL	ドクロ	warai
+I45664	PT_TALK_ALL	%NAME%	emi
+I45665	PT_TALK_ALL	ドクロ	warai
+I45667	PT_TALK_ALL	%NAME%	tukkomi
+I45668	PT_TALK_ALL	インデックス	emi
+I45669	PT_TALK_ALL	インデックス	warai
+I45670	PT_TALK_ALL	%NAME%	komari
+I45671	PT_TALK_ALL	春香	emi
+I45672	PT_TALK_ALL	%NAME%	emi
+I45673	PT_TALK_ALL	春香	warai
+I45674	PT_TALK_ALL	キノ	muhyoujou
+I45675	PT_TALK_ALL	%NAME%	emi
+I45676	PT_TALK_ALL	キノ	muhyoujou
+I45677	PT_TALK_ALL	大河	musi
+I45679	PT_TALK_ALL	大河	ikari
+I45680	PT_TALK_ALL	%NAME%	komari
+I45681	PT_TALK_ALL	操緒	emi
+I45682	PT_TALK_ALL	%NAME%	tukkomi
+I45683	PT_TALK_ALL	操緒	emi
+I45684	PT_TALK_ALL	シャナ	sinken
+I45685	PT_TALK_ALL	%NAME%	emi
+I45686	PT_TALK_ALL	シャナ	sinken
+I45687	PT_TALK_ALL	%NAME%	komari
+I45688	PT_TALK_ALL	ドクロ	emi
+I45689	PT_TALK_ALL	%NAME%	komari
+I45690	PT_TALK_ALL	ドクロ	ti
+I45692	PT_TALK_ALL	%NAME%	odoroki
+I45693	PT_TALK_ALL		
+I45694	PT_TALK_ALL	イリヤ	kintyo
+I45695	PT_TALK_ALL	%NAME%	odoroki
+I45696	PT_TALK_ALL	%NAME%	komari
+I45697	PT_TALK_ALL	春香	emi
+I45698	PT_TALK_ALL	%NAME%	emi
+I45699	PT_TALK_ALL	春香	warai
+I45700	PT_TALK_ALL	%NAME%	komari
+I45701	PT_TALK_ALL	インデックス	emi
+I45702	PT_TALK_ALL	%NAME%	komari
+I45703	PT_TALK_ALL	インデックス	emi
+I45704	PT_TALK_ALL	大河	musi
+I45705	PT_TALK_ALL	大河	musi
+I45706	PT_TALK_ALL	%NAME%	tukkomi
+I45707	PT_TALK_ALL	キノ	muhyoujou
+I45708	PT_TALK_ALL	キノ	muhyoujou
+I45709	PT_TALK_ALL	操緒	emi
+I45710	PT_TALK_ALL	操緒	emi
+I45711	PT_TALK_ALL	%NAME%	tukkomi
+I45712	PT_TALK_ALL	アラストール	
+I45713	PT_TALK_ALL	%NAME%	emi
+I45714	PT_TALK_ALL	アラストール	
+I45723	Emotion		
+I45724	Emotion		
+I45740	mapname17_00b		
+I45757	mapname17_00a		
+I45759	CAMERA_MOVE_DOWN		
+I45761	WAIT_ALL		
+I45762	mapname0		
+I45763	mapname0	%NAME%	emi
+I45783	mapname0	シャナ	emi
+I45784	CHAPTER_TITLE_SELECT_ADV	%NAME%	
+I45786	CHAPTER_TITLE_SELECT_ADV	シャナ	
+I45787	CHAPTER_TITLE_SELECT_ADV	シャナ	
+I46074	GameData		
+I46075	GameData		
+I46108	gameDataInit		
+I46109	gameDataInit		
+I46110	gameDataInit		
+I46111	gameDataInit		
+I46112	gameDataInit		
+I46113	gameDataInit		
+I46114	gameDataInit		
+I46115	gameDataInit		
+I46116	gameDataInit		
+I46117	gameDataInit		
+I46118	gameDataInit		
+I46119	gameDataInit		
+I46120	gameDataInit		
+I46121	gameDataInit		
+I46122	gameDataInit		
+I46123	gameDataInit		
+I46124	gameDataInit		
+I46125	gameDataInit		
+I46126	gameDataInit		
+I46127	gameDataInit		
+I46128	gameDataInit		
+I46129	gameDataInit		
+I46130	gameDataInit		
+I46131	gameDataInit		
+I46132	gameDataInit		
+I46133	gameDataInit		
+I46134	gameDataInit		
+I46135	gameDataInit		
+I46136	gameDataInit		
+I46137	gameDataInit		
+I46138	gameDataInit		
+I46139	gameDataInit		
+I46140	gameDataInit		
+I46141	gameDataInit		
+I46142	gameDataInit		
+I46143	gameDataInit		
+I46144	gameDataInit		
+I46145	gameDataInit		
+I46146	gameDataInit		
+I46147	gameDataInit		
+I46148	gameDataInit		
+I46149	gameDataInit		
+I46150	gameDataInit		
+I46151	gameDataInit		
+I46152	gameDataInit		
+I46153	gameDataInit		
+I46154	gameDataInit		
+I46155	gameDataInit		
+I46156	gameDataInit		
+I46157	gameDataInit		
+I46158	gameDataInit		
+I46159	gameDataInit		
+I46160	gameDataInit		
+I46161	gameDataInit		
+I46162	gameDataInit		
+I46163	gameDataInit		
+I46164	gameDataInit		
+I46165	gameDataInit		
+I46166	gameDataInit		
+I46167	gameDataInit		
+I46168	gameDataInit		
+I46169	gameDataInit		
+I46170	gameDataInit		
+I46171	gameDataInit		
+I46172	gameDataInit		
+I46173	gameDataInit		
+I46174	gameDataInit		
+I46175	gameDataInit		
+I46176	gameDataInit		
+I46177	gameDataInit		
+I46178	gameDataInit		
+I46179	gameDataInit		
+I46180	gameDataInit		
+I46181	gameDataInit		
+I46182	gameDataInit		
+I46183	gameDataInit		
+I46184	gameDataInit		
+I46185	gameDataInit		
+I46186	gameDataInit		
+I46187	gameDataInit		
+I46188	gameDataInit		
+I46189	gameDataInit		
+I46190	gameDataInit		
+I46191	gameDataInit		
+I46192	gameDataInit		
+I46193	gameDataInit		
+I46194	gameDataInit		
+I46195	gameDataInit		
+I46196	gameDataInit		
+I46197	gameDataInit		
+I46198	gameDataInit		
+I46199	gameDataInit		
+I46200	gameDataInit		
+I46201	gameDataInit		
+I46202	gameDataInit		
+I46203	gameDataInit		
+I46204	gameDataInit		
+I46205	gameDataInit		
+I46206	gameDataInit		
+I46207	gameDataInit		
+I46208	gameDataInit		
+I46209	gameDataInit		
+I46210	gameDataInit		
+I46211	gameDataInit		
+I46212	gameDataInit		
+I46213	gameDataInit		
+I46214	gameDataInit		
+I46215	gameDataInit		
+I46216	gameDataInit		
+I46217	gameDataInit		
+I46218	gameDataInit		
+I46219	gameDataInit		
+I46220	gameDataInit		
+I46221	gameDataInit		
+I46222	gameDataInit		
+I46223	gameDataInit		
+I46224	gameDataInit		
+I46225	gameDataInit		
+I46226	gameDataInit		
+I46227	gameDataInit		
+I46246	m_GD_NumDoorStatus		

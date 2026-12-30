@@ -1,0 +1,11 @@
+# name	font	size	fill (one colour, or top-bottom)	outlines (#colour:width or shadow #colour@dx/dy, ..; or -)	align	least x-scale	leading	turn (0, 90 = clockwise, 270)
+title	FiraSans-ExtraBold.ttf	15	#ffffff	-	c	0.75	14	0
+button	FiraSans-ExtraBold.ttf	15	#ffffff-#a0a0a0	#222222@1/1	c	0.72	13	0
+pill	FiraSans-ExtraBold.ttf	13	#ffffff	-	c	0.75	12	0
+header	FiraSansCondensed-Bold.ttf	13	#302008	-	c	0.8	12	0
+label	FiraSansCondensed-Bold.ttf	13	#ffffff	-	c	0.8	12	0
+labelleft	FiraSansCondensed-Bold.ttf	13	#ffffff	-	l	0.8	12	0
+small	FiraSansCondensed-Bold.ttf	11	#ffffff	-	c	0.85	11	0
+smallleft	FiraSansCondensed-Bold.ttf	11	#ffffff	-	l	0.85	11	0
+popup	cart	12	#ffffff	-	lt	1	15	0
+tutorial	cart	12	#181000	-	lt	1	15	0

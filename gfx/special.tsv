@@ -1,0 +1,65 @@
+Main_Menu/title.iba	0	83,77,101,15	#000000			
+Main_Menu/title.iba	0	150,138,68,5	#000000			
+Main_Menu/title.iba	0	83,78,101,14	keep	special_logo	DENGEKI GAKUEN RPG	80,78,106,14
+Main_Menu/title.iba	0	0,168,256,22	#000000	special_copyplain	(c)2009-2011 Dengeki Gakuen RPG Project\nASCII MEDIA WORKS Inc.	0,169,256,22
+Main_Menu/title_bg.iba	0	83,95,100,14	cols			
+Main_Menu/title_bg.iba	0	178,156,45,9	cols			178,156,45,9
+Main_Menu/title_bg.iba	0	155,156,23,9	tile:130,156,23,9			
+Main_Menu/title_bg.iba	0	83,96,100,13	keep	special_logoplain	DENGEKI GAKUEN RPG	81,96,104,13
+Main_Menu/title_bg.iba	0	42,166,175,12	ink:#ffffff+#000000+#909090:1:70	special_copy	(c)2009-2011 Dengeki Gakuen RPG Project	26,166,206,13
+Main_Menu/title_logo.iba	0	82,20,104,11	clear			
+Main_Menu/title_logo.iba	0	83,31,101,5	#080808			
+Main_Menu/title_logo.iba	0	152,83,66,1	tile:140,83,8,1			
+Main_Menu/title_logo.iba	0	152,84,66,2	#080808			
+Main_Menu/title_logo.iba	0	152,86,66,4	clear			
+Main_Menu/title_logo.iba	0	82,21,104,15	keep	special_logoring	DENGEKI GAKUEN RPG	81,21,106,15
+System/no_gamen.iba	0	84,93,97,12	cols			
+System/no_gamen.iba	0	152,146,62,6	tile:140,146,8,6			
+System/no_gamen.iba	0	84,93,97,12	keep	special_logosepia	DENGEKI GAKUEN RPG	80,93,104,12
+System/stafroll_logo.iba	0	83,89,98,12	cols			
+System/stafroll_logo.iba	0	150,142,60,1	tile:140,142,8,1			
+System/stafroll_logo.iba	0	150,143,60,5	#000000			
+System/stafroll_logo.iba	0	83,89,98,12	keep	special_logoplain	DENGEKI GAKUEN RPG	79,89,104,12
+Main_Menu_Sub/mn07_00.iba	0	17,5,74,15	rows	title	Settings	16,4,74,18
+Main_Menu_Sub/mn07_00.iba	0	32,59,40,14	#181000	special_gold	Voice	24,59,55,14
+Main_Menu_Sub/mn07_00.iba	0	38,99,29,13	#181000	special_gold	Text	24,99,55,13
+Main_Menu_Sub/mn07_00.iba	0	32,119,40,13	#181000	special_gold	Difficulty	24,119,55,13
+Main_Menu_Sub/mn07_00.iba	0	28,139,51,13	#181000	special_gold	Controls	24,139,55,13
+Main_Menu_Sub/mn07_00.iba	0	34,163,86,13	#181000	special_gold	Restore Defaults	23,163,104,14
+Main_Menu_Sub/mn07_00.iba	0	156,163,52,13	#181000	special_gold	Done	136,163,96,14
+Main_Menu_Sub/mn07_00.iba	0	92,99,27,13	#181000	special_speed	Slow	84,99,44,13
+Main_Menu_Sub/mn07_00.iba	0	143,99,27,13	#181000	special_speed	Normal	134,99,44,13
+Main_Menu_Sub/mn07_00.iba	0	194,99,27,13	#181000	special_speed	Fast	185,99,44,13
+Main_Menu_Sub/mn07_00.iba	0	90,138,57,14	#181000	special_speed	Default	83,139,72,13
+Main_Menu_Sub/mn07_00.iba	0	171,139,49,13	#181000	special_speed	Custom	160,139,72,13
+Main_Menu_Sub/mn07_00.iba	0	85,119,33,13	#181000	special_dim	Easy	83,119,35,13
+Main_Menu_Sub/mn07_09_1.iba	0	2,2,33,13	flat	special_lit	Easy	1,2,35,13
+Main_Menu_Sub/mn07_00.iba	0	122,119,33,13	#181000	special_dim	Normal	121,119,35,13
+Main_Menu_Sub/mn07_09_2.iba	0	2,2,33,13	flat	special_lit	Normal	1,2,35,13
+Main_Menu_Sub/mn07_00.iba	0	160,119,33,13	#181000	special_dim	Hard	159,119,35,13
+Main_Menu_Sub/mn07_09_3.iba	0	2,2,33,13	flat	special_lit	Hard	1,2,35,13
+Main_Menu_Sub/mn07_00.iba	0	198,119,31,13	#181000	special_dim	Dengeki	197,119,35,13
+Main_Menu_Sub/mn07_09_4.iba	0	2,2,33,13	flat	special_lit	Dengeki	1,2,35,13
+btl_help/sou_ef04.bpg	0	41,3,12,74	#c6a500			41,3,12,74
+btl_help/sou_ef04.bpg	0	42,3,11,74	#dece73	special_card	Baby Magnum	43,4,11,72
+Main_Zukan_card1/sou_ef04.iba	0	41,3,12,74	#c6a500			41,3,12,74
+Main_Zukan_card1/sou_ef04.iba	0	42,3,11,74	#dece73	special_card	Baby Magnum	43,4,11,72
+btl_help/sou_ef27.bpg	0	41,3,12,74	#c6a500			41,3,12,74
+btl_help/sou_ef27.bpg	0	42,3,11,74	#dece73	special_card	Silver Crow	43,4,11,72
+Main_Zukan_card1/sou_ef27.iba	0	41,3,12,74	#c6a500			41,3,12,74
+Main_Zukan_card1/sou_ef27.iba	0	42,3,11,74	#dece73	special_card	Silver Crow	43,4,11,72
+btl_help/sou_ef28.bpg	0	41,3,12,74	#c6a500			41,3,12,74
+btl_help/sou_ef28.bpg	0	42,3,11,74	#dece73	special_card	Cross Shield	43,4,11,72
+Main_Zukan_card1/sou_ef28.iba	0	41,3,12,74	#c6a500			41,3,12,74
+Main_Zukan_card1/sou_ef28.iba	0	42,3,11,74	#dece73	special_card	Cross Shield	43,4,11,72
+Main_System/mn09_01base2.iba	0	32,153,32,15	flat	special_money	Money	33,153,40,15
+Main_System/mn09_01base2.iba	0	114,153,13,15	flat	special_money	yen	113,153,20,15
+Main_System/mn09_01base2.iba	0	152,153,34,15	flat	special_money	Coins	153,153,40,15
+Main_System/mn09_01base2.iba	0	227,153,17,15	flat			227,153,17,15
+Main_System/mn09_01base2.iba	0	80,169,40,15	flat	special_money	Play Time	80,169,60,15
+Main_Zukan/mn24_02_1.iba	0	32,7,66,12	#bdb5ad	special_scene	Scene Replay	33,6,120,13
+Main_Zukan/mn24_02_1.iba	0	52,70,64,15	#bdb5ad	special_scene	Scene Number	46,71,78,13
+Main_Zukan/mn24_02_1.iba	0	79,155,28,12	#bdb5ad	special_sceneb	Play	72,155,42,13
+Main_Zukan/mn24_02_1.iba	0	168,155,32,12	#bdb5ad	special_sceneb	Back	163,155,44,13
+Main_Zukan/mn24_02_2.iba	0	15,3,21,11	flat	special_sceneb	Total	10,2,38,13
+System/mn31_00.iba	0	16,14,148,15	flat	special_msg	Choose your opponent	16,14,144,15

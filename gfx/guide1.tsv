@@ -1,0 +1,88 @@
+# picture	frames	rect	erase	style	text	box
+Main_Gakuen_Sub/mn28_00.iba	0	30,7,108,18	flat	guide1_title	Tutorial	31,7,108,18
+Main_Gakuen_Sub/mn28_00.iba	0	133,30,34,12	flat	guide1_count	Entries	124,30,50,12
+Main_Gakuen_Sub/mn28_01_1.iba	0	34,9,150,13	flat	guide1_head	1. Attacking	38,8,160,15
+Main_Gakuen_Sub/mn28_01_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_01_1.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Press the A Button to attack.	28,132,216,13
+Main_Gakuen_Sub/mn28_01_2.iba	0	34,9,150,13	flat	guide1_head	1. Attacking	38,8,160,15
+Main_Gakuen_Sub/mn28_01_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_01_2.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Press the A Button with good timing\nto chain consecutive attacks.	28,132,216,28
+Main_Gakuen_Sub/mn28_01_3.iba	0	34,9,150,13	flat	guide1_head	1. Attacking	38,8,160,15
+Main_Gakuen_Sub/mn28_01_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_01_3.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Press down on the D-Pad and the\nA Button together to perform a\nStrong Attack.	28,132,216,43
+Main_Gakuen_Sub/mn28_01_4.iba	0	34,9,150,13	flat	guide1_head	1. Attacking	38,8,160,15
+Main_Gakuen_Sub/mn28_01_4.iba	0	34,102,80,14	flat	guide1_caption	Guard Break	31,101,84,15
+Main_Gakuen_Sub/mn28_01_4.iba	0	150,102,76,14	flat	guide1_caption	Knockback	145,101,84,15
+Main_Gakuen_Sub/mn28_01_4.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_01_4.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Strong Attacks leave you wide open,\nbut they can send enemies flying\nor break their guard.	28,132,216,43
+Main_Gakuen_Sub/mn28_01_5.iba	0	34,9,150,13	flat	guide1_head	1. Attacking	38,8,160,15
+Main_Gakuen_Sub/mn28_01_5.iba	0	150,102,70,14	flat	guide1_caption	Critical Hit	142,101,84,15
+Main_Gakuen_Sub/mn28_01_5.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_01_5.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Among your attacks, there are also\nrare, powerful ones called\ncritical hits.	28,132,216,43
+Main_Gakuen_Sub/mn28_02_1.iba	0	34,9,150,13	flat	guide1_head	2. Guarding	38,8,160,15
+Main_Gakuen_Sub/mn28_02_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_02_1.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Guard with the B Button.\nAs long as you hold the B Button\ndown, you will keep guarding.	28,132,216,43
+Main_Gakuen_Sub/mn28_02_2.iba	0	34,9,150,13	flat	guide1_head	2. Guarding	38,8,160,15
+Main_Gakuen_Sub/mn28_02_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_02_2.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Some enemy attacks can break your\nguard, and others can't be guarded\nagainst at all.	28,132,216,43
+Main_Gakuen_Sub/mn28_03_1.iba	0	34,9,150,13	flat	guide1_head	3. Dashing	38,8,160,15
+Main_Gakuen_Sub/mn28_03_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_03_1.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Press left or right on the D-Pad\ntwice quickly to dash.	28,132,216,28
+Main_Gakuen_Sub/mn28_03_2.iba	0	34,9,150,13	flat	guide1_head	3. Dashing	38,8,160,15
+Main_Gakuen_Sub/mn28_03_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_03_2.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Press the A Button while dashing\nto perform a dash attack.	28,132,216,28
+Main_Gakuen_Sub/mn28_03_3.iba	0	34,9,150,13	flat	guide1_head	3. Dashing	38,8,160,15
+Main_Gakuen_Sub/mn28_03_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_03_3.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	A dash can slip past an enemy and\ncarry you around behind them.	28,132,216,28
+Main_Gakuen_Sub/mn28_04_1.iba	0	34,9,150,13	flat	guide1_head	4. Jumping	38,8,160,15
+Main_Gakuen_Sub/mn28_04_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_04_1.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Press up on the D-Pad to jump.\nPress the A Button in mid-jump\nto perform a jump attack.	28,132,216,43
+Main_Gakuen_Sub/mn28_04_2.iba	0	34,9,150,13	flat	guide1_head	4. Jumping	38,8,160,15
+Main_Gakuen_Sub/mn28_04_2.iba	0	32,107,78,14	flat	guide1_caption	Attack airborne foes	20,107,104,14
+Main_Gakuen_Sub/mn28_04_2.iba	0	160,107,48,14	flat	guide1_caption	Attack foes	144,107,82,14
+Main_Gakuen_Sub/mn28_04_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_04_2.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	You can attack foes in the air, or\nfoes on the ground, from above.	28,132,216,28
+Main_Gakuen_Sub/mn28_04_3.iba	0	34,9,150,13	flat	guide1_head	4. Jumping	38,8,160,15
+Main_Gakuen_Sub/mn28_04_3.iba	0	112,42,33,13	flat	guide1_caption	Instantly	111,42,36,13
+Main_Gakuen_Sub/mn28_04_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_04_3.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	As a variation, press the A Button\nthe instant you land to perform\na dash attack.	28,132,216,43
+Main_Gakuen_Sub/mn28_05_1.iba	0	34,9,150,13	flat	guide1_head	5. Special Moves	38,8,160,15
+Main_Gakuen_Sub/mn28_05_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_05_1.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	The Y Button uses Special Moves.\nThey cost EP, but they unleash\npowerful attacks.	28,132,216,43
+Main_Gakuen_Sub/mn28_05_2.iba	0	34,9,150,13	flat	guide1_head	5. Special Moves	38,8,160,15
+Main_Gakuen_Sub/mn28_05_2.iba	0	36,37,23,8	rows	guide1_mini	Special Moves	31,36,34,10
+Main_Gakuen_Sub/mn28_05_2.iba	0	183,47,31,11	flat	guide1_inset	EP Cost	182,47,33,11
+Main_Gakuen_Sub/mn28_05_2.iba	0	43,53,22,5	#181000	guide1_thumbc	Dengeki	40,52,28,7
+Main_Gakuen_Sub/mn28_05_2.iba	0	59,62,10,4	flat	guide1_thumbdark	Move Name	48,61,32,6
+Main_Gakuen_Sub/mn28_05_2.iba	0	102,62,13,4	flat	guide1_thumbdark	EP Cost	101,61,17,6
+Main_Gakuen_Sub/mn28_05_2.iba	0	38,68,42,5	#100800	guide1_thumb	Helm Splitter	38,67,48,7
+Main_Gakuen_Sub/mn28_05_2.iba	0	38,75,42,5	#100800	guide1_thumb	Imagine Break	38,73,48,7
+Main_Gakuen_Sub/mn28_05_2.iba	0	38,81,42,5	#100800	guide1_thumb	Sanpaku Glare	38,80,48,7
+Main_Gakuen_Sub/mn28_05_2.iba	0	32,96,72,8	flat	guide1_thumb	A special move that swings the sword\ndown with brute force.	33,95,88,13
+Main_Gakuen_Sub/mn28_05_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_05_2.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Special Moves level up the more you\nuse them, becoming more powerful.	28,132,216,28
+Main_Gakuen_Sub/mn28_06_1.iba	0	34,9,150,13	flat	guide1_head	6. Switching	38,8,160,15
+Main_Gakuen_Sub/mn28_06_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_06_1.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Press the X Button to switch with\nan ally waiting in reserve.	28,132,216,28
+Main_Gakuen_Sub/mn28_06_2.iba	0	34,9,150,13	flat	guide1_head	6. Switching	38,8,160,15
+Main_Gakuen_Sub/mn28_06_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_06_2.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	While waiting in reserve, HP and EP\nslowly recover on their own.	28,132,216,28
+Main_Gakuen_Sub/mn28_06_3.iba	0	34,9,150,13	flat	guide1_head	6. Switching	38,8,160,15
+Main_Gakuen_Sub/mn28_06_3.iba	0	58,66,20,5	#181000	guide1_thumbc	Index	48,65,40,7
+Main_Gakuen_Sub/mn28_06_3.iba	0	181,67,19,4	#181000	guide1_thumbc	Haruka Nogizaka	160,66,60,6
+Main_Gakuen_Sub/mn28_06_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_06_3.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Switch Helpers with the L Button or\nR Button. Waiting Helpers also\nslowly recover EP on their own.	28,132,216,43
+Main_Gakuen_Sub/mn28_06_4.iba	0	34,9,150,13	flat	guide1_head	6. Switching	38,8,160,15
+Main_Gakuen_Sub/mn28_06_4.iba	0	58,66,20,5	#181000	guide1_thumbc	Index	48,65,40,7
+Main_Gakuen_Sub/mn28_06_4.iba	0	181,67,19,4	#181000	guide1_thumbc	Haruka Nogizaka	160,66,60,6
+Main_Gakuen_Sub/mn28_06_4.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_06_4.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	Switching Helpers also changes the\ndeck on the lower screen, letting\nyou use different kinds of cards.	28,132,216,43
+Main_Gakuen_Sub/mn28_07_1.iba	0	34,9,150,13	flat	guide1_head	7. Chain Attack	38,8,160,15
+Main_Gakuen_Sub/mn28_07_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_07_1.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	A Chain Attack is a technique that\nlinks up to 9 normal attacks while\nyou switch with your allies.	28,132,216,43
+Main_Gakuen_Sub/mn28_07_2.iba	0	34,9,150,13	flat	guide1_head	7. Chain Attack	38,8,160,15
+Main_Gakuen_Sub/mn28_07_2.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_07_2.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	When a Chain Attack succeeds,\n"CHAIN" appears below the\ncombo count.	28,132,216,43
+Main_Gakuen_Sub/mn28_07_3.iba	0	34,9,150,13	flat	guide1_head	7. Chain Attack	38,8,160,15
+Main_Gakuen_Sub/mn28_07_3.iba	0	20,147,220,32	blank:mn28_01_1.iba		
+Main_Gakuen_Sub/mn28_07_3.iba	0	20,131,220,16	ink:#181000:1:70	guide1_body	As the attacks in a Chain Attack\nkeep linking, the damage dealt to\nthe enemy goes up.	28,132,216,43

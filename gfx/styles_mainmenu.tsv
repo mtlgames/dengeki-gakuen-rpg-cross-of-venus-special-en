@@ -1,0 +1,8 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+mainmenu_tab	FiraSansCondensed-Bold.ttf	13	#b89038	-	c	0.8	12	0
+mainmenu_goldleft	FiraSansCondensed-Bold.ttf	13	#e0ac30	-	l	0.8	12	0
+mainmenu_goldsmall	FiraSansCondensed-Bold.ttf	11	#302008	-	c	0.7	11	0
+mainmenu_stat	FiraSansCondensed-Bold.ttf	12	#302008	-	c	0.8	11	0
+mainmenu_fighter	FiraSans-ExtraBold.ttf	13	#ffffff-#e05820	#402808:1.3	c	0.8	12	0
+mainmenu_helper	FiraSans-ExtraBold.ttf	13	#e8f8ff-#3888d0	#402808:1.3	c	0.8	12	0
+mainmenu_playtime	FiraSansExtraCondensed-Bold.ttf	12	#302008	-	c	0.8	11	0

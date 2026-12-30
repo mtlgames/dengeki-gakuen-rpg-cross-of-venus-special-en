@@ -1,0 +1,64 @@
+Main_Menu|Main_Menu_Sub/mn04_01.iba	*	9,3,86,18	blank:Main_Menu/mn10_03on.iba:33:71	button	New Game	15,3,74,18
+Main_Menu|Main_Menu_Sub/mn04_01on.iba	0,2	9,3,86,18	blank:Main_Menu/mn10_03on.iba:33:71	button	New Game	15,3,74,18
+Main_Menu/mn04_base.iba	0	28,4,56,15	flat	pill	New Game	16,3,80,16
+Main_Menu/mn04_base.iba	0	28,36,56,15	flat	pill	Load	16,35,80,16
+Main_Menu/mn04_base.iba	0	28,68,56,15	flat	pill	Settings	16,67,80,16
+Main_Menu_Sub/mn04_base.iba	0	100,62,58,14	flat	pill	New Game	89,61,80,16
+Main_Menu_Sub/mn04_base.iba	0	100,94,58,14	flat	pill	Load	89,93,80,16
+Main_Menu_Sub/mn04_base.iba	0	100,126,58,14	flat	pill	Settings	89,125,80,16
+Main_Menu/mn05_00l.iba	0	28,4,52,18	rows	title	Load	16,4,74,18
+Main_Menu/mn05_00l.iba	0	201,9,32,15	flat	pill	Delete	201,9,34,15
+Main_Menu/mn05_00l.iba	0	43,32,28,14	#dead31	header	Name	43,31,27,15
+Main_Menu/mn05_00l.iba	0	63,65,39,14	#dead31	mainmenu_playtime	Play Time	62,64,40,16
+Main_Menu/mn05_00l.iba	0	43,86,28,14	#dead31	header	Name	43,85,27,15
+Main_Menu/mn05_00l.iba	0	63,119,39,14	#dead31	mainmenu_playtime	Play Time	62,118,40,16
+Main_Menu/mn05_00l.iba	0	43,140,28,14	#dead31	header	Name	43,139,27,15
+Main_Menu/mn05_00l.iba	0	63,173,39,14	#dead31	mainmenu_playtime	Play Time	62,172,40,16
+Main_Menu/mn05_00s.iba	0	28,4,52,18	rows	title	Save	18,4,70,18
+Main_Menu/mn11_01.iba	*	12,2,75,18	rows	button	Consumables	13,2,76,18
+Main_Menu/mn11_02.iba	*	31,2,40,18	rows	button	Key Items	8,2,88,18
+Main_Menu/mn11_01base.iba	0	22,4,62,18	rows	title	Items	16,4,74,18
+Main_Menu/mn11_01base.iba	0	28,42,76,17	#181000	mainmenu_tab	Consumables	18,42,97,17
+Main_Menu/mn11_01base.iba	0	153,42,42,17	#181000	mainmenu_tab	Key Items	126,42,96,17
+Main_Menu/mn11_01base.iba	0	82,65,54,12	#dead31	header	Item Name	60,64,98,14
+Main_Menu/mn11_01base.iba	0	202,65,22,12	#dead31	mainmenu_goldsmall	Owned	201,64,23,14
+Main_Menu/mn11_02base.iba	0	80,3,54,12	#dead31	header	Item Name	58,2,98,14
+Main_Menu/mn30_base.iba	0	14,5,80,15	rows	title	Level Up	14,4,80,18
+Main_Menu/mn30_base.iba	0	115,10,74,13	flat	small	START: Finish	114,9,76,15
+Main_Menu/mn30_base.iba	0	17,82,36,13	#dead31	mainmenu_stat	Attack	18,82,33,13
+Main_Menu/mn30_base.iba	0	17,98,36,13	#dead31	mainmenu_stat	Defense	18,98,33,13
+Main_Menu/mn30_base.iba	0	17,114,36,13	#dead31	mainmenu_stat	Stamina	18,114,33,13
+Main_Menu/mn30_base.iba	0	17,130,36,13	#dead31	mainmenu_stat	Spirit	18,130,33,13
+Main_Menu/mn30_01.iba	0	3,3,50,11	#dead31	mainmenu_goldsmall	Points Earned	3,2,50,13
+Main_Menu/mn13_base.iba	0	36,4,32,18	rows	title	Party	16,4,74,18
+Main_Menu/mn13_base.iba	0	186,9,50,14	flat	pill	Helpers	184,8,52,16
+Main_Menu/mn13_base.iba	0	20,37,68,13	#181000	mainmenu_goldleft	Fighters	22,35,90,15
+Main_Menu/mn13_base2.iba	0	194,9,32,15	flat	pill	Fighters	184,8,52,16
+Main_Menu/mn13_base2.iba	0	20,37,90,13	#181000	mainmenu_goldleft	Helpers	22,35,90,15
+Main_Menu/mn14_base.iba	0	30,4,48,18	rows	title	Special Moves	15,4,78,18
+Main_Menu/mn14_base.iba	0	84,65,24,12	#dead31	header	Move Name	60,64,72,14
+Main_Menu/mn14_base.iba	0	193,65,31,12	#dead31	mainmenu_goldsmall	EP Cost	193,64,31,14
+Main_Menu/mn15_base.iba	0	17,5,74,15	rows	title	Status	16,4,74,18
+Main_Menu/mn15_base.iba	0	156,43,34,17	#dead31	mainmenu_goldsmall	Attribute	156,43,34,17
+Main_Menu/mn15_base.iba	0	17,114,36,13	#dead31	mainmenu_stat	Attack	18,114,33,13
+Main_Menu/mn15_base.iba	0	17,130,36,13	#dead31	mainmenu_stat	Defense	18,130,33,13
+Main_Menu/mn15_base.iba	0	17,146,36,13	#dead31	mainmenu_stat	Stamina	18,146,33,13
+Main_Menu/mn15_base.iba	0	17,162,36,13	#dead31	mainmenu_stat	Spirit	18,162,33,13
+Main_Menu/mn15_base2.iba	0	2,34,35,13	#dead31	header	Spirit	1,33,36,15
+Main_Menu/mn15_base2.iba	0	2,50,35,13	#dead31	header	Forte	1,49,36,15
+Main_System/mn09_01base.iba	0	33,153,31,15	flat	labelleft	Money	33,153,40,15
+Main_System/mn09_01base.iba	0	114,153,13,15	flat	labelleft	yen	113,153,20,15
+Main_System/mn09_01base.iba	0	152,153,34,15	flat	labelleft	Coins	153,153,40,15
+Main_System/mn09_01base.iba	0	227,153,12,15	flat		
+Main_System/mn09_01base.iba	0	80,169,36,15	flat	labelleft	Play Time	80,169,44,15
+Main_System/mn09_02base.iba	0	33,153,31,15	flat	labelleft	Money	33,153,40,15
+Main_System/mn09_02base.iba	0	114,153,13,15	flat	labelleft	yen	113,153,20,15
+Main_System/mn09_02base.iba	0	152,153,34,15	flat	labelleft	Coins	153,153,40,15
+Main_System/mn09_02base.iba	0	227,153,12,15	flat		
+Main_System/mn09_02base.iba	0	80,169,36,15	flat	labelleft	Play Time	80,169,44,15
+Main_System/mn09_02base.iba	0	30,33,70,16	flat	mainmenu_fighter	Fighters	8,32,112,17
+Main_System/mn09_02base.iba	0	143,33,94,16	flat	mainmenu_helper	Helpers	134,32,112,17
+Main_Menu/ev_btn.iba	0	18,1,40,14	#181000	pill	Hide	18,1,38,14
+System/ev_btn.iba	0	16,2,32,12	#181000	small	Hide	16,1,33,14
+System/mn_no.iba	0	10,1,44,14	flat	pill	No
+System/mn_yes.iba	0	10,1,44,14	flat	pill	Yes

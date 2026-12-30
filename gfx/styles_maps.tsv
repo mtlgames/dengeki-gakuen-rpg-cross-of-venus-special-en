@@ -1,0 +1,15 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+maps_floor	FiraSans-ExtraBold.ttf	19	#ffffff	#581c18@1/1	c	0.8	18	0
+maps_guts	FiraSansCondensed-Bold.ttf	11	#c0a8d8	-	c	0.75	11	0
+maps_gutsred	FiraSansCondensed-Bold.ttf	11	#f73129	-	c	0.75	11	0
+maps_fest	FiraSansCondensed-Bold.ttf	11	#100818	-	c	0.75	11	0
+maps_feststall	FiraSansExtraCondensed-Bold.ttf	9	#181020	-	c	0.75	9	0
+maps_form	FiraSansCondensed-Bold.ttf	12	#66666e	-	c	0.8	13	29
+maps_formside	FiraSansCondensed-Bold.ttf	9	#808088	-	c	0.8	9	-53
+maps_formsmall	FiraSansCondensed-Bold.ttf	9	#808088	-	c	0.8	9	-50
+maps_formname	FiraSansCondensed-Bold.ttf	11	#74747c	-	c	0.8	11	31
+maps_board	FiraSansExtraCondensed-Bold.ttf	10	#181020	-	c	0.7	10	90
+maps_boardred	FiraSansExtraCondensed-Bold.ttf	10	#300808	-	c	0.7	10	90
+maps_gate	FiraSansExtraCondensed-Bold.ttf	9	#d0c8b8	-	c	0.75	9	0
+maps_gatered	FiraSansExtraCondensed-Bold.ttf	9	#f87060	-	c	0.75	9	0
+maps_drink	FiraSansExtraCondensed-Bold.ttf	9	#0870b0	-	c	0.75	9	0

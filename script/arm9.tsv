@@ -1,19 +1,19 @@
 id	pack	member	owner	slot	offset	bytes	ref	box	jp	en	kind
-A00001		arm9.bin	name	10	0xd3164	4	0x20d3210	battle-name	操緒		text
-A00002		arm9.bin	name	9	0xd316c	4	0x20d320c	battle-name	春香		text
-A00003		arm9.bin	name	2	0xd3174	4	0x20d31f0	battle-name	キノ		text
-A00004		arm9.bin	name	6	0xd317c	4	0x20d3200	battle-name	美琴		text
-A00005		arm9.bin	name	4	0xd3184	4	0x20d31f8	battle-name	大河		text
-A00006		arm9.bin	name	1	0xd318c	6	0x20d31ec	battle-name	シャナ		text
-A00007		arm9.bin	name	3	0xd3194	6	0x20d31f4	battle-name	イリヤ		text
+A00001		arm9.bin	name	10	0xd3164	4	0x20d3210	battle-name	操緒	Misao	text
+A00002		arm9.bin	name	9	0xd316c	4	0x20d320c	battle-name	春香	Haruka	text
+A00003		arm9.bin	name	2	0xd3174	4	0x20d31f0	battle-name	キノ	Kino	text
+A00004		arm9.bin	name	6	0xd317c	4	0x20d3200	battle-name	美琴	Mikoto	text
+A00005		arm9.bin	name	4	0xd3184	4	0x20d31f8	battle-name	大河	Taiga	text
+A00006		arm9.bin	name	1	0xd318c	6	0x20d31ec	battle-name	シャナ	Shana	text
+A00007		arm9.bin	name	3	0xd3194	6	0x20d31f4	battle-name	イリヤ	Iriya	text
 A00008		arm9.bin	name	0	0xd319c	6	0x20d31e8		%NAME%		data
-A00009		arm9.bin	name	7	0xd31a4	8	0x20d3204	battle-name	学園キノ		text
-A00010		arm9.bin	name	8	0xd31b0	12	0x20d3208	battle-name	インデックス		text
-A00011		arm9.bin	name	5	0xd31c0	12	0x20d31fc	battle-name	ドクロちゃん		text
-A00012		arm9.bin	result	0	0xd325c	22	0x207221c	battle-result	はレベルアップしました		text
-A00013		arm9.bin	result	1	0xd3274	24	0x2072220	battle-result	は新しい技を習得しました		text
-A00014		arm9.bin	result	2	0xd3290	22	0x2072224	battle-result	がレベルアップしました		text
-A00015		arm9.bin	result	3	0xd32a8	24	0x2072228	battle-result	は新しい技を習得しました		text
+A00009		arm9.bin	name	7	0xd31a4	8	0x20d3204	battle-name	学園キノ	Gakuen Kino	text
+A00010		arm9.bin	name	8	0xd31b0	12	0x20d3208	battle-name	インデックス	Index	text
+A00011		arm9.bin	name	5	0xd31c0	12	0x20d31fc	battle-name	ドクロちゃん	Dokuro-chan	text
+A00012		arm9.bin	result	0	0xd325c	22	0x207221c	battle-result	はレベルアップしました	 leveled up!	text
+A00013		arm9.bin	result	1	0xd3274	24	0x2072220	battle-result	は新しい技を習得しました	 learned a new move!	text
+A00014		arm9.bin	result	2	0xd3290	22	0x2072224	battle-result	がレベルアップしました	 leveled up!	text
+A00015		arm9.bin	result	3	0xd32a8	24	0x2072228	battle-result	は新しい技を習得しました	 learned a new move!	text
 A00016		arm9.bin	result	4	0xd32c4	6	0x207222c		%s<br>		data
-A00017		arm9.bin	result	5	0xd32cc	16	0x2072230	battle-result	を手に入れました		text
-A00018		arm9.bin	result	6	0xd32e0	22	0x2072234	battle-result	何も入手しませんでした		text
+A00017		arm9.bin	result	5	0xd32cc	16	0x2072230	battle-result	を手に入れました	obtained!	text
+A00018		arm9.bin	result	6	0xd32e0	22	0x2072234	battle-result	何も入手しませんでした	You found nothing.	text

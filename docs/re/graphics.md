@@ -16,8 +16,9 @@ Special replaced Base's 2D `.iba` maps with 3D `.mtd0` geometry and `.ebp` envir
 
 **1,056 TEX4x4 files**
 - `0x00`: `u32 LE width`, `0x04`: `u32 LE height`, `0x08`: `u32 LE 0x00004444` (TEX4x4 tag), `0x0C`: `u32 LE pal_size`,
-  `0x10`: `u32 LE pal_idx_size` (`w*h/8`), `0x14`: `u32 LE texel_size` (`w*h/4`), followed by `pal + pal_idx + texels`
-  (`24 + pal_size + pal_idx_size + texel_size == file_size`).
+  `0x10`: `u32 LE pal_idx_size` (`w*h/8`), `0x14`: `u32 LE texel_size` (`w*h/4`), followed by `pal + texels + pal_idx`
+  (`24 + pal_size + pal_idx_size + texel_size == file_size`). The data order differs from the header's: with the index
+  before the texels the pictures are noise. `tools/gfx.py` (`Tex4x4`) reads and writes them.
 
 **205 indexed textures** use three little-endian u32 fields for width, height and bits per pixel. The 108 8bpp files have a 1,024-byte palette and one byte per pixel. The 97 4bpp files have a 64-byte palette and two pixels per byte.
 
@@ -122,5 +123,18 @@ Items marked **[SP-NEW]** or **[SP-CHG]** differ from Base (`CX9J`).
   upgraded from Base's 20 fps (`2,140` frames, 107.0 s) to 30 fps. **Verified in Phase 2** (sampled on cold boot before
   title): same promotional anime opening structure, no spoken dialogue.
 - `data/ending.mods` (`995,880` B) and all 18 world-warp FMVs (`data/warp01..15.mods`, `warp17_{bk,ik,ok}.mods`):
-  **100% byte-identical to Base** (`CX9J`). No spoken dialogue; `warp*.mods` contain baked-in Japanese keyword phrases
-  (re-encoding requires a proprietary Mobiclip encoder — non-blocking note in `docs/status.md`, default keep original `.mods`).
+  **100% byte-identical to Base** (`CX9J`). No spoken dialogue; `warp*.mods` contain baked-in Japanese keyword phrases.
+  The build letters all 18 in English (`tools/warp.py`, words in `gfx/video/warp.tsv`) with the project's own encoder
+  (`tools/mobiclip.py`), and caches them by content, so only the first build is slow.
+
+---
+
+## 4. Redraws (Phase 6)
+- `gfx/survey.tsv` is the full list: every picture with Japanese in it, redrawn or `kept` with a reason.
+  `python -X utf8 tools/redraw.py check` fails on a picture with neither, and on a label that doesn't fit.
+- Recipes are `gfx/<group>.tsv`, looks are `gfx/styles_<group>.tsv`. `tools/redraw.py sheet REGEX --out FILE` shows before
+  and after. `tools/gfxdiff.py` says which pictures are the same as the base game's, moved, changed or new.
+- Special's own groups: `special` (logos, settings, cards, Scene Replay, boss select), `casino` (the four card games),
+  `signs` (lettering inside the 3D map textures: gate plates, notices, the chapter 5 wall plates and the chapter 6 floor).
+- Kept as printed, open question for the owner: book covers, Core and Unit card art, and map posters of published art.
+- Not seen yet on the 3D models: the `signs` pictures. Phase 8 looks at them in game.

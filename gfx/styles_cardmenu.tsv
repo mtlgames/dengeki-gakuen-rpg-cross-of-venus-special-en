@@ -1,0 +1,9 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+cardmenu_attr	FiraSans-ExtraBold.ttf	14	#dece73	-	c	0.8	12	0
+cardmenu_teki	FiraSans-ExtraBold.ttf	10	#f7d66b	-	c	0.8	9	0
+cardmenu_btn	FiraSans-ExtraBold.ttf	14	#ffffff	#201000@-1/0	c	0.72	13	0
+cardmenu_tab	FiraSansCondensed-Bold.ttf	13	#b58c31	-	c	0.8	12	0
+cardmenu_col	FiraSansCondensed-Bold.ttf	11	#302008	-	c	0.7	11	0
+cardmenu_name	FiraSansCondensed-Bold.ttf	11	#ffffff	-	c	0.8	11	0
+cardmenu_tut	FiraSans-ExtraBold.ttf	15	#fff0a0-#e7b531	-	c	0.8	13	0
+cardmenu_result	FiraSans-ExtraBold.ttf	13	#fff0b0-#e7b531	-	c	0.75	12	0

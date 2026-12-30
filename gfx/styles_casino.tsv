@@ -1,0 +1,12 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+casino_button	FiraSans-ExtraBold.ttf	13	#ffffff	#801040@1/1	c	0.75	12	0
+casino_pill	FiraSans-ExtraBold.ttf	13	#000000	-	c	0.75	12	0
+casino_felt	FiraSansCondensed-Bold.ttf	12	#d6e7a5	-	c	0.8	12	0
+casino_feltleft	FiraSansCondensed-Bold.ttf	12	#d6e7a5	-	l	0.8	12	0
+casino_feltright	FiraSansCondensed-Bold.ttf	12	#d6e7a5	-	r	0.8	12	0
+casino_name	FiraSansCondensed-Bold.ttf	13.5	#eff78c	#003108:1.5	l	0.8	13	0
+casino_dim	FiraSansCondensed-Bold.ttf	13.5	#737342	#001800:1.5	l	0.8	13	0
+casino_wheel	CrimsonText-Bold.ttf	13.5	#a5e78c	-	c	0.8	12	0
+casino_burst	FiraSans-ExtraBold.ttf	35	#ffffff	#f70000:4.5	c	0.65	34	0
+casino_sad	FiraSans-ExtraBold.ttf	24	#adadad	#312984:3	c	0.75	23	0
+casino_logo	FiraSansCondensed-Bold.ttf	8.5	#38885a	#105120:1	c	0.7	8	0

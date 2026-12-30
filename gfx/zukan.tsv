@@ -1,0 +1,63 @@
+Main_Zukan/mn23_00.iba	0	31,8,92,16	flat	zukan_title	Dengeki Bunko Encyclopedia	32,8,190,16
+Main_Zukan/mn23_00.iba	0	45,29,23,12	flat	zukan_head	Total	40,29,32,13
+Main_Zukan/mn23_00.iba	0	134,29,32,12	flat	zukan_head	Complete	128,29,40,13
+Main_Zukan/mn24_00.iba	0	31,8,122,17	flat	zukan_title	Character Encyclopedia	32,8,190,16
+Main_Zukan/mn24_00.iba	0	45,29,23,12	flat	zukan_head	Total	40,29,32,13
+Main_Zukan/mn24_00.iba	0	134,29,32,12	flat	zukan_head	Complete	128,29,40,13
+Main_Zukan/mn25_01.iba	0	31,8,84,16	flat	zukan_title	Card Encyclopedia	32,8,120,16
+Main_Zukan/mn25_01.iba	0	45,29,23,12	flat	zukan_head	Total	40,29,32,13
+Main_Zukan/mn25_01.iba	0	134,29,32,12	flat	zukan_head	Complete	128,29,40,13
+Main_Zukan/mn27_00.iba	0	31,8,92,16	flat	zukan_title	Event Encyclopedia	32,8,190,16
+Main_Zukan/mn27_00.iba	0	45,29,23,12	flat	zukan_head	Total	40,29,32,13
+Main_Zukan/mn27_00.iba	0	134,29,32,12	flat	zukan_head	Complete	128,29,40,13
+Main_Zukan/mn23_00.iba	0	25,46,18,13	flat	zukan_tab	A
+Main_Zukan/mn23_00_01.iba	0	2,2,16,14	#efe7de	zukan_tabon	A
+Main_Zukan/mn23_00.iba	0	46,46,18,13	flat	zukan_tab	Ka
+Main_Zukan/mn23_00_02.iba	0	2,2,16,14	#efe7de	zukan_tabon	Ka
+Main_Zukan/mn23_00.iba	0	67,46,18,13	flat	zukan_tab	Sa
+Main_Zukan/mn23_00_03.iba	0	2,2,16,14	#efe7de	zukan_tabon	Sa
+Main_Zukan/mn23_00.iba	0	88,46,18,13	flat	zukan_tab	Ta
+Main_Zukan/mn23_00_04.iba	0	2,2,16,14	#efe7de	zukan_tabon	Ta
+Main_Zukan/mn23_00.iba	0	109,46,18,13	flat	zukan_tab	Na
+Main_Zukan/mn23_00_05.iba	0	2,2,16,14	#efe7de	zukan_tabon	Na
+Main_Zukan/mn23_00.iba	0	130,46,18,13	flat	zukan_tab	Ha
+Main_Zukan/mn23_00_06.iba	0	2,2,16,14	#efe7de	zukan_tabon	Ha
+Main_Zukan/mn23_00.iba	0	151,46,18,13	flat	zukan_tab	Ma
+Main_Zukan/mn23_00_07.iba	0	2,2,16,14	#efe7de	zukan_tabon	Ma
+Main_Zukan/mn23_00.iba	0	172,46,18,13	flat	zukan_tab	Ya
+Main_Zukan/mn23_00_08.iba	0	2,2,16,14	#efe7de	zukan_tabon	Ya
+Main_Zukan/mn23_00.iba	0	193,46,18,13	flat	zukan_tab	Ra
+Main_Zukan/mn23_00_09.iba	0	2,2,16,14	#efe7de	zukan_tabon	Ra
+Main_Zukan/mn23_00.iba	0	214,46,18,13	flat	zukan_tab	Wa
+Main_Zukan/mn23_00_10.iba	0	2,2,16,14	#efe7de	zukan_tabon	Wa
+Main_Zukan/mn25_01.iba	0	30,46,43,13	flat	zukan_tab	All
+Main_Zukan/mn25_01.iba	0	80,46,31,13	flat	zukan_tab	F
+Main_Zukan/mn25_01.iba	0	117,46,31,13	flat	zukan_tab	L
+Main_Zukan/mn25_01.iba	0	154,46,31,13	flat	zukan_tab	M
+Main_Zukan/mn25_01.iba	0	191,46,31,13	flat	zukan_tab	N
+Main_Zukan/mn25_01_01.iba	0	3,3,42,13	flat	zukan_tabon	All
+Main_Zukan/mn25_01_02.iba	0	3,3,30,13	flat	zukan_tabon	F
+Main_Zukan/mn25_01_03.iba	0	3,3,30,13	flat	zukan_tabon	L
+Main_Zukan/mn25_01_04.iba	0	3,3,30,13	flat	zukan_tabon	M
+Main_Zukan/mn25_01_05.iba	0	3,3,30,13	flat	zukan_tabon	N
+Main_Zukan/mn25_01_06.iba	0	6,5,20,15	flat	zukan_tabbig	T
+Main_Zukan/mn25_01_07.iba	0	6,5,20,15	flat	zukan_tabbig	M
+Main_Zukan/mn25_02.iba	0	9,36,54,15	flat	zukan_tab	Core	5,36,62,15
+Main_Zukan/mn25_02.iba	0	75,36,54,15	flat	zukan_tab	Unit	71,36,62,15
+Main_Zukan/mn25_02.iba	0	139,36,56,15	flat	zukan_tab	Ability	137,36,62,15
+Main_Zukan/mn25_02_01.iba	0	4,2,58,13	flat	zukan_tabon	Core
+Main_Zukan/mn25_02_02.iba	0	4,2,58,13	flat	zukan_tabon	Unit
+Main_Zukan/mn25_02_03.iba	0	4,2,58,13	flat	zukan_tabon	Ability
+Main_Zukan/mn25_01.iba	0	176,10,36,13	flat	zukan_head	By Type	167,10,54,13
+Main_Zukan/mn25_02.iba	0	153,2,34,12	flat	zukan_narrow	By Attribute	152,2,46,12
+Main_Zukan/mn23_01.iba	0	33,7,43,12	#b5ada5	zukan_bar	Title	34,7,160,12
+Main_Zukan/mn23_01.iba	0	33,56,23,12	#b5ada5	zukan_bar	Author	34,56,100,12
+Main_Zukan/mn23_01.iba	0	33,112,43,12	#b5ada5	zukan_bar	Illustrator	34,112,100,12
+Main_Zukan/mn23_02.iba	0	33,7,43,12	#bdb5ad	zukan_bar	Synopsis	34,7,160,12
+Main_Zukan/mn24_01.iba	0	33,7,43,12	#bdb5ad	zukan_bar	Character Name	34,7,160,12
+Main_Zukan/mn24_01.iba	0	33,38,43,11	#bdb5ad	zukan_bar	Appears In	34,38,160,12
+Main_Zukan/mn24_01.iba	0	33,72,52,12	#bdb5ad	zukan_bar	Profile	34,72,100,12
+Main_Zukan/mn25_03.iba	0	33,115,63,12	#bdb5ad	zukan_bar	Card Description	34,115,160,12
+Main_Zukan/mn24_00_01.iba	0	0,0,104,16	#efe7de	zukan_logo	Character Encyclopedia
+Main_Zukan/mn25_01_00.iba	0	0,0,104,16	#efe7de	zukan_logo	Card Encyclopedia
+Main_Zukan/mn27_01.iba	0	0,0,104,16	#efe7de	zukan_logo	Event Encyclopedia

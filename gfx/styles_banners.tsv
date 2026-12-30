@@ -1,0 +1,10 @@
+# name	font	size	fill	outlines	align	least x-scale	leading	turn
+banners_title	FiraSans-ExtraBold.ttf	13	#ffffff	-	c	0.85	13	0
+banners_titleright	FiraSans-ExtraBold.ttf	13	#ffffff	-	r	0.85	13	0
+banners_logo	FiraSansCondensed-Bold.ttf	10	#f4ecd0	#2a2618:1.3	c	0.8	10	0
+banners_black	FiraSans-ExtraBold.ttf	11	#101010	#ffffff:1	c	0.8	11	0
+banners_sepia	FiraSans-ExtraBold.ttf	11	#453c22	#d8d0b0:1	c	0.8	11	0
+banners_copy	FiraSansCondensed-Bold.ttf	11	#ffffff	#000000:1.5	c	0.8	11	0
+banners_copyplain	FiraSansCondensed-Bold.ttf	11	#ffffff	-	c	0.8	10	0
+banners_yokoku	FiraSans-ExtraBold.ttf	18	#a56342-#f7b52a	#ffffff:2.5	c	0.75	18	0
+banners_trial	FiraSans-ExtraBold.ttf	14	#ffffff	-	c	0.8	13	0
