@@ -124,8 +124,10 @@ English text (except keeping ARM9's `'%s<br>'` format string unchanged).
 - **Special version difference (**verified**):** Special **removed** the Short Stories button (`mn21_01_05{,on}.iba`), all
   7 short-story book spines (`mn22_bt00..07*`), and the entire sideways reader UI (`mn26_00_00..mn26_sousa2.iba`) from
   `Main_Gakuen.pack` and `Main_Gakuen_Sub.pack`, leaving `bunsyou1..7.bin`, `page_l/r.ebp`, `mn26_csr.iba`, and the
-  `Gakuen_Tanpen` script classes behind as orphaned data. Confirm in Phase 2/4 whether `Gakuen_Tanpen` is unreachable in
-  normal gameplay before spending translation/engine effort on `bunsyou1..7.bin`.
+  `Gakuen_Tanpen` script classes behind as orphaned data. **Confirmed in Phase 2** via full-ROM `.ifb` xref and
+  `Gakuen_Tosyo` bytecode inspection: no `scene_Call`/`scene_Jump` in any pack enters `Gakuen_TanpenSelect` or
+  `Gakuen_Tanpen` (only a leftover `scene_GetOldSystem() == "Gakuen_TanpenSelect"` check remains in `Gakuen_Tosyo::main`),
+  so `bunsyou1..7.bin` is unreachable in normal gameplay.
 
 ### C. Name Entry System (**verified**)
 - **Assets:** `data/moji.ebp` (xref `0x02085714`) and identical `Main_Menu.pack::moji.ebp`, `Main_Menu.pack::moji2.ebp`,

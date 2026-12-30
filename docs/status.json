@@ -17,8 +17,8 @@
     {
       "phase": 2,
       "name": "Debug tool",
-      "check": "python -X utf8 \"$SKILL/scripts/scene_states.py\" regen tools/debug/scenes.tsv <args>",
-      "passes": false
+      "check": "python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom rom/dengeki_sp.nds --warp tools/debug/warp.lua --out work/states --jobs 4 --sav-cases \"work/saves/*.dsv\" --sav-route \"900 -;6 start;120 -;6 a;120 -;6 down;30 -;6 a;140 -;6 a;60 -;6 left;30 -;6 a;180 -;6 a;220 -\" --sav-flag 0x0005=0x01",
+      "passes": true
     },
     {
       "phase": 3,

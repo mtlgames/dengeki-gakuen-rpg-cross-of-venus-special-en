@@ -1,0 +1,82 @@
+# Dengeki Gakuen RPG: Cross of Venus Special (TPGJ) scene list for scene_states.py regen
+# Format: scene<TAB>flag_addr=flag_val[<TAB>frames]
+# Virtual flag_addr values checked by tools/debug/warp.lua against live GameData (0x02124e30):
+#   0x0001 = GameData.scene_GetCurrentSystem() 16-bit string hash
+#   0x0002 = active system is Talk or Walk AND GameData.m_GD_chapterID == val
+#   0x0003 = active system is Walk AND GameData.m_GD_mapID == val
+#   0x0004 = Battle.pack active (GetRandomBattle interned)
+#   0x0005 = active system is Walk (used with --sav-flag for save verification)
+#   0x0007 = live script class object with class-name 16-bit hash == val
+#   0x0008 = active system is Walk AND GameData.m_GD_areaID == val
+
+# === Title, config, save/load, flow screens ===
+title	0x0001=0x03F6	240
+title_menu	0x0001=0x0402	320
+name_entry	0x0007=0x0375	420
+load_screen	0x0001=0x0503	440
+env_config	0x0001=0x05FB	440
+key_config	0x0007=0x0573	600
+gameover	0x0001=0x050A	240
+to_be_continue	0x0001=0x06A3	240
+levelup	0x0001=0x04D1	240
+ending	0x0001=0x0449	600
+debug_menu	0x0001=0x037C	260
+
+# === Pause menu & submenus ===
+pause_menu	0x0001=0x031D	820
+menu_item	0x0001=0x0383	900
+menu_formation	0x0001=0x06AC	940
+menu_waza	0x0001=0x0387	960
+menu_status	0x0001=0x0478	980
+menu_option	0x0001=0x046D	280
+save_screen	0x0001=0x0503	1040
+card_menu	0x0001=0x030F	1040
+
+# === School hub: Library, Bookshelf, Tutorials, Shops, Casino, Minigames (1..4), Boss Rush ===
+library	0x0001=0x04D8	600
+bookshelf	0x0001=0x04B9	760
+tutorials	0x0001=0x060E	960
+shop_item	0x0001=0x068E	600
+shop_card	0x0001=0x0679	600
+casino	0x0001=0x04CD	600
+minigame_1	0x0001=0x03F7	600
+minigame_2	0x0001=0x03F8	600
+minigame_3	0x0001=0x03F9	600
+minigame_4	0x0001=0x03FA	360
+boss_rush	0x0008=0x0005	520
+
+# === Encyclopedia (Zukan, all unlocked + entry opened; zukan_char includes Scene Replay) ===
+zukan_book	0x0001=0x03F3	1120
+zukan_char	0x0001=0x05F5	1020
+zukan_card	0x0001=0x03E2	1040
+zukan_event	0x0001=0x046A	1060
+
+# === Battles ===
+battle_select	0x0007=0x06CA	460
+battle_normal	0x0004=0x0001	760
+battle_boss	0x0004=0x0001	820
+
+# === Maps ===
+map_school	0x0003=0x0000	660
+map_ch01	0x0003=0x0001	660
+
+# === All 16 Main Chapters + 3 S-Chapters ===
+ch01	0x0002=0x0001	720
+ch02	0x0002=0x0002	720
+ch03	0x0002=0x0003	720
+ch04	0x0002=0x0004	720
+ch05	0x0002=0x0005	720
+ch06	0x0002=0x0006	720
+ch07	0x0002=0x0007	720
+ch08	0x0002=0x0008	720
+ch09	0x0002=0x0009	720
+ch10	0x0002=0x000A	720
+ch11	0x0002=0x000B	720
+ch12	0x0002=0x000C	720
+ch13	0x0002=0x000D	720
+ch14	0x0002=0x000E	720
+ch15	0x0002=0x000F	720
+ch16	0x0002=0x0010	720
+ch_s1_spice	0x0002=0x0011	720
+ch_s2_baccano	0x0002=0x0011	720
+ch_s3_inukami	0x0002=0x0011	720

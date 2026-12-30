@@ -115,8 +115,8 @@ Items marked **[SP-NEW]** or **[SP-CHG]** differ from Base (`CX9J`).
 
 ## 3. Mobiclip FMVs (`.mods`, 20 files — **verified** header + SHA-1 comparison vs Base)
 - `data/opening.mods` (`7,599,064` B, 256×192, **3,210 frames @ 30 fps = 107.0 s**, `acodec = 0x20003`) **[SP-CHG]**:
-  upgraded from Base's 20 fps (`2,140` frames, 107.0 s) to 30 fps. Same 107-second promotional opening structure (confirm
-  in Phase 2 via `VoiceDebugTest` if any Special gameplay clips differ).
+  upgraded from Base's 20 fps (`2,140` frames, 107.0 s) to 30 fps. **Verified in Phase 2** (sampled on cold boot before
+  title): same promotional anime opening structure, no spoken dialogue.
 - `data/ending.mods` (`995,880` B) and all 18 world-warp FMVs (`data/warp01..15.mods`, `warp17_{bk,ik,ok}.mods`):
   **100% byte-identical to Base** (`CX9J`). No spoken dialogue; `warp*.mods` contain baked-in Japanese keyword phrases
   (re-encoding requires a proprietary Mobiclip encoder — non-blocking note in `docs/status.md`, default keep original `.mods`).
