@@ -13,8 +13,8 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from skill import SCRIPTS
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SMOKE = ('python -X utf8 "$(python tools/skill.py)/scripts/emu.py" rom/dengeki_sp.nds --out work/qa/smoke '
-         '--route tools/routes/boot.txt --smoke')
+# smoke_run.py is emu.py at normal priority: other projects' jobs starved the idle-priority emulator (exit 124)
+SMOKE = 'python -X utf8 tools/smoke_run.py rom/dengeki_sp.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke'
 
 if __name__ == "__main__":
     # stdin=DEVNULL: a harness may start this with no valid stdin handle (WinError 6 in emu.py's Popen)

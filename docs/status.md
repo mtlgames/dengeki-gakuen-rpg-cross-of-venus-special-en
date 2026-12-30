@@ -21,4 +21,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none.
 - **Waiting on the user:**
   - non-blocking: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`) is not checked, since this ran unattended; scripted input works.
-- **Machine load:** other projects' jobs can starve the emulator, which runs at idle priority (`docs/skill-gotchas.md`). The passing doctor run on 2026-12-31 had its emulator's priority raised by hand because an OCR job held every core; on a machine that busy, the plain check can time out.
+- **Machine load:** other projects' jobs can starve the emulator, which runs at idle priority (`docs/skill-gotchas.md`). `tools/doctor_check.py` therefore smokes through `tools/smoke_run.py`, which is `emu.py` with the emulator at normal priority. Tested on two cores shared with six busy processes: normal passed in 37 s, idle got 4 s of CPU and timed out at 65 s. Use it only for a single short gate run; everything else stays on `emu.py`.
