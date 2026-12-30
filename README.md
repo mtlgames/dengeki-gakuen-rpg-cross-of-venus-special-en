@@ -37,15 +37,18 @@ Current progress: [docs/status.md](docs/status.md).
 
 ## Build from your own dump
 
-Needs Python 3.12+ and your own dump of the Japanese game. The build arrives in a later phase; the checks run today.
+Needs Python 3.12+ and your own dump of the Japanese game. The identity build unpacks and rebuilds the Japanese
+game, then checks every byte against your dump. The English build will follow in a later phase.
 
 ```sh
 git clone https://github.com/mtlgames/dengeki-gakuen-rpg-cross-of-venus-special-en
 cd dengeki-gakuen-rpg-cross-of-venus-special-en
 git config core.hooksPath tools/hooks
+python -m pip install ndspy==4.2.0 pytest
 # copy your dump to: rom/dengeki_sp.nds
 #   (268435456 bytes, SHA-1 0f93dae4a254f6bb8e17d7d7f96c23a9ea261db6; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/check.py                          # fast tests
+python -X utf8 tools/build.py --identity               # build/identity.nds
 ```
 
 ## Support

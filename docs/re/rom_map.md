@@ -92,7 +92,9 @@ Same `ISLIB` directory structure as Base, with **one key difference in alignment
     (`align = 512`, `pad = 512 - (len % 512)`, covering 7,466 members — optimized for 512-byte NDS card sectors).
   - **298 packs** pad the directory AND every member payload with `0xFF` to the **strict next 32-byte boundary**
     (`align = 32`, `pad = 32 - (len % 32)`, covering 9,819 members — same as Base).
-  - Preserve each pack's original alignment (`32` or `512`) during repack for a byte-identical Phase 3 identity build.
+  - Use `entries, alignment = pack.read_archive(data)` and `pack.pack_archive(entries, alignment)` when editing.
+    In 13 packs, the padded directory and every stored size are compatible with both rules. Checking the exact
+    padding after each LZSS EOF token resolves all 13. Use `pack.unpack_archive(data)` for read-only extraction.
 
 Inner file breakdown across all 639 `.pack` files (17,285 total):
 - `.iba`: 11,441 (NDS 3D-textured 2D sprite/UI/BG/CG animations)

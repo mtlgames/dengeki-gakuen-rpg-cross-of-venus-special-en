@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started (phase 2 passed 2026-12-31). No build yet.
+- **Phase:** 4. Extract, not started (phase 3 passed 2026-12-31). Japanese identity build only.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, DeSmuME QA fork qa-6), `emu.py --selfcheck` ok, `tools/doctor_check.py` 10/10 PASS, in-session guard canary blocked. Boot route `tools/routes/boot.txt` reaches first dialogue.
   - Phase 1 (recon): full ROM, ARM9/OV0, archive, text, font, overlap, and graphics-text survey documented in `docs/re/` (`rom_map.md`, `text.md`, `graphics.md`, `README.md`):
@@ -17,7 +17,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - **String viewer (`tools/debug/msgview.lua`):** Hooks `NSC_Message::changeMessage` at `0x020a7098` (`r6=NSC_Message*`, `r5=args*`) with `--debugger`; verified 4/4 built-in self-test strings (JP, ASCII, color tags, 3-line wrap) + state-rewind loop.
     - **Save editor (`tools/debug/save.py`, `tools/debug/save_layout.md`, `tests/test_save.py`):** Mapped Special's `b"1PSD"` (`0x44535031`) save format (104 leading u32 words, 34×7b items, 3D 32-bit positions, 2-bit 4-difficulty level, Scene Replay flags, mirrored primary/backup + dual `SVC_GetCRC16`). Generated game-written `work/saves/base_school.dsv` plus edited `edited_rich.dsv` and `edited_ch01.dsv`; `scene_states.py regen ... --sav-cases "work/saves/*.dsv"` passed **61/61** (58/58 scenes + 3/3 saves).
     - **Special confirmations:** Confirmed `Gakuen_Tanpen` / `Gakuen_TanpenSelect` (`bunsyou1..7.bin`) is unreachable in normal gameplay (zero `scene_Call`/`scene_Jump` callers across all 639 packs). Also noted Special's ISCRIPT VM adds fused/switch opcodes `0x82..0xa2`.
-- **Next:** phase 3 (Identity build). Port `tools/ndsrom.py`, `tools/pack.py` (preserving per-pack `32`/`512`-byte alignment), `tools/text_formats.py`, and `tools/build.py --identity` from `../dengeki-gakuen-rpg-cross-of-venus-en`, prove byte-identical rebuild of `rom/dengeki_sp.nds` (all 639 `.pack` files + NitroFS), and add identity test to `tests/`.
+  - Phase 3 (identity build) passed. `python -X utf8 tools/build.py --identity` verifies the dump, rebuilds all 639 archives (17,285 members, including 247 IFB, 671 MOJI and 2 battle string tables) and NitroFS, and compares all 268,435,456 bytes. `build/identity.nds` matched SHA-1 `0f93dae4a254f6bb8e17d7d7f96c23a9ea261db6`. `tools/check.py --slow` passed 20 tests and the cold-boot smoke passed in `work/qa/identity/`.
+    - For repacking, keep the alignment returned by `pack.read_archive` (341 archives at 512 bytes, 298 at 32). See `docs/re/rom_map.md` §4. `pack.unpack_archive` returns entries only for extraction.
+- **Next:** Phase 4 (Extract). Adapt the base game's extractor and table codec for Special using `docs/re/text.md`. Cover IFB, MOJI, battle tables, ARM9 and banner slots. Prove byte-exact decode/encode and full range coverage. Phase 3 checks binary layouts only.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - non-blocking: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`) is not checked, since this ran unattended; scripted input works.
