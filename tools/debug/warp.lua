@@ -264,6 +264,13 @@ local function setup_boss_rush(fields)
   set_gd_str(fields, "m_GD_ReserveEvent", "KAIWA_EDITOR01")
 end
 
+local function setup_travel(fields)
+  set_gd_int(fields, "m_GD_chapterID", 0)
+  set_gd_int(fields, "m_GD_mapID", 0)
+  set_gd_int(fields, "m_GD_areaID", 4)
+  for _, bit in ipairs({2044, 2047, 490}) do set_gd_flag_bit(fields, bit) end
+end
+
 local function get_scene_info(fields)
   local sp = gd_int(fields, "m_GD_SceneStack_SP")
   if sp < 1 or sp > 16 then return nil, 0, nil end
@@ -384,6 +391,7 @@ local SCENES = {
   minigame_3     = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(2, 2) end },
   minigame_4     = { boot = "MiniGame_004", setup = unlock_all },
   boss_rush      = { boot = "Walk", setup = setup_boss_rush, queue = function() wait(220); tap("a", 2, 45) end },
+  travel         = { boot = "Walk", setup = setup_travel, queue = function() wait(230); tap("a", 2, 60) end },
 
   -- === All 4 Zukan screens (unlocked + opening an entry; zukan_char also shows Scene Replay) ===
   zukan_book     = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(1, 2); wait(120); tap("down", 2, 16); tap("a", 1, 60); tap("a", 1, 100); tap("a", 1, 60); tap("a", 1, 50); tap("a", 1, 40) end },
@@ -488,10 +496,26 @@ local warped = SCENE == nil or SCENE == ""
 local queued = warped
 if not warped and not SCENES[SCENE] then error("warp.lua: no scene " .. tostring(SCENE)) end
 local last = nil
+local travel_queued = false
 
 L.on_frame(function(n)
   local fields = get_gd_fields()
   cheats(fields)
+  if CARDS and n == 200 then
+    -- Ten-byte CardStatus records. A purchase of card 201 writes c9 00
+    -- 00 00 01 04 00 00 00 00 to the first record in Special.
+    local ids = GROW and {1, 301, 302, 303, 304, 305, 306, 307, 308} or {201, 301, 1, 2, 3, 4, 5}
+    for i, id in ipairs(ids) do
+      local p = 0x020ed79c + (i-1)*10
+      w16(p, id)
+      w16(p+4, 0x401)
+    end
+  end
+  if SCENE == "travel" and warped and not travel_queued and find_str_id("KAIWA_YOUKO") then
+    assert(set_gd_str(fields, "m_GD_ReserveEvent", "KAIWA_YOUKO"))
+    L.log("YOUKO event queued " .. n)
+    travel_queued = true
+  end
   if not warped and fields ~= 0 then
     local sys = get_scene_info(fields)
     if sys == "Menu_Logo" then

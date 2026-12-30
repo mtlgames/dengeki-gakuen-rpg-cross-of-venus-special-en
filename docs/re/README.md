@@ -14,4 +14,5 @@ Addresses are for the clean Japanese dump (`DENGEKIRPGSP` / `TPGJ`, SHA-1 in `ro
 | [rom_map.md](rom_map.md) | Prior work, NDS header, BLZ ARM9, Overlay 0, autoload & free hook RAM, NitroFS diff vs Base, `.pack` (32/512 B alignment) & LZSS, `Main_Debug.pack` | verified |
 | [text.md](text.md) | Text containers (`.ifb`, `MOJI`, `.str`, ARM9 `.rodata`, DS banner), encoding, control codes, `newfont.bin` & `NSC_Message`, novel reader (`font15`/`font8`), name entry, Base-script overlap | verified |
 | [extraction.md](extraction.md) | TSV fields, table codec, protected keys, Special-only groups and original ROM coverage | verified layout, provisional display groups |
+| [marker.md](marker.md) | ARM9 insertion, VM string pool, measured windows, exclusions, marker and glyph checks | emulator measurements |
 | [graphics.md](graphics.md) | `.ebp` (UI & 3D `TEX4x4`), `.bpg` (`BPG1`), `.iba` (`NSC_IBAPlayer`), complete Special graphics-text survey, duplicate assets, `.mods` FMVs | verified |

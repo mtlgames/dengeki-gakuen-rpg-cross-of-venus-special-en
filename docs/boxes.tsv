@@ -1,0 +1,62 @@
+group	wrap	line_max	shot	note
+dump-rules	px	34	work/qa/marker/states/minigame_4.png	3 I13293 x20..224. Rule text on the upper screen.
+dump-confirm	none	30	work/qa/marker/dump/f000420.png	1 I13378 x36..216 over buttons on the lower screen.
+bet-prefix	none	12	work/qa/marker/dump/f000620.png	1 I13316 Before the three-digit bet.
+bet-suffix	none	15	work/qa/marker/dump/f000620.png	1 I13317 After the bet. Combined limit 30.
+boss-rush	px	16	work/qa/marker/states/boss_rush.png	1 I11587 x96..192 in the scrolling selector. Also joins a confirmation.
+scene-title	px	26	work/qa/marker/states/zukan_char.png	1 M01488 x54..210 in the lower Scene Replay field.
+dialogue	self	36	work/qa/marker/boot/final.png	3 I00532 x17..233. Cap row three at 34 before the arrow at x228.
+map	none	38	work/qa/marker/states/menu_item.png	1 I32787 x20..248 on the red location strip.
+choice	none	12	work/qa/marker/travel/final.png	1 I14796 x92..164 centred inside the destination panel.
+speaker	none	18	work/qa/marker/boot/final.png	1 I44445 x16..124 in the nameplate.
+debug	px	33	work/qa/marker/states/debug_menu.png	1 I03640 x50..248 for selection rows. The header starts at x4.
+cursor	none	2	work/qa/marker/states/debug_menu.png	1 75 x30..42 before the debug selection.
+fighter	none	14	work/qa/marker/levelup.png	1 A00007 x13..97 before the result suffix.
+battle-name	none	26	work/qa/marker/attack.png	1 B00269 x50..206 in the attack banner.
+battle-Item	none	30	work/qa/marker/loot.png	1 B00217 x13..193 above the result suffix. Also 31 bytes before NUL.
+battle-result	px	20	work/qa/marker/levelup.png	1 A00012 x97..217 after 14 for a name. Item results use a second line.
+drop	none	16	work/qa/marker/loot.png	1 A00017 Second row after item and <br>. Combined limit 50 bytes.
+default	none	8	work/qa/marker/player.png	1 I46075 Eight cells for the fallback player name in a joined result.
+quote	px	1	work/qa/marker/buy/f000680.png	1 3 One ASCII opener before a selected item or typed name. JP uses a double-width quote.
+confirm	px	18	work/qa/marker/boot/f001610.png	1 I10227 Name check reserves the opener and five double-width letters.
+purchase	stored	28	work/qa/marker/buy/f000680.png	2 I09267 One closing quote beside the item then a new line above Yes and No.
+input	none	36	work/qa/marker/states/name_entry.png	1 I10196 Centred x20..236 above the typed name.
+slot	px	35	work/qa/marker/states/save_screen.png	1 I10407 x41..251 on a line of its own under name and level.
+slot-prefix	none	8	work/qa/marker/load/final.png	1 I10451 Centred slot label followed by a one-digit slot number.
+slot-action	none	22	work/qa/marker/load/final.png	1 I10452 Same row after the number. Limit 31 combined.
+notice	px	32	work/qa/marker/states/card_menu.png	3 I00269 x20..212. Reserve a row for buttons where present.
+award	px	28	work/qa/marker/book/f000680.png	3 I12051 x32..200 inside the inset frame, arrow at x220.
+casino	px	34	work/qa/marker/states/minigame_3.png	3 I13090 x20..224 with arrow at x236.
+key-name	none	30	work/qa/marker/key/final.png	1 I46108 x32..212 inside the wide key item field.
+key-desc	stored	36	work/qa/marker/key/final.png	2 I46111 x24..240 below key items.
+Gakuen_Bunko	stored	36	work/qa/marker/states/bookshelf.png	3 I08941 x16..232 below chapter spines.
+Gakuen_Tutorial	none	30	work/qa/marker/states/tutorials.png	1 I09618 x36..216 before scrollbar. Repeat heading also shown on bottom.
+Menu_MemberSelect	none	36	work/qa/marker/states/menu_formation.png	1 I10138 x20..236 between party rows.
+Menu_Status	none	10	work/qa/marker/friend/f001650.png	1 I10703 x74..134 under helper statistics.
+zukan	none	12	work/qa/marker/charlist/final.png	1 I12254 x140..212 in the Scene Replay number field.
+credits	px	40	work/qa/marker/states/ending.png	1 I11297 x8..248 centred with eight-pixel margins.
+level	stored	34	work/qa/marker/lvl/final.png	2 I10060 x32..236 below the stat list.
+type	none	8	work/qa/marker/ability/final.png	1 I00459 x156..204 after 24 cells of card title.
+digit	none	2	work/qa/marker/growth/f001310.png	1 56 x178..190 in the growth points column. Keep digits numeric.
+card-join	px	12	work/qa/marker/growth/final.png	2 I00339 Up to 8 after card name, BR then 12 before the points.
+card-points	px	16	work/qa/marker/growth/final.png	1 I00340 After 12 cells of label and 2 of points.
+card-confirm	none	30	work/qa/marker/growth/f001370.png	1 I00333 x36..216 over buttons in the lower inset.
+filter	none	22	work/qa/marker/stock/final.png	1 I00380 x60..192 before the filter panel edge at x200.
+books	px	31	work/qa/marker/book/f000740.png	1 M00008 x32..218 before the encyclopedia scrollbar.
+CharacterList	none	31	work/qa/marker/charlist/f000620.png	1 M00960 x36..222 between the pointer and scrollbar.
+CardList	px	22	work/qa/marker/cards/f000580.png	1 M11207 x25..157 before price. Also x36..168 in growth before points.
+character	none	32	work/qa/marker/states/zukan_char.png	1 M01068 x24..216 under character name.
+series	none	32	work/qa/marker/states/zukan_char.png	1 M01069 x24..216 under series.
+profile	stored	22	work/qa/marker/states/zukan_char.png	6 M01070 x24..156 to the left of the portrait.
+book-title	stored	36	work/qa/marker/states/zukan_book.png	2 M02938 x24..240 above cover.
+author	none	20	work/qa/marker/states/zukan_book.png	1 M02939 x24..144 to the left of the cover.
+illustrator	px	20	work/qa/marker/states/zukan_book.png	3 M02940 x24..144 below the author. Keep the cover clear.
+synopsis	px	38	work/qa/marker/states/zukan_book.png	6 M02941 x20..248 on lower page.
+card-name	none	36	work/qa/marker/states/zukan_card.png	1 M04578 x20..236 above the encyclopedia card.
+card-description	px	34	work/qa/marker/states/zukan_card.png	3 M04579 x24..228 below the encyclopedia card.
+shop-name	px	24	work/qa/marker/ability/final.png	1 M09607 x36..180 on upper list and x12..156 before type on lower screen.
+shop-description	px	34	work/qa/marker/ability/final.png	3 M09608 x12..216 below type. Four rows total including title.
+skill-name	px	20	work/qa/marker/states/menu_waza.png	1 M11635 x40..160 before LV.
+skill-description	stored	36	work/qa/marker/states/menu_waza.png	2 M11636 x24..240 below skills.
+item-name	none	20	work/qa/marker/buy/f000580.png	1 M11691 x32..152 before price. Also used in pause inventory.
+item-description	stored	36	work/qa/marker/states/menu_item.png	2 M11692 x24..240 under list. Shop starts at x16.

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started (phase 4 passed 2026-12-31). Japanese identity build only.
+- **Phase:** 6. Translation and graphics redraws pending. Phase 5 passed 2026-12-31. Diagnostic marker ROM only.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, DeSmuME QA fork qa-6), `emu.py --selfcheck` ok, `tools/doctor_check.py` 10/10 PASS, in-session guard canary blocked. Boot route `tools/routes/boot.txt` reaches first dialogue.
   - Phase 1 (recon): full ROM, ARM9/OV0, archive, text, font, overlap, and graphics-text survey documented in `docs/re/` (`rom_map.md`, `text.md`, `graphics.md`, `README.md`):
@@ -20,7 +20,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3 (identity build) passed. `python -X utf8 tools/build.py --identity` verifies the dump, rebuilds all 639 archives (17,285 members, including 247 IFB, 671 MOJI and 2 battle string tables) and NitroFS, and compares all 268,435,456 bytes. `build/identity.nds` matched SHA-1 `0f93dae4a254f6bb8e17d7d7f96c23a9ea261db6`. `tools/check.py --slow` passed 20 tests and the cold-boot smoke passed in `work/qa/identity/`.
     - For repacking, keep the alignment returned by `pack.read_archive` (341 archives at 512 bytes, 298 at 32). See `docs/re/rom_map.md` §4. `pack.unpack_archive` returns entries only for extraction.
   - Phase 4 (extract) passed. `python -X utf8 tools/extract.py --check` verified 58,850 byte-exact slots (1,182,184 payload bytes) across five TSVs and two tables. The scan of 19,763 blocks found no unexplained kana or name matches. `python -X utf8 tools/check.py --slow` passed all 28 tests. See [re/extraction.md](re/extraction.md) for protected keys, Special's shifted slot ranges and coverage limits.
-- **Next:** Phase 5. Adapt Base's marker tools for Special's compressed ARM9, OV0 and per-pack alignment. Use Special's own IDs and provisional box groups, including Boss Rush and Scene Replay. Confirm display candidates and exclusions, measure every group with in-game proof, smoke the marker build and pass the width gate before translation. Keep the identity build and extraction checks working.
+  - Phase 5 (engine and markers) passed. `python -X utf8 tools/marker.py --check` built `build/marker.nds` (SHA-1 `3da0d33c1f7f5dfccc98dfe7daf3be24877243e8`). 13,095 in-game probes across 61 measured groups plus six firmware titles. All 58 scenes, normal boot smoke, full probe line and ASCII comparisons passed. `boxes.py` reported 0 problems. `tools/check.py --slow` passed all 31 tests.
+    - Native 6 px ASCII, backslash and literal less-than fixes, third autoload after OV0 and 320 KiB script pool. The stock pool overflowed on transitions. The lowest free total in the marker checkpoints was 59,236 bytes at battle_select. See [re/marker.md](re/marker.md) for the insertion API, exclusions, joined lines and measurement limits. Evidence is under `work/qa/marker/`.
+- **Next:** Phase 6. Use `tools/marker.py` group(row) and windows() with [boxes.tsv](boxes.tsv) for translation limits. Reuse matching Base translations by source and context, retaining Special IDs. Respect tags, protected keys and the orphaned reader exclusions. Check the 177 JP overages and joined components, especially Dump bets, growth, shop and battle results. Handle the Special keyboard, glossary, graphics survey and independent Codex reviews per skill and decisions. Marker proof covers layouts, not every line in play.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - non-blocking: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`) is not checked, since this ran unattended; scripted input works.
