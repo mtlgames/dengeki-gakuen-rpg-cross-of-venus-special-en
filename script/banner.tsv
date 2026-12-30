@@ -1,0 +1,7 @@
+id	pack	member	owner	slot	offset	bytes	ref	box	jp	en	kind
+T00001		banner	ja	0	0x240	104		banner	でんげきがくえんRPG{lf}Cross of Venus SPECIAL{lf}ASCII MEDIA WORKS		text
+T00002		banner	en	1	0x340	104		banner	でんげきがくえんRPG{lf}Cross of Venus SPECIAL{lf}ASCII MEDIA WORKS		text
+T00003		banner	fr	2	0x440	104		banner	でんげきがくえんRPG{lf}Cross of Venus SPECIAL{lf}ASCII MEDIA WORKS		text
+T00004		banner	de	3	0x540	104		banner	でんげきがくえんRPG{lf}Cross of Venus SPECIAL{lf}ASCII MEDIA WORKS		text
+T00005		banner	it	4	0x640	104		banner	でんげきがくえんRPG{lf}Cross of Venus SPECIAL{lf}ASCII MEDIA WORKS		text
+T00006		banner	es	5	0x740	104		banner	でんげきがくえんRPG{lf}Cross of Venus SPECIAL{lf}ASCII MEDIA WORKS		text

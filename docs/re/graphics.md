@@ -11,11 +11,15 @@ Same format as Base (`u32 width`, `u32 height`, `u32 bpp` where `4` = 4bpp low-n
 palette at `0x0C..0x4B`, linear pixels at `0x4C..EOF`):
 - `data/moji.ebp`, `Main_Menu.pack::{moji,moji2}.ebp`, `Main_Gakuen.pack::{page_l,page_r}.ebp`, `System.pack::{syujinkou,font}.ebp`.
 
-### B. 3D Map `.ebp` (`TEX4x4` NDS Hardware Compressed Textures — 1,261 files in `Rpg_Map_Map000..017.pack`, new in Special)
-Special replaced Base's 2D `.iba` maps with 3D `.mtd0` geometry and `TEX4x4` `.ebp` environment textures:
+### B. 3D map textures (1,261 files in `Rpg_Map_Map000..017.pack`, new in Special)
+Special replaced Base's 2D `.iba` maps with 3D `.mtd0` geometry and `.ebp` environment textures. The phase 4 scan verified three layouts by checking every file size.
+
+**1,056 TEX4x4 files**
 - `0x00`: `u32 LE width`, `0x04`: `u32 LE height`, `0x08`: `u32 LE 0x00004444` (TEX4x4 tag), `0x0C`: `u32 LE pal_size`,
   `0x10`: `u32 LE pal_idx_size` (`w*h/8`), `0x14`: `u32 LE texel_size` (`w*h/4`), followed by `pal + pal_idx + texels`
-  (`24 + pal_size + pal_idx_size + texel_size == file_size`, verified on `Rpg_Map_Map000.pack`). Pure 3D environment textures.
+  (`24 + pal_size + pal_idx_size + texel_size == file_size`).
+
+**205 indexed textures** use three little-endian u32 fields for width, height and bits per pixel. The 108 8bpp files have a 1,024-byte palette and one byte per pixel. The 97 4bpp files have a 64-byte palette and two pixels per byte.
 
 ### C. `.bpg` (`BPG1` — NDS 8×8 Meta-Tiled 8bpp Sprites/BGs — 108 files, 108/108 OK)
 Identical format to Base (`data/btl_help.pack`: 106 files; `data/Main_Debug.pack`: 2 files).

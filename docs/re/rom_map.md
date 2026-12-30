@@ -99,7 +99,7 @@ Same `ISLIB` directory structure as Base, with **one key difference in alignment
 Inner file breakdown across all 639 `.pack` files (17,285 total):
 - `.iba`: 11,441 (NDS 3D-textured 2D sprite/UI/BG/CG animations)
 - `.bin`: 2,552 (671 `MOJI` string tables + 1,881 binary battle/map/effect data files)
-- `.ebp`: 1,267 (6 UI linear bitmaps + 1,261 3D map `TEX4x4` textures in `Rpg_Map_Map000..017.pack`)
+- `.ebp`: 1,267 (6 UI linear bitmaps + 1,261 3D map textures in `Rpg_Map_Map000..017.pack`, including 1,056 TEX4x4 and 205 indexed textures)
 - `.eff`: 758 (battle effects)
 - `.col`: 427 (3D map collision data, new in Special)
 - `.mtd0`: 306 (3D map geometry models, new in Special — Base used 2D `.iba` maps)
