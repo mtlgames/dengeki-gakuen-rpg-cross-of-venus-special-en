@@ -3,14 +3,16 @@
 Wording and look, nothing that blocks play. Phase 7 is done only when every line is ticked or ruled out.
 
 - [ ] Status bar and pause menu: "50000yen" has no space before "yen" with five digits; check the longest amount and move the label if there is room (`mn09_01base2.iba`).
-- [ ] Tutorial 15_1: the two small screenshots are barely readable; compare with the original at 1x.
+- [ ] Tutorial 15_1: the left screenshot (Status) is small lettering over a photo; the card list on the right now shows three cards in the pixel font. Compare with the original at 1x.
+- [ ] Book covers with a visible repair around the title: `gyaruge-`, `earieru`, `sizunosanntokono`, `rinngu-rinnku`, `twuittiseru`, `kurenaihakurenai`, `nekomimito-sann`, `natuki`, `egcombat`, `mizutama`.
+- [ ] `rectcover.py` is not part of the picture check: the review counted 152 redraws whose old lettering may reach past its erase box, and 12 map textures that change up to 3 pixels outside it (their format stores 4x4 blocks). Look at the list once.
+- [ ] `redraw.py check` takes any reason for a picture marked `none` or `unused` in `gfx/survey.tsv` (39 rows, all looked at in the phase 6 review). Before the release, look at every such row that was added since.
 - [ ] Special Moves screen: "EP Cost" sits tight against its column edges.
 - [ ] Settings: "Normal" and "Dengeki" fill their difficulty cells; select each of the four and check that the lit word covers the dim one (`mn07_09_1..4.iba`).
 - [ ] Title screen: the white glow where the katakana was, under "SPECIAL", is redrawn and a little streaky (`title_bg.iba`).
 - [ ] Casino: a few rays of the burst behind CLEAR! and MATCH! end flat behind the word (`mg_t01.iba`, `mg_t02.iba`).
 - [ ] Sonohara gate: the plate on one face reads SONOHARA MIDDLE SCHOOL, the turned one only SONOHARA (no room). Look at both on the model.
 - [ ] Chapter 5 wall plates: EX, C, A, LI, BO, L, G in 5-pixel capitals; check that they can be read in game.
-- [ ] About 50 rows write "?!" where the glossary asks for "!?" (chapters 1, 2, 7 and 8 mostly). Change them together, then run the story pass on those chapters.
 - [ ] Chapter 6 floor: check on the model that the seven letters of PALMTOP are the tiles the puzzle wants.
 
 ## Wording
@@ -61,3 +63,27 @@ Minor suggestions from the story pass, not applied (now -> suggested). Apply wit
 - [ ] M01302: Ordinary 15-year-old. Since a plane crash 3 years ago, his friend Misao Minakami has followed him like a ghost. -> Ordinary boy, 15. His childhood friend Misao Minakami has trailed him like a ghost since a plane crash 3 years ago.
 - [ ] I08949: Chapter 9 Sonohara, Festival Eve\nGo to the scene where Iriya first showed her true face. -> Chapter 9 Sonohara, Festival Eve\nGet your first glimpse of what Iriya's really like.
 - [ ] I46153: A card that controls electricity. The key to beating the giant robot. -> A card that controls electricity. One of three needed to stop the giant robot.
+- [ ] I17920: ......? If she finds out, what do you do? -> ......? If she finds out, what'll you do?
+- [ ] I19071: The sheet music must be in the mansion. I haven't gone out once since it was entrusted to me! -> The sheet music must be somewhere on the estate. I haven't left since it was entrusted to me!
+- [ ] I19072: First floor, second floor, balcony, garden: please search every corner! It must be in the mansion! -> First floor, second floor, balcony, garden... Please search everywhere! It must be on the estate!
+- [ ] I19809: I don't like it here. -> Hate this place.
+- [ ] I01520: It's not fun! Why do you keep pressing switches!? -> It's not fun! Why'd you have to press that switch!?
+- [ ] I01550: The traps should all be disarmed. Let's go down to the bottom and make sure. -> The gas trap should be disarmed. Let's go down to the bottom and make sure.
+- [ ] I02069: Aw, why not? It's nice to have a mood like this once in a while. -> Aw, come on. It's kinda nice like this for a change.
+- [ ] I02072: And there's always some bunch who stay overnight to get the work done. -> And some kids even stay overnight to get it all done.
+- [ ] I02258: A Fuzetsu takes an enclosed space and cuts it off for a time from the world's flow, causality. -> A Fuzetsu temporarily cuts off the space inside it from the flow of cause and effect.
+- [ ] I02484: Ring? Wringing necks? Rigor mortis? -> Ring? Ringworm? Wringing necks?
+- [ ] I02618: This is Shuri-san, so I can't say it won't happen. Let's hurry back underground! -> With Shuri-san? No... Well, I wouldn't rule it out. Let's hurry back underground!
+- [ ] I28159: Hmm, I bet the Fuzetsu and this world's magic interfered with each other, you know. -> Hmm, I bet the Fuzetsu and this world's magic interfered with each other!
+- [ ] I28176: There was a clothing store right around where I heard this music, you know! -> There was a clothing store right around where I heard this music!
+- [ ] I27180: Hear how low that engine sounds? We're near the middle of town, you know! -> Hear how low that engine sounds? We're near the middle of town!
+- [ ] I27184: This exhaust smell means we're around the sidewalk on the middle road, you know! -> That exhaust smell means we're by the sidewalk on the middle road!
+- [ ] I02715: How terribly he suffered! How much resolve it took for him to call himself her enemy! -> Do you know how much he suffers!? How much resolve it takes to call himself her enemy!?
+- [ ] I30008: I see. So this is how she's been protecting him... -> I see. So this is how it protects him...
+- [ ] I31718: ......... Dokuro-chan... I had so much fun with you... Every single da... -> ......... Dokuro-chan... Being with you every day made me so happ...
+- [ ] I03386: Now we have all the tablets. -> That's all the tablets in place.
+- [ ] I14283: Let's see, that Kitamura guy is Taiga Aisaka's... And if he's asking him to cheer her on, then... -> Let's see, Kitamura's the guy Taiga Aisaka... And if Ryuji wants him to cheer her on, then...
+- [ ] I15900: Is it okay for your health to be drinking while the sun's still this high? -> Isn't it bad for you to be drinking this early in the day?
+- [ ] M11676: Mows down the enemies ahead with a quick wooden sword. -> Rains down wooden sword blows on foes in her path.
+- [ ] I00723: Don't let your guard down. Stay alert until we're back where we started. -> Don't let your guard down. Stay alert until we're back in the world we came from.
+- [ ] I30369: You set the Soul Tablet into the "Iriya no Sora, UFO no Natsu" gravestone. -> You set the Soul Tablet into the gravestone of "Iriya no Sora, UFO no Natsu".

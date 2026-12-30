@@ -61,15 +61,44 @@ def chapter(row, box):
     return "tables"
 
 
-def rank(row, box):
-    """Story order: events are numbered EVENT<chapter>_<n> in the maps and EV_<chapter><n> in the cutscene pack."""
-    n, event, _ = story_rows().get(row["id"], (0, "", ""))
-    where = chapter(row, box)
-    if m := re.match(r"(?:EVENT|EV_?)(\d\d)_?(\d\d)", event):
-        return where, 0, int(m[1]), int(m[2]), n
-    if event.startswith("EV_1"):
-        return where, 0, 0, 0, n
-    return where, 1, 0, 0, n
+@lru_cache(None)
+def story_order():
+    """id -> (chapter, segment number, label) from docs/story-order.tsv, the scenes in the order a player meets them.
+    A segment runs in the order of the code from its line to the next listed line of the same scene, or to its end."""
+    rows = [r.split("\t") for r in (ROOT / "docs/story-order.tsv").read_text("utf8").splitlines() if r and r[0] != "#"]
+    order = {line: (where, n, label) for n, (where, line, label) in enumerate(rows, 1)}
+    if len(order) != len(rows):
+        raise SystemExit("docs/story-order.tsv lists a line twice")
+    return order
+
+
+def place(entries):
+    """Story order and scene label of every entry. A scene is one event of one script; the game's maps and cutscenes are
+    stored by map number, so docs/story-order.tsv says when each is met, and which are branches, endings or optional."""
+    order, scenes, used, lost = story_order(), {}, set(), []
+    for entry in entries:
+        row = entry["_row"]
+        entry["rank"] = entry["chapter"], 0, story_rows().get(row["id"], (0,))[0]
+        if entry["box"] in ("dialogue", "choice"):
+            scenes.setdefault((row["pack"], row["member"], row["owner"], entry["event"]), []).append(entry)
+    for (_, _, owner, event), lines_ in scenes.items():
+        now = None
+        for entry in sorted(lines_, key=lambda e: e["rank"]):
+            if entry["id"] in order:
+                now = order[entry["id"]]
+                used.add(entry["id"])
+                if now[0] != entry["chapter"]:
+                    lost.append(f"{entry['id']} is in {entry['chapter']}, not {now[0]}")
+            elif now is None:
+                if entry["chapter"] != "system":
+                    lost.append(f"{entry['id']} starts a scene of {entry['chapter']} that is not listed")
+                now = "", 0, " ".join(filter(None, (owner.split(":")[-1], event)))
+            entry["rank"] = entry["chapter"], now[1], entry["rank"][2]
+            entry["scene"] = now[2]
+    if scenes:
+        lost += [f"{line} is no line of dialogue" for line in order if line not in used]
+    if lost:
+        raise SystemExit("\n".join(["docs/story-order.tsv:", *lost[:20]]))
 
 
 def docs():
@@ -86,8 +115,8 @@ def docs():
                 continue
             _, event, spk = story_rows().get(row["id"], (0, "", ""))
             entries.append({"id": row["id"], "jp": plain(row["jp"]), "en": row["en"], "box": box, "event": event,
-                            "speaker": speaker(spk), "chapter": chapter(row, box), "_row": row,
-                            "rank": rank(row, box)})
+                            "speaker": speaker(spk), "chapter": chapter(row, box), "_row": row})
+        place(entries)
         entries.sort(key=lambda e: e["rank"])  # stable: tables keep file order
         loaded.append((path, doc, entries))
     yield from loaded

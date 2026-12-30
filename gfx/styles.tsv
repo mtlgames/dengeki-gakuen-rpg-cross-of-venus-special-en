@@ -9,3 +9,9 @@ small	FiraSansCondensed-Bold.ttf	11	#ffffff	-	c	0.85	11	0
 smallleft	FiraSansCondensed-Bold.ttf	11	#ffffff	-	l	0.85	11	0
 popup	cart	12	#ffffff	-	lt	1	15	0
 tutorial	cart	12	#181000	-	lt	1	15	0
+cover	FiraSans-ExtraBold.ttf	14	#ffffff	#101010:1	c	0.72	13	0
+covercond	FiraSansCondensed-Bold.ttf	12	#ffffff	#101010:1	c	0.75	11	0
+coverslim	FiraSansExtraCondensed-Bold.ttf	12	#ffffff	#101010:1	c	0.8	11	0
+coverdown	FiraSansCondensed-Bold.ttf	12	#ffffff	#101010:1	c	0.75	11	90
+coverpix	pixel4	10	#ffffff	#101010:1	c	1	12	0
+covertiny	tiny	5	#ffffff	#101010:1	c	1	7	0

@@ -1,0 +1,22 @@
+# English lettering of the opening, data/opening.mods. tools/opening.py draws it; docs/re/graphics.md says how.
+# kind	from	to	left	right	text (\n: next line)
+# kinds: plate (special move plate of a battle, old name between left and right), logo (blue line above the title, where it
+#        stands in the first and in the last picture: left/left), reading (katakana under the title: only erased),
+#        form (slanted heading of the paper), badge (attribute icons in the battle display)
+logo	766	854	90/91	187/183	DENGEKI GAKUEN RPG
+reading	753	854	157/155	229/222	-
+plate	1177	1191	115	139	Bomb
+plate	1243	1266	115	139	Bomb
+plate	1485	1509	109	144	Pipiru
+plate	1512	1536	103	148	Hnngh!
+plate	1582	1604	103	151	Blind Spot Slash
+plate	1694	1717	109	144	Pipiru
+plate	1721	1745	84	176	'Flute' Snipe
+plate	1781	1805	92	164	Innocentius
+plate	1860	1872	98	157	Killing Slash
+plate	1873	1897	109	145	Quick Draw
+plate	1924	1948	109	145	Howl
+form	2289	2358	-	-	Science Club\nEnrollment Form
+logo	3036	3199	89/89	185/185	DENGEKI GAKUEN RPG
+reading	3081	3199	157/157	226/226	-
+badge	1177	2000	-	-	teki_zoku01 teki_zoku02 teki_zoku03

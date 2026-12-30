@@ -1,0 +1,71 @@
+# picture	frames	rect	erase	style	text	box
+Main_Zukan_book3/tamakosann.iba	0	48,14,15,40	#f7cea5
+Main_Zukan_book3/tamakosann.iba	0	60,3,18,11	#ffffff
+Main_Zukan_book3/tamakosann.iba	0	63,13,15,53	#ffffff
+Main_Zukan_book3/tamakosann.iba	0	44,54,22,18	ink:#00a5a5+#0094d6+#21a5c6+#cce1e5+#efede4+#d6d0c6+#89c6d3+#ffffff:0:28
+Main_Zukan_book3/tamakosann.iba	0	62,63,16,10	ink:#0094d6+#00a5a5+#21a5c6:1:45
+Main_Zukan_book3/tamakosann.iba	0	6,64,23,13	ink:#646b59+#5a5a4f+#7f836b+#949c8c:1:24
+Main_Zukan_book3/tamakosann.iba	0	3,103,21,8	#ffffff
+Main_Zukan_book3/tamakosann.iba	0	40,6,38,58	keep	coverslim 12 #de006b #ffffff:1	Tamako-\nsan {#008cc6 and}\n{#e77b00 Kashiwa-}\n{#e77b00 kun}
+Main_Zukan_book3/tamakosann.iba	0	1,64,50,14	keep	covertiny 5 #3a3b30 #ffffff:1	HITOMA IRUMA\nHIDARI
+Main_Zukan_book3/tamakosann.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book3/tennkyuunokamui.iba	0	38,0,40,73	ink:#73215a+#873466+#98567b+#a16987+#b587a0:1:34
+Main_Zukan_book3/tennkyuunokamui.iba	0	41,0,17,71	#fefefe
+Main_Zukan_book3/tennkyuunokamui.iba	0	59,103,19,8	ink:#de3921+#d6a59c+#6b5a6b+#8c7394+#948aa5:1:32
+Main_Zukan_book3/tennkyuunokamui.iba	0	38,4,40,44	keep	cover 13 #73215a #ffffff:1	Kamui\nof the\nHeavens
+Main_Zukan_book3/tennkyuunokamui.iba	0	37,52,41,21	keep	covertiny 5 #73215a #ffffff:1	K-SKE\nHASEGAWA\nNANAKUSA
+Main_Zukan_book3/tennkyuunokamui.iba	0	23,103,54,8	keep	covertiny 5 #4a2142 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book3/tisuimura.iba	0	1,6,42,15	#ffffff
+Main_Zukan_book3/tisuimura.iba	0	4,19,26,11	#ffffff
+Main_Zukan_book3/tisuimura.iba	0	43,6,35,17	ink:#4a0042+#310021+#51246e+#651d39+#a50029+#e73100+#f76b00+#ffc600+#ffe700+#b57b42:1:36
+Main_Zukan_book3/tisuimura.iba	0	62,103,16,8	ink:#d3d3d3+#ffffff+#ad5a52+#d2e2eb+#8cadd6+#6b4252:1:40
+Main_Zukan_book3/tisuimura.iba	0	1,2,77,26	keep	coverslim 12 #ffd21c #4a0042:1	Welcome to\nBloodsucker Village
+Main_Zukan_book3/tisuimura.iba	0	1,27,48,13	keep	covertiny 5 #212131 #ffffff:1	TARO ACHI\nKANAO ARAKI
+Main_Zukan_book3/tisuimura.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #101018:1	DENGEKI BUNKO
+Main_Zukan_book3/titoyoruno.iba	0	40,2,33,63	ink:#de007b+#e74e94+#e796b7+#ecb7d0+#d36b99:1:42
+Main_Zukan_book3/titoyoruno.iba	0	69,2,9,36	#ffffff
+Main_Zukan_book3/titoyoruno.iba	0	61,103,16,8	ink:#bd4a39+#b9b1b9+#ccccd4+#ffffff+#a594a5:1:30
+Main_Zukan_book3/titoyoruno.iba	0	35,4,43,44	keep	coverslim 11 #de007b #ffffff:1	The Night\nand Blood\nConnection.
+Main_Zukan_book3/titoyoruno.iba	0	41,50,37,21	keep	covertiny 5 #3d3556 #ffffff:1	HIDETO\nMARUYAMA\nOSA
+Main_Zukan_book3/titoyoruno.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book3/toukyouvannpaia.iba	0	1,2,40,68	ink:#c60000+#e71000+#e73100+#f76b00+#ff9400+#ffd600+#943108+#631810+#8c6b10:1:55
+Main_Zukan_book3/toukyouvannpaia.iba	0	68,3,9,38	rows
+Main_Zukan_book3/toukyouvannpaia.iba	0	70,41,7,14	ink:#d1cdcd+#949494+#818c7b+#6c6f6b+#4e5252:0:30
+Main_Zukan_book3/toukyouvannpaia.iba	0	61,103,17,8	ink:#d6d6d6+#ffffff+#b56b21+#adad9c+#c63121+#949494:1:40
+Main_Zukan_book3/toukyouvannpaia.iba	0	1,3,44,46	keep	cover 14 #f72910 #100808:1	Tokyo\n{#ff8c10 Vampire}\n{#ffd600 Finance}
+Main_Zukan_book3/toukyouvannpaia.iba	0	1,51,54,14	keep	covertiny 5 #e7e7e7 #101018:1	JUNJO SHINDO\nSHONEN SASAKI
+Main_Zukan_book3/toukyouvannpaia.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #101018:1	DENGEKI BUNKO
+Main_Zukan_book3/twuittiseru.iba	0	52,2,25,72	ink:#7bc652+#a5d68c+#ef9c00+#f7bd4a+#e23a56+#e75465+#eb989d+#e78383+#ecbab1+#f7ecea+#ebe7e7:1:38
+Main_Zukan_book3/twuittiseru.iba	0	2,27,7,25	ink:#e7ce6b+#ceb57b+#d6c9cd+#d6bab2+#ebe7e7+#ca9f82:1:30
+Main_Zukan_book3/twuittiseru.iba	0	68,43,9,26	#ffffff
+Main_Zukan_book3/twuittiseru.iba	0	1,103,23,8	#ffffff
+Main_Zukan_book3/twuittiseru.iba	0	40,3,38,46	keep	cover 14 #e23a56 #ffffff:1	{#4aa52a To}\n{#e78c00 Witch}\nSell!
+Main_Zukan_book3/twuittiseru.iba	0	1,87,50,14	keep	covertiny 5 #31315a #ffffff:1	GINGA ISSHIKI\nYAYOI HIZUKI
+Main_Zukan_book3/twuittiseru.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book3/uturonohako.iba	0	57,3,20,32	#fdfdfd
+Main_Zukan_book3/uturonohako.iba	0	45,3,12,27	ink:#2a1038+#3d2550+#543c63+#6b5078+#846390+#ad84a5+#c49cb8+#ceb5c6+#ded0d6+#b599af:1:30
+Main_Zukan_book3/uturonohako.iba	0	52,35,25,39	tile:52,74,25,34
+Main_Zukan_book3/uturonohako.iba	0	45,30,7,46	ink:#2a1038+#3d2550+#543c63+#6b5078+#846390+#9c6c9c+#ad84a5+#a05098+#c49cb8+#ceb5c6+#ded0d6+#b599af:0:28
+Main_Zukan_book3/uturonohako.iba	0	2,10,10,25	#ffffff
+Main_Zukan_book3/uturonohako.iba	0	2,102,20,9	#ffffff
+Main_Zukan_book3/uturonohako.iba	0	38,3,40,48	keep	coverslim 11 #5a3a6b #ffffff:1	The Empty\nBox and\nZeroth\nMaria
+Main_Zukan_book3/uturonohako.iba	0	1,9,26,21	keep	covertiny 5 #424242 #ffffff:1	EIJI\nMIKAGE\n415
+Main_Zukan_book3/uturonohako.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book3/vi-kuruenndo.iba	0	3,3,23,11	rows
+Main_Zukan_book3/vi-kuruenndo.iba	0	32,61,25,4	cols
+Main_Zukan_book3/vi-kuruenndo.iba	0	61,103,16,8	rows
+Main_Zukan_book3/vi-kuruenndo.iba	0	1,2,36,21	keep	covertiny 5 #313139 #ffffff:1	HISAMITSU\nUEO\nREDJUICE
+Main_Zukan_book3/vi-kuruenndo.iba	0	22,62,44,7	keep	covertiny 5 #ffffff #a53a10:1	VEHICLE END
+Main_Zukan_book3/vi-kuruenndo.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book3/yama.iba	0	1,2,9,19	ink:#de8c7b+#e5bdad+#e7ad9c+#d69c8c+#efcab9+#e02010:1:28
+Main_Zukan_book3/yama.iba	0	34,43,40,27	ink:#6e347b+#875184+#94668a+#a57394+#ad8c9c+#3a1f3a+#d9d340:1:34
+Main_Zukan_book3/yama.iba	0	60,103,17,8	ink:#d6d6d6+#ffffff+#c63121+#e7846b+#9c8c9c:1:40
+Main_Zukan_book3/yama.iba	0	1,2,34,28	keep	covertiny 5 #3d2a4a #ffffff:1	GAKUTO\nCODA\nKAKERU\nMIKAZUKI
+Main_Zukan_book3/yama.iba	0	28,42,50,28	keep	cover 14 #6e2a7a #ffffff:1	Yama\n-Strange-
+Main_Zukan_book3/yama.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #2a1a30:1	DENGEKI BUNKO
+Main_Zukan_book3/yomesenn.iba	0	6,13,17,12	#de007b
+Main_Zukan_book3/yomesenn.iba	0	5,50,44,16	ink:#de007b+#a5005a+#e7522b+#00a58c+#1dadde+#eb9da1:1:30
+Main_Zukan_book3/yomesenn.iba	0	3,103,21,8	#ffffff
+Main_Zukan_book3/yomesenn.iba	0	1,3,30,28	keep	covertiny 5 #ffffff #c6006b:1	MAKI\nMASATO\nSATOSHI\nGOMA
+Main_Zukan_book3/yomesenn.iba	0	1,45,52,26	keep	cover 13 #de007b #ffffff:1	A Thousand\nBrides!
+Main_Zukan_book3/yomesenn.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO

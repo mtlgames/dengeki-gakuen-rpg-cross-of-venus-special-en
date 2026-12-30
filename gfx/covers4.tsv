@@ -1,0 +1,184 @@
+# picture	frames	rect	erase	style	text	box
+Main_Zukan_book/bokuseka.iba	0	40,1,6,13	#ffffff
+Main_Zukan_book/bokuseka.iba	0	46,1,14,17	#ffffff
+Main_Zukan_book/bokuseka.iba	0	40,22,10,18	#ffffff
+Main_Zukan_book/bokuseka.iba	0	60,1,18,36	#ffffff
+Main_Zukan_book/bokuseka.iba	0	50,31,13,4	#ffffff
+Main_Zukan_book/bokuseka.iba	0	73,35,5,30	#ffffff
+Main_Zukan_book/bokuseka.iba	0	62,35,13,30	ink:#dfb449+#fbf8f3+#2c1725+#eec880+#725c4f+#512339:0:50
+Main_Zukan_book/bokuseka.iba	0	58,36,20,30	ink:#debd73+#ffe7a5+#a58c52+#d6b563+#efb531+#ffefc6+#ffde94+#ef9c63:1:26
+Main_Zukan_book/bokuseka.iba	0	1,2,11,37	#ffffff
+Main_Zukan_book/bokuseka.iba	0	12,7,4,14	#ffffff
+Main_Zukan_book/bokuseka.iba	0	1,103,18,8	#ffffff
+Main_Zukan_book/bokuseka.iba	0	39,1,38,48	keep	cover 11 #841042 #f7c66b:1	The One\nWho\nProtects\nMy World	39,1,38,48
+Main_Zukan_book/bokuseka.iba	0	0,90,78,7	keep	covertiny 5 #312121 -	Nagaru Tanigawa	0,90,78,7
+Main_Zukan_book/bokuseka.iba	0	0,97,78,7	keep	covertiny 5 #8c424a -	Akifumi Orizawa	0,97,78,7
+Main_Zukan_book/bokuseka.iba	0	2,103,54,8	keep	covertiny 5 #312121 #ffffff:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/boogiepop.iba	0	61,0,17,96	#efefe7
+Main_Zukan_book/boogiepop.iba	0	0,0,20,56	#efefe7
+Main_Zukan_book/boogiepop.iba	0	0,61,22,13	#e7e7e7
+Main_Zukan_book/boogiepop.iba	0	1,102,19,9	#e7e7e7
+Main_Zukan_book/boogiepop.iba	0	62,2,14,96	keep	coverdown 13 #313163 #ffffff:1	Boogiepop and Others	62,2,14,96
+Main_Zukan_book/boogiepop.iba	0	0,59,27,14	keep	covertiny 5 #313163 #ffffff:1	Kouhei\nKadono	0,59,27,14
+Main_Zukan_book/boogiepop.iba	0	0,74,23,14	keep	covertiny 5 #635263 #ffffff:1	Kouji\nOgata	0,74,23,14
+Main_Zukan_book/boogiepop.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #312110:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/brightlights.iba	0	69,1,9,66	ink:#cec3bd+#716c67+#b1816a+#f5f0f0+#9e9791+#ce9867:0:35
+Main_Zukan_book/brightlights.iba	0	1,1,19,67	ink:#c4b3ab+#766756+#f5f1f1+#9c948f+#7b7373+#ded7d4:0:35
+Main_Zukan_book/brightlights.iba	0	2,104,19,7	ink:#906e57+#e8e0de+#d6b39c+#d1844f+#9c8b80+#bc311a:0:35
+Main_Zukan_book/brightlights.iba	0	1,2,76,28	keep	cover 13 #efefe7 #211008:1	Bright Lights,\nHoly Land	1,2,76,28
+Main_Zukan_book/brightlights.iba	0	1,32,40,14	keep	covertiny 5 #efefe7 #211008:1	Hideyuki\nFuruhashi	1,32,40,14
+Main_Zukan_book/brightlights.iba	0	42,32,36,14	keep	covertiny 5 #efefe7 #211008:1	Shigeki\nMaeshima	42,32,36,14
+Main_Zukan_book/brightlights.iba	0	2,103,54,8	keep	covertiny 5 #efefe7 #211008:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/bsb.iba	0	55,3,21,11	ink:#504f50+#6e6b70:1:25
+Main_Zukan_book/bsb.iba	0	5,104,18,7	ink:#525253+#de2129+#b2adac+#da6767+#7b7578+#342c34:1:20
+Main_Zukan_book/bsb.iba	0	46,2,31,14	keep	covertiny 5 #ffffff #423142:1	Tsukasa\nSuo	46,2,31,14
+Main_Zukan_book/bsb.iba	0	46,16,31,8	keep	covertiny 5 #ffffff #423142:1	Chiyoko	46,16,31,8
+Main_Zukan_book/bsb.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #423142:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/c3.iba	0	20,19,11,13	#ffffff
+Main_Zukan_book/c3.iba	0	14,20,6,12	ink:#f7caca+#ef8494+#f2a6b1+#f4b2c6+#ef949e+#f7c6d6:0:16
+Main_Zukan_book/c3.iba	0	10,45,7,30	ink:#ef6573+#ed3a40:1:30
+Main_Zukan_book/c3.iba	0	6,104,15,7	ink:#cfaec8+#e72929+#4c515c+#88827e+#ef6068+#aa95b0:1:30
+Main_Zukan_book/c3.iba	0	13,22,25,8	keep	covertiny 5 #f74a73 #ffffff:1	C-Cube	13,22,25,8
+Main_Zukan_book/c3.iba	0	2,48,27,14	keep	covertiny 5 #941052 #ffffff:1	Hazuki\nMinase	2,48,27,14
+Main_Zukan_book/c3.iba	0	2,103,54,8	keep	covertiny 5 #42424a #ffffff:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/customchild.iba	0	2,4,70,19	ink:#efa5b5+#846b6b+#c68c84:1:35
+Main_Zukan_book/customchild.iba	0	54,24,23,7	ink:#9cc3c7+#c8d9d3+#76c8d7+#bbc4c4:1:25
+Main_Zukan_book/customchild.iba	0	60,104,16,6	#eff7f7
+Main_Zukan_book/customchild.iba	0	0,0,76,24	ink:#de94b5+#a5738c+#8c6384+#b57363+#944a42:1:30
+Main_Zukan_book/customchild.iba	0	0,14,7,22	ink:#e79cbd+#8c6384+#ce8cad:1:30
+Main_Zukan_book/customchild.iba	0	6,2,68,28	keep	cover 15 #efa5b5 #000000:1	Custom\nChild	6,2,68,28
+Main_Zukan_book/customchild.iba	0	46,30,31,14	keep	covertiny 5 #f7fff7 #082121:1	Yukako\nKabei	46,30,31,14
+Main_Zukan_book/customchild.iba	0	23,103,54,8	keep	covertiny 5 #f7fff7 #000000:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book/daburuburiddo1.iba	0	0,40,66,46	ink:#9c3931+#6b3929+#420808+#8c5239+#a54231+#735242+#731821:1:24
+Main_Zukan_book/daburuburiddo1.iba	0	2,65,26,9	ink:#bd6342+#ce6b63+#ad5a42:1:24
+Main_Zukan_book/daburuburiddo1.iba	0	7,102,18,8	ink:#d65221+#f7a542+#212129+#424a73+#293163+#c68c6b+#ad634a:1:35
+Main_Zukan_book/daburuburiddo1.iba	0	2,48,62,32	keep	cover 16 #8c2929 #ffffff:1	Double\nBrid	2,48,62,32
+Main_Zukan_book/daburuburiddo1.iba	0	0,82,36,14	keep	covertiny 5 #ffffff #522929:1	Erika\nNakamura	0,82,36,14
+Main_Zukan_book/daburuburiddo1.iba	0	2,103,54,8	keep	covertiny 5 #212129 #ffffff:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/dannsyou.iba	0	2,2,28,57	#ffffff
+Main_Zukan_book/dannsyou.iba	0	28,10,3,24	#ffffff
+Main_Zukan_book/dannsyou.iba	0	9,59,12,15	ink:#c62942+#946363+#732139+#b58484:1:35
+Main_Zukan_book/dannsyou.iba	0	3,103,20,8	#ffffff
+Main_Zukan_book/dannsyou.iba	0	68,2,10,23	#ffffff
+Main_Zukan_book/dannsyou.iba	0	2,2,14,92	keep	coverdown 13 #292929 #ffffff:1	Fragmentary Grimm	2,2,14,92
+Main_Zukan_book/dannsyou.iba	0	16,2,13,62	keep	coverdown 13 #c62942 #ffffff:1	Cinderella	16,2,13,62
+Main_Zukan_book/dannsyou.iba	0	46,2,30,14	keep	covertiny 5 #292929 #ffffff:1	Gakuto\nCoda	46,2,30,14
+Main_Zukan_book/dannsyou.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #101010:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/dengekiaegis5.iba	0	2,1,76,30	#ffffff
+Main_Zukan_book/dengekiaegis5.iba	0	31,29,47,12	#ffffff
+Main_Zukan_book/dengekiaegis5.iba	0	2,31,10,7	#ffffff
+Main_Zukan_book/dengekiaegis5.iba	0	3,103,18,8	#ffffff
+Main_Zukan_book/dengekiaegis5.iba	0	2,2,74,34	keep	cover 16 #426394 #ffffff:1	Dengeki!!\nAegis 5	2,2,74,34
+Main_Zukan_book/dengekiaegis5.iba	0	0,93,78,7	keep	covertiny 5 #6b2142 -	Nagaru Tanigawa	0,93,78,7
+Main_Zukan_book/dengekiaegis5.iba	0	2,103,54,8	keep	covertiny 5 #422942 -	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/densitosi.iba	0	32,2,22,2	#f7f7ef
+Main_Zukan_book/densitosi.iba	0	32,4,22,6	#080808
+Main_Zukan_book/densitosi.iba	0	34,22,20,5	#080808
+Main_Zukan_book/densitosi.iba	0	2,9,9,9	#e78431
+Main_Zukan_book/densitosi.iba	0	68,17,7,6	#080808
+Main_Zukan_book/densitosi.iba	0	56,103,20,7	ink:#b53129+#2e4c52+#4d5b64+#8c395a:1:25
+Main_Zukan_book/densitosi.iba	0	68,16,7,8	keep	covertiny 5 #ffffff -	1	68,16,7,8
+Main_Zukan_book/densitosi.iba	0	22,3,56,8	keep	covertiny 5 #ffffff #080808:1	City Series	22,3,56,8
+Main_Zukan_book/densitosi.iba	0	6,22,72,7	keep	covertiny 5 #ffffff #080808:1	Electro-Word City	6,22,72,7
+Main_Zukan_book/densitosi.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #080808:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book/dhietti.iba	0	0,59,1,2	#ffffff
+Main_Zukan_book/dhietti.iba	0	1,51,76,21	ink:#e463a5+#e7118c+#b4524f+#cd3478:1:35
+Main_Zukan_book/dhietti.iba	0	58,103,19,8	#ffffff
+Main_Zukan_book/dhietti.iba	0	52,50,22,13	ink:#e7bd7b+#dead21+#efef5a+#efe708:1:25
+Main_Zukan_book/dhietti.iba	0	8,52,64,14	keep	cover 16 #e70884 #ffffff:1	D.H.A.	8,52,64,14
+Main_Zukan_book/dhietti.iba	0	8,66,64,8	keep	covertiny 5 #e70884 #ffffff:1	Rin Yuuki	8,66,64,8
+Main_Zukan_book/dhietti.iba	0	23,103,54,8	keep	covertiny 5 #4a424a -	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book/dhurarara.iba	0	15,0,53,28	ink:#90792f+#eabe0a+#e69f57+#e36b16:1:50
+Main_Zukan_book/dhurarara.iba	0	4,103,20,8	ink:#ce0d1c+#b3b4b6+#858c8c:1:30
+Main_Zukan_book/dhurarara.iba	0	10,4,66,18	keep	cover 16 #f7d610 #212121:1	Durarara!!	10,4,66,18
+Main_Zukan_book/dhurarara.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #212121:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/dokuro.iba	0	2,12,16,58	ink:#e71021+#524a4a:1:50
+Main_Zukan_book/dokuro.iba	0	17,2,11,44	ink:#a8a29f+#f7de08+#555050+#b6a262+#7f7773+#f1c060:1:40
+Main_Zukan_book/dokuro.iba	0	68,2,9,32	ink:#b6ae7d+#dec937+#837e77:1:50
+Main_Zukan_book/dokuro.iba	0	58,103,19,7	ink:#82484a+#373c3c+#d83c2b+#554d4d:1:16
+Main_Zukan_book/dokuro.iba	0	1,8,16,74	keep	coverdown 13 #e71021 #f7efef:1	Dokuro-chan	1,8,16,74
+Main_Zukan_book/dokuro.iba	0	17,1,13,84	keep	coverdown 12 #f7d621 #101010:1	Bludgeoning Angel	17,1,13,84
+Main_Zukan_book/dokuro.iba	0	48,1,30,14	keep	covertiny 5 #ffffff #101010:1	Masaki\nOkayu	48,1,30,14
+Main_Zukan_book/dokuro.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #101010:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book/dragonbuster.iba	0	1,13,18,8	ink:#8c7384+#71696a+#a5949c+#736ba5+#7b5a8c+#8c849c:1:8
+Main_Zukan_book/dragonbuster.iba	0	53,25,25,13	ink:#988b9b+#6e6669+#76639a+#d6b5bd+#8c7384+#b8a8ab:1:16
+Main_Zukan_book/dragonbuster.iba	0	3,96,13,14	#e7314a
+Main_Zukan_book/dragonbuster.iba	0	56,103,20,7	ink:#a55351+#916b70+#d00c2d:1:35
+Main_Zukan_book/dragonbuster.iba	0	1,23,40,22	keep	covertiny 5 #ffefe7 #100810:1	Seven\nDynasties\nof Ryuban	1,23,40,22
+Main_Zukan_book/dragonbuster.iba	0	42,23,36,14	keep	covertiny 5 #ffefe7 #100810:1	Mizuhito\nAkiyama	42,23,36,14
+Main_Zukan_book/dragonbuster.iba	0	40,38,38,14	keep	covertiny 5 #ffefe7 #100810:1	Yo\nFujishiro	40,38,38,14
+Main_Zukan_book/dragonbuster.iba	0	3,96,13,14	keep	covertiny 5 #ffefe7 -	Ryu\nban	3,96,13,14
+Main_Zukan_book/dragonbuster.iba	0	23,103,54,8	keep	covertiny 5 #ffefe7 #100810:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book/dreamknocker.iba	0	3,4,60,19	ink:#44314a+#bd484a+#0c0411+#891a2d:1:35
+Main_Zukan_book/dreamknocker.iba	0	2,20,21,15	#ffffff
+Main_Zukan_book/dreamknocker.iba	0	3,103,13,8	ink:#7b5a6b+#c62939+#5a5a8c:1:8
+Main_Zukan_book/dreamknocker.iba	0	62,0,16,13	#ffffff
+Main_Zukan_book/dreamknocker.iba	0	1,3,76,17	keep	cover 14 #292142 #ffffff:1	Dream Knocker	1,3,76,17
+Main_Zukan_book/dreamknocker.iba	0	1,20,50,22	keep	coverslim 10 #a52131 #ffffff:1	Choco's Bizarre\nSchool Festival	1,20,50,22
+Main_Zukan_book/dreamknocker.iba	0	1,86,30,8	keep	covertiny 5 #ffffff #292142:1	Mikage	1,86,30,8
+Main_Zukan_book/dreamknocker.iba	0	1,95,60,8	keep	covertiny 5 #ffffff #292142:1	Sana Wakatsuki	1,95,60,8
+Main_Zukan_book/dreamknocker.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #292142:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/duansurk.iba	0	0,0,60,19	#c6bd8c
+Main_Zukan_book/duansurk.iba	0	60,0,18,13	#bdb58c
+Main_Zukan_book/duansurk.iba	0	1,19,23,11	#c6bd8c
+Main_Zukan_book/duansurk.iba	0	25,17,34,4	ink:#3f2f30+#815539+#54585e+#603f35:0:25
+Main_Zukan_book/duansurk.iba	0	60,105,17,5	ink:#89816e+#463e3f:0:30
+Main_Zukan_book/duansurk.iba	0	60,13,18,8	ink:#514542+#e89129:1:35
+Main_Zukan_book/duansurk.iba	0	1,64,27,12	ink:#525a63+#312931+#63636b+#5a4a42+#6b6352:1:24
+Main_Zukan_book/duansurk.iba	0	22,18,38,5	ink:#524239+#6b3129+#8c3929+#312931+#c63931+#7b5a39+#63636b+#c67b29+#a5845a+#6b6352+#ad6b39+#ce7b5a+#c69452:0:24
+Main_Zukan_book/duansurk.iba	0	1,1,76,20	keep	cover 17 #e79431 #42424a:1	Duan Surk	1,1,76,20
+Main_Zukan_book/duansurk.iba	0	1,20,66,23	keep	coverslim 10 #c62121 #efe7de:1	The Witch's Forest,\nPart 1	1,20,66,23
+Main_Zukan_book/duansurk.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #42424a:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book/eag.iba	0	56,45,19,10	ink:#424242+#6b636b+#b5b5b5+#c6b5b5+#d6cec6+#ad8484:1:35
+Main_Zukan_book/eag.iba	0	31,100,24,10	#101010
+Main_Zukan_book/eag.iba	0	40,48,37,14	keep	covertiny 5 #101010 #ffffff:1	Jin\nShibamura	40,48,37,14
+Main_Zukan_book/eag.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #101010:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book/egcombat.iba	0	0,0,76,29	ink:#f7a521+#d67b21+#f7bd21+#e7c652+#c69c29:1:30
+Main_Zukan_book/egcombat.iba	0	66,38,10,34	ink:#947b29+#c69c29+#846321+#d6bd4a+#dead31+#f7ce29+#efd66b+#d6946b:1:22
+Main_Zukan_book/egcombat.iba	0	74,27,3,13	rows
+Main_Zukan_book/egcombat.iba	0	27,103,24,8	ink:#842129+#bd6b63+#a55a39+#de8c8c+#b53921+#732121:1:30
+Main_Zukan_book/egcombat.iba	0	1,3,76,24	keep	cover 18 #ffb521 #211021:1	E.G. Combat	1,3,76,24
+Main_Zukan_book/egcombat.iba	0	1,94,76,8	keep	covertiny 5 #ffffff #211021:1	Mizuhito Akiyama	1,94,76,8
+Main_Zukan_book/egcombat.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #211021:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book/gakkouwodeyou.iba	0	1,1,7,17	#ffffff
+Main_Zukan_book/gakkouwodeyou.iba	0	28,11,13,14	ink:#f2b0c9+#fdfbfb+#f1d5dd+#d6cece:0:20
+Main_Zukan_book/gakkouwodeyou.iba	0	42,1,10,29	#ffffff
+Main_Zukan_book/gakkouwodeyou.iba	0	52,2,4,28	ink:#de8c29+#7388b5+#6f677b+#8c8494+#566fa9+#5e7bb5:0:8
+Main_Zukan_book/gakkouwodeyou.iba	0	39,1,3,29	ink:#73718e+#f1991d+#a9b5ce+#86aad3+#4a639c+#7c90b5:1:20
+Main_Zukan_book/gakkouwodeyou.iba	0	28,29,16,45	#ffffff
+Main_Zukan_book/gakkouwodeyou.iba	0	44,29,8,18	ink:#f39c1c+#f7d6de+#9c7b6b+#ce8c4a+#e59229+#bd8452:1:8
+Main_Zukan_book/gakkouwodeyou.iba	0	41,1,2,29	#ffffff
+Main_Zukan_book/gakkouwodeyou.iba	0	27,27,15,4	#ffffff
+Main_Zukan_book/gakkouwodeyou.iba	0	24,29,5,16	ink:#f39c1c+#e49129:1:8
+Main_Zukan_book/gakkouwodeyou.iba	0	3,103,19,8	#f7b510
+Main_Zukan_book/gakkouwodeyou.iba	0	2,60,74,31	keep	cover 15 #ffb510 #424a73:1	Let's Get Out\nof School!	2,60,74,31
+Main_Zukan_book/gakkouwodeyou.iba	0	1,90,76,12	keep	coverslim 9 #424a73 #ffffff:1	Escape from The School	1,90,76,12
+Main_Zukan_book/gakkouwodeyou.iba	0	12,0,66,7	keep	covertiny 5 #424a73 #ffffff:1	Nagaru Tanigawa	12,0,66,7
+Main_Zukan_book/gakkouwodeyou.iba	0	2,103,54,8	keep	covertiny 5 #522921 #ffffff:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/gakuennkino.iba	0	1,1,24,74	ink:#84a3bf+#005184+#3473a5:1:35
+Main_Zukan_book/gakuennkino.iba	0	61,2,16,33	#ffffff
+Main_Zukan_book/gakuennkino.iba	0	3,103,19,8	#ffffff
+Main_Zukan_book/gakuennkino.iba	0	2,2,20,80	keep	coverdown 16 #004273 #ffffff:1	Gakuen Kino	2,2,20,80
+Main_Zukan_book/gakuennkino.iba	0	44,1,34,14	keep	covertiny 5 #314242 #ffffff:1	Keiichi\nSigsawa	44,1,34,14
+Main_Zukan_book/gakuennkino.iba	0	40,16,38,14	keep	covertiny 5 #314242 #ffffff:1	Kouhaku\nKuroboshi	40,16,38,14
+Main_Zukan_book/gakuennkino.iba	0	2,103,54,8	keep	covertiny 5 #314242 -	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/garuguru.iba	0	1,2,68,28	ink:#9f217d+#cc7fb3+#905d49+#a2627c+#be5190+#cc1979:1:30
+Main_Zukan_book/garuguru.iba	0	66,2,11,21	#5a6363
+Main_Zukan_book/garuguru.iba	0	18,103,20,8	ink:#c63139+#1e1e1e+#50525a+#37333a:1:16
+Main_Zukan_book/garuguru.iba	0	1,3,68,18	keep	cover 16 #d61073 #ffffff:1	Garu-Guru!	1,3,68,18
+Main_Zukan_book/garuguru.iba	0	69,10,8,8	keep	covertiny 5 #d61073 #ffffff:1	1	69,10,8,8
+Main_Zukan_book/garuguru.iba	0	1,20,74,12	keep	coverslim 11 #ad2184 #ffffff:1	Dancing Beast Night	1,20,74,12
+Main_Zukan_book/garuguru.iba	0	50,32,28,14	keep	covertiny 5 #ffffff #292931:1	Ryohgo\nNarita	50,32,28,14
+Main_Zukan_book/garuguru.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #292931:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/ginirofuwari.iba	0	10,3,62,24	#ffffff
+Main_Zukan_book/ginirofuwari.iba	0	3,103,19,8	#ffffff
+Main_Zukan_book/ginirofuwari.iba	0	2,3,74,17	keep	cover 14 #848c8c -	Softly Silver	2,3,74,17
+Main_Zukan_book/ginirofuwari.iba	0	0,19,78,7	keep	covertiny 5 #848c8c -	Mamizu Arisawa	0,19,78,7
+Main_Zukan_book/ginirofuwari.iba	0	0,26,78,7	keep	covertiny 5 #94a5b5 -	Fue	0,26,78,7
+Main_Zukan_book/ginirofuwari.iba	0	2,103,54,8	keep	covertiny 5 #525263 -	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book/hanitora.iba	0	4,46,66,29	ink:#e38c9c+#ffcc00+#f1be82+#e54180+#ebbac1+#f49d35:1:40
+Main_Zukan_book/hanitora.iba	0	55,3,21,17	#ffffff
+Main_Zukan_book/hanitora.iba	0	3,48,72,34	keep	cover 17 #d6526b #ffffff:1	Bashful\nTriangle	3,48,72,34
+Main_Zukan_book/hanitora.iba	0	43,1,34,14	keep	covertiny 5 #944a6b #ffffff:1	Yusaku\nIgarashi	43,1,34,14
+Main_Zukan_book/hanitora.iba	0	48,16,29,8	keep	covertiny 5 #944a6b #ffffff:1	Mizuki	48,16,29,8
+Main_Zukan_book/hanitora.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #212142:1	DENGEKI BUNKO	23,103,54,8

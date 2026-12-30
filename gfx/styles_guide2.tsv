@@ -24,4 +24,5 @@ guide2_tinyicon	FiraSansExtraCondensed-Bold.ttf	7.5	#d6c66b	-	c	0.7	7	0
 guide2_thumb	FiraSansExtraCondensed-Bold.ttf	5.5	#f7f7f7	-	c	0.55	5	0
 guide2_thumbgold	FiraSansExtraCondensed-Bold.ttf	5.5	#d6a531	-	c	0.55	5	0
 guide2_thumbdark	FiraSansExtraCondensed-Bold.ttf	5.5	#181000	-	c	0.55	5	0
-guide2_thumbrow	FiraSansExtraCondensed-Bold.ttf	4.8	#e7e7de	-	l	0.55	4	0
+guide2_pix	tiny	5	#e7e7de	-	l	1	6	0
+guide2_pixicon	tiny	5	#d6c65a	-	c	1	6	0

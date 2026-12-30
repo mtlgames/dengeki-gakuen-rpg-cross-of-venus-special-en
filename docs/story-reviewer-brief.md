@@ -10,7 +10,10 @@ Read-only: no edits, no git, no other agents, no web. Your last message is the r
 - `docs/synopsis.md` (plot; the paragraph for this chapter and its neighbours), `docs/story-notes.md` (who is who, late
   reveals, puzzle rulings: those are decided), `docs/style-reference.md` (voice per character), `glossary.md`.
 - English is stored unwrapped; the build wraps it. A box holds 3 lines of about 36 letters, so short wordings are often
-  deliberate. Script files hold branches and optional talks after each other: a jump between scenes is not an error.
+  deliberate.
+- A `## label` line opens each scene and says when the player meets it, or that it is a branch ("If yes", "If lost"), an
+  alternative ending, a repeat, a return visit or an optional talk. Scenes that follow each other but exclude each other
+  are no contradiction, and a jump to another scene is not an error. `(place uncertain)`: the order there is a guess.
 
 ## Judge, across the whole chapter
 - Continuity: each line follows from the one before; setups, callbacks and references back are kept; who knows what

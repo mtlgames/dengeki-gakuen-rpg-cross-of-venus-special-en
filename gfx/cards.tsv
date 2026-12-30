@@ -174,7 +174,7 @@ btl_help/syo_ef10.bpg	0	42,3,11,74	#dece73	cards_name	Ars Magna	43,4,11,72
 btl_help/syo_ef11.bpg	0	41,3,12,74	#c6a500			41,3,12,74
 btl_help/syo_ef11.bpg	0	42,3,11,74	#dece73	cards_name	Black Wings	43,4,11,72
 btl_help/syo_ef12.bpg	0	41,3,12,74	#c6a500			41,3,12,74
-btl_help/syo_ef12.bpg	0	42,3,11,74	#dece73	cards_name	Beyond Science	43,4,11,72
+btl_help/syo_ef12.bpg	0	42,3,11,74	#dece73	cards_two	What Science\nCan't Explain	42,4,11,72
 btl_help/syo_ef13.bpg	0	41,3,12,74	#c6a500			41,3,12,74
 btl_help/syo_ef13.bpg	0	42,3,11,74	#dece73	cards_name	Blind Spot Slash	43,4,11,72
 btl_help/syo_ef14.bpg	0	41,3,12,74	#c6a500			41,3,12,74
@@ -182,7 +182,7 @@ btl_help/syo_ef14.bpg	0	42,3,11,74	#dece73	cards_name	Cardboard House	43,4,11,72
 btl_help/syo_ef15.bpg	0	41,3,12,74	#c6a500			41,3,12,74
 btl_help/syo_ef15.bpg	0	42,3,11,74	#dece73	cards_long	Minori's Judgment	43,4,11,72
 btl_help/syo_ef16.bpg	0	41,3,12,74	#c6a500			41,3,12,74
-btl_help/syo_ef16.bpg	0	42,3,11,74	#dece73	cards_long	Science-Frozen Shadow	43,4,11,72
+btl_help/syo_ef16.bpg	0	42,3,11,74	#dece73	cards_two	Shadow Frozen\nby Science's Sound	42,4,11,72
 btl_help/syo_ef17.bpg	0	41,3,12,74	#c6a500			41,3,12,74
 btl_help/syo_ef17.bpg	0	42,3,11,74	#dece73	cards_name	Howl	43,4,11,72
 btl_help/syo_ef18.bpg	0	41,3,12,74	#c6a500			41,3,12,74
@@ -368,7 +368,7 @@ Main_Zukan_card1/syo_ef10.iba	0	42,3,11,74	#dece73	cards_name	Ars Magna	43,4,11,
 Main_Zukan_card1/syo_ef11.iba	0	41,3,12,74	#c6a500			41,3,12,74
 Main_Zukan_card1/syo_ef11.iba	0	42,3,11,74	#dece73	cards_name	Black Wings	43,4,11,72
 Main_Zukan_card1/syo_ef12.iba	0	41,3,12,74	#c6a500			41,3,12,74
-Main_Zukan_card1/syo_ef12.iba	0	42,3,11,74	#dece73	cards_name	Beyond Science	43,4,11,72
+Main_Zukan_card1/syo_ef12.iba	0	42,3,11,74	#dece73	cards_two	What Science\nCan't Explain	42,4,11,72
 Main_Zukan_card1/syo_ef13.iba	0	41,3,12,74	#c6a500			41,3,12,74
 Main_Zukan_card1/syo_ef13.iba	0	42,3,11,74	#dece73	cards_name	Blind Spot Slash	43,4,11,72
 Main_Zukan_card1/syo_ef14.iba	0	41,3,12,74	#c6a500			41,3,12,74
@@ -376,7 +376,7 @@ Main_Zukan_card1/syo_ef14.iba	0	42,3,11,74	#dece73	cards_name	Cardboard House	43
 Main_Zukan_card1/syo_ef15.iba	0	41,3,12,74	#c6a500			41,3,12,74
 Main_Zukan_card1/syo_ef15.iba	0	42,3,11,74	#dece73	cards_long	Minori's Judgment	43,4,11,72
 Main_Zukan_card1/syo_ef16.iba	0	41,3,12,74	#c6a500			41,3,12,74
-Main_Zukan_card1/syo_ef16.iba	0	42,3,11,74	#dece73	cards_long	Science-Frozen Shadow	43,4,11,72
+Main_Zukan_card1/syo_ef16.iba	0	42,3,11,74	#dece73	cards_two	Shadow Frozen\nby Science's Sound	42,4,11,72
 Main_Zukan_card1/syo_ef17.iba	0	41,3,12,74	#c6a500			41,3,12,74
 Main_Zukan_card1/syo_ef17.iba	0	42,3,11,74	#dece73	cards_name	Howl	43,4,11,72
 Main_Zukan_card1/syo_ef18.iba	0	41,3,12,74	#c6a500			41,3,12,74

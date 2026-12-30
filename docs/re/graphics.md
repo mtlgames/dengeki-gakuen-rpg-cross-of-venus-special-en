@@ -103,8 +103,8 @@ Items marked **[SP-NEW]** or **[SP-CHG]** differ from Base (`CX9J`).
 | Pack / File | Count | Description | Proposed Handling |
 |---|---:|---|---|
 | `Main_Zukan_card1.pack` (`.iba`) + `btl_help.pack` (`.bpg`) | 100 pairs (200 files) | Ability cards (`hoj_ef01..15`, `kai_ef01..07`, `kou_ef01..20`, `sou_ef01..37`, `syo_ef01..20`, `tok_ef01`) with **vertical Japanese skill name down right edge**; **4 changed in Special** (`sou_ef04`, `sou_ef27`, `sou_ef28`, `syo_ef16`) | In scope (batch-generate both `.iba` and `.bpg` twins from translated card names in Phase 6) |
-| `Main_Zukan_book{,2,3}.pack` | **258** `.iba` (86+86+86; Base had 220) | Published Japanese Dengeki Bunko light novel cover art thumbnails (80×112) | Original Japanese book cover artwork (non-blocking note for owner; default keep original book covers) |
-| `Main_Zukan_card2.pack` (`c_01..31`) & `Main_Zukan_card3.pack` (`u_01..83`) | 31 + **83** = 114 `.iba` (Base had 31+98=129) | Core & Unit cards — miniaturized Japanese novel cover art inside card frames | Same as book covers above (default keep original cover art) |
+| `Main_Zukan_book{,2,3}.pack` | **258** `.iba` (86+86+86; Base had 220) | Published Japanese Dengeki Bunko light novel cover art thumbnails (80×112) | Titles, authors and publisher lettered in English, groups `covers1` to `covers14` (§4) |
+| `Main_Zukan_card2.pack` (`c_01..31`) & `Main_Zukan_card3.pack` (`u_01..83`) | 31 + **83** = 114 `.iba` (Base had 31+98=129) | Core & Unit cards — miniaturized Japanese novel cover art inside card frames | Take over the English of their cover, group `covercards` (§4) |
 
 ### H. Graphics Already English / No Japanese Text (**verified**)
 - `Main_Menu.pack`: `LBN_GW.iba`, `LicensedByNintendo_GrayWhite.iba` **[SP-NEW]**, `game_over.iba`, `mn_con.iba`, `start_press.iba`, `start_wait.iba`, `amw_logo.iba`, `pj_logo.iba`, `MobiclipBlackForBackground.iba`
@@ -130,11 +130,23 @@ Items marked **[SP-NEW]** or **[SP-CHG]** differ from Base (`CX9J`).
 ---
 
 ## 4. Redraws (Phase 6)
-- `gfx/survey.tsv` is the full list: every picture with Japanese in it, redrawn or `kept` with a reason.
-  `python -X utf8 tools/redraw.py check` fails on a picture with neither, and on a label that doesn't fit.
+- `gfx/survey.tsv` is the full list of pictures and videos with lettering that was or looked Japanese. States: `redraw` (group),
+  `video` (table in `gfx/video/`), `none` (nothing Japanese to see, with the reason), `unused` (never loaded, with the reason),
+  `japanese` (left as it is; needs a ruling of the owner in `docs/decisions.md` that names it; there is none today).
+  `python -X utf8 tools/redraw.py check` fails on anything else, on a label that doesn't fit and on art turned see-through.
+  `python -X utf8 tools/labels.py` compares the names on pictures with the script, and the 100 ability cards (encyclopedia and
+  battle copy) with the name in the card's own record.
 - Recipes are `gfx/<group>.tsv`, looks are `gfx/styles_<group>.tsv`. `tools/redraw.py sheet REGEX --out FILE` shows before
   and after. `tools/gfxdiff.py` says which pictures are the same as the base game's, moved, changed or new.
 - Special's own groups: `special` (logos, settings, cards, Scene Replay, boss select), `casino` (the four card games),
   `signs` (lettering inside the 3D map textures: gate plates, notices, the chapter 5 wall plates and the chapter 6 floor).
-- Kept as printed, open question for the owner: book covers, Core and Unit card art, and map posters of published art.
+- Book covers: `covers1` to `covers8` were taken over from the base game (same books, new scans, so the erase colours were
+  fitted again), `covers9` to `covers14` are Special's own books. `covercards`: `cover:pack/file:x,y,scale` in `tools/redraw.py`
+  copies a cover's repair and words onto the smaller card; about 30 cards are lettered by hand instead.
+- `posters`: book posters in the festival classroom and the Comiket hall. Two of them and one checkered poster show no
+  legible lettering in the original (`none` in the survey).
+- The opening (`tools/opening.py`, words in `gfx/video/opening.tsv`): the line above the logo, the katakana under it, eleven
+  move names, the attribute icons and the heading of the club form. Its pictures are the base game's at 1.5 times the
+  number (30 instead of 20 a second), except the logo, which is Special's. Only the stretches with a changed word are
+  encoded again.
 - Not seen yet on the 3D models: the `signs` pictures. Phase 8 looks at them in game.

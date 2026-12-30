@@ -311,12 +311,15 @@ Main_Gakuen_Sub/mn28_15_1.iba	0	160,75,10,3	flat	guide2_thumbgold	Grow	158,73,14
 Main_Gakuen_Sub/mn28_15_1.iba	0	173,75,11,3	flat	guide2_thumbgold	Deck	171,73,15,7
 Main_Gakuen_Sub/mn28_15_1.iba	0	149,81,10,3	flat	guide2_thumbdark	Card Name	141,80,26,5
 Main_Gakuen_Sub/mn28_15_1.iba	0	178,81,6,3	flat	guide2_thumbdark	Type	176,80,10,5
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,85,37,4	#100800	guide2_thumbrow	A Certain Magical Index	137,85,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,89,37,4	#100800	guide2_thumbrow	Fragmentary Grimm	137,89,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,93,37,4	#100800	guide2_thumbrow	The Devil's Ally	137,93,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,98,37,4	#100800	guide2_thumbrow	Inukami!	137,98,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,102,37,4	#100800	guide2_thumbrow	Kieli	137,102,36,4
-Main_Gakuen_Sub/mn28_15_1.iba	0	135,106,37,4	#100800	guide2_thumbrow	Shakugan no Shana	137,106,36,4
+Main_Gakuen_Sub/mn28_15_1.iba	0	135,85,38,25	#100800
+Main_Gakuen_Sub/mn28_15_1.iba	0	178,83,7,15	#100800
+Main_Gakuen_Sub/mn28_15_1.iba	0	178,101,7,9	#100800
+Main_Gakuen_Sub/mn28_15_1.iba	0	137,85,36,5	keep	guide2_pix	Kieli
+Main_Gakuen_Sub/mn28_15_1.iba	0	178,85,7,5	keep	guide2_pixicon	L
+Main_Gakuen_Sub/mn28_15_1.iba	0	137,92,36,5	keep	guide2_pix	Inukami!
+Main_Gakuen_Sub/mn28_15_1.iba	0	178,92,7,5	keep	guide2_pixicon	M
+Main_Gakuen_Sub/mn28_15_1.iba	0	137,102,36,5	keep	guide2_pix	Toradora!
+Main_Gakuen_Sub/mn28_15_1.iba	0	178,102,7,5	keep	guide2_pixicon	N
 Main_Gakuen_Sub/mn28_15_1.iba	0	20,147,220,32	blank:mn28_01_1.iba		
 Main_Gakuen_Sub/mn28_15_1.iba	0	20,131,220,16	ink:#181000:1:70	guide2_body	There are 4 attributes in all.\nEvery character and Dengeki Card\nhas one.	28,132,216,43
 Main_Gakuen_Sub/mn28_15_2.iba	0	34,9,150,13	flat	guide2_head	15. Attributes	38,8,160,15

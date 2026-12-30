@@ -16,6 +16,7 @@ from entext import ascii_form, layout_problems, plain, punctuation
 BOXES = {"fighter", "battle-name", "battle-Item", "card-name", "CardList", "shop-name", "theme", "item-name", "key-name",
          "skill-name", "books", "book-title", "series", "CharacterList", "character", "speaker", "default",
          "Gakuen_TanpenSelect"}
+ROW = re.compile(r"[A-Z]\d{5}")
 
 
 def key(text):
@@ -28,8 +29,9 @@ def table():
     for line in (ROOT / "script/names.txt").read_text("utf8").splitlines():
         if line and not line.startswith("# "):
             jp, *name = line.split(" = ")
-            box, _, rest = jp.partition(":")  # "battle-Item:JP = English" holds for that box only
-            jp = f"{box}:{key(rest)}" if rest and box in BOXES else key(jp)
+            # "battle-Item:JP = English" holds for that box only, "B00117:JP = English" for that row
+            box, _, rest = jp.partition(":")
+            jp = f"{box}:{key(rest)}" if rest and (box in BOXES or ROW.fullmatch(box)) else key(jp)
             if len(name) != 1 or out.get(jp, name[0]) != name[0]:
                 raise ValueError(f"names.txt: bad or conflicting row {line!r}")
             out[jp] = name[0]
@@ -45,7 +47,7 @@ def english(e, names):
         for tail, line in (("を手に入れました", "You got {}!"), ("が仲間になりました", "{} joined the party!")):
             if text.endswith(tail) and (name := names.get(key(text[:-len(tail)]))):
                 return line.format(name)
-    name = names.get(f"{box}:{key(jp)}") or names.get(key(jp)) if box in BOXES else None
+    name = next((names[k] for k in (f"{e['id']}:{key(jp)}", f"{box}:{key(jp)}", key(jp)) if k in names), None) if box in BOXES else None
     if name:
         if breaks := len(re.findall("<BR>", jp, re.I)):
             name = "\\n".join(name.rsplit("/", breaks))
@@ -65,10 +67,12 @@ def main():
             en = english(e, names)
             if en is not None:
                 new[batches.entry_key(e)] = en
+                if e["box"] in BOXES and en != e["en"]:
+                    missing.append(f"{e['id']}\t{e['box']}\t{e['jp']}\tthe script says {e['en']!r}, names.txt {en!r}")
             elif e["box"] in BOXES:
                 missing.append(f"{e['id']}\t{e['box']}\t{e['jp']}")
     print("\n".join(missing))
-    print(f"{len(new)} filled, {len(missing)} without English")
+    print(f"{len(new)} filled, {len(missing)} without English or spelled differently in the script")
     if "--write" in sys.argv:
         batches.merge(new, True)
     return 1 if missing else 0

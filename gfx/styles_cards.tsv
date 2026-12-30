@@ -1,3 +1,4 @@
 # name	font	size	fill	outlines	align	least x-scale	leading	turn
 cards_name	FiraSansCondensed-Bold.ttf	11	#4a3908	-	c	0.85	11	90
 cards_long	FiraSansExtraCondensed-Bold.ttf	10	#4a3908	-	c	0.55	11	90
+cards_two	tiny	5	#4a3908	-	c	1	6	90

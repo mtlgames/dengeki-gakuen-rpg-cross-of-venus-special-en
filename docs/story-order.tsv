@@ -1,0 +1,1749 @@
+# The scenes in the order a player meets them: chapter, first line of the segment, when it is met. tools/adapter.py reads it.
+# A segment runs in code order from its line to the next listed line of the same scene, or to the scene's end.
+ep00	I13846	Optional: first visit to Firo's arcade
+ep00	I13857	Repeat: Firo's arcade, later visits
+ep00	I13515	Optional: Mikoto Misaka issues a challenge in the library
+ep00	I13535	Mikoto starts the first fight
+ep00	I13564	If the fight is lost: Mikoto turns the party down
+ep00	I13523	If challenging again after a loss: Mikoto agrees to a rematch
+ep00	I13537	Mikoto starts the rematch
+ep00	I13555	If the fight is won: Mikoto joins
+ep00	I13825	Optional: Firo asks a favor, after chapter 9
+ep00	I13838	Prompt: accept Firo's hat errand
+ep00	I13841	If yes: the hero takes the errand
+ep00	I13843	If no: the hero turns Firo down
+ep00	I13805	Hat brought back from Misaki City, Firo explains
+ep00	I13742	Optional: a stranger appears at school, after Accelerator is beaten
+ep00	I13770	Aleister after the match
+ep00	I13487	Back in the corridor after Aleister leaves
+ep00	I13751	Repeat: Aleister asks for another match
+ep00	I13858	Optional: Firo after his own world is saved
+ep00	I13861	If new games were added: Firo's other last line
+ep00	I13863	Repeat: Firo's arcade after his world is saved
+ep00	I13581	Optional: after the ending, Editorial Office, its head greets you
+ep00	I13586	Repeat: choosing a boss to fight again
+ep00	I13591	If no boss is chosen: goodbye
+ep00	I13628	If the boss fight is won: comment
+ep00	I13629	If the boss fight is lost: comment
+ep00	I13630	If every boss is beaten: the promised present
+ep00	I13639	Optional: Nao-chan in the Editorial Office
+ep00	I13637	Nao-chan announces her reward
+ep00	I13640	Nao-chan hands over a card
+ep00	I13642	Repeat: Nao-chan afterwards
+ep00	I13644	Optional: Jasmine gives a card
+ep00	I13646	Repeat: Jasmine afterwards
+ep00	I13648	Optional: Ara☆bit gives a card
+ep00	I13651	Repeat: Ara☆bit afterwards
+ep00	I13653	Optional: Alien Kiyo gives a card
+ep00	I13655	Repeat: Alien Kiyo afterwards
+ep00	I13657	Optional: Jim Paperwork gives a card
+ep00	I13660	Repeat: Jim Paperwork afterwards
+ep00	I13662	Optional: Loud-Shirt Cop gives a card
+ep00	I13664	Repeat: Loud-Shirt Cop afterwards
+ep00	I13666	Optional: Unimaru gives a card
+ep00	I13668	Repeat: Unimaru afterwards
+ep00	I13670	Optional: Papio Z gives a card
+ep00	I13672	Repeat: Papio Z afterwards
+ep00	I13674	Optional: Star◆Tenkou gives a card
+ep00	I13676	Repeat: Star◆Tenkou afterwards
+ep00	I13678	Optional: Tomi Suosato gives a card
+ep00	I13681	Repeat: Tomi Suosato afterwards
+ep00	I13683	Optional: Chapati gives a card
+ep00	I13686	Repeat: Chapati afterwards
+ep00	I13688	Optional: Yan gives a card
+ep00	I13690	Repeat: Yan afterwards
+ep00	I13692	Optional: ＭＡＳＡＫＯ gives two cards
+ep00	I13696	Repeat: ＭＡＳＡＫＯ afterwards
+ep00	I13698	Optional: Yoshio Stripe gives an item
+ep00	I13700	Repeat: Yoshio Stripe afterwards
+ep01	I00532	Opening: Kizuna narrates, then the school at night
+ep01	I16481	Ghost hunt outside the school store
+ep01	I16512	A girl eating melon bread by the store
+ep01	I16535	After the first fight: the girl gives her name
+ep01	I16543	The hero wakes, Kizuna sees a cosplayer
+ep01	I00615	Arrival: two strangers at a school pool
+ep01	I16654	Another world: Shana explains and hands over a weapon
+ep01	I16690	The hero gives in, Shana joins
+ep01	I00689	After the first battle on the map, difficulty notice
+ep01	I16788	By the pool: something is different
+ep01	I16776	Repeat: Shana stops the hero from leaving the task
+ep01	I16703	Prompt: sign on the school wall
+ep01	I16649	Prompt: school door shut
+ep01	I16705	Prompt: gym door shut (place uncertain)
+ep01	I16841	At the water main: a part is missing
+ep01	I16812	Repeat: checking the water main without the valve
+ep01	I16633	Prompt: locked shelter door, no card key yet
+ep01	I16849	Prompt: picking up the Gray Card Key
+ep01	I16641	Using the Gray Card Key on the shelter door
+ep01	I00676	Narration: entering the air-raid shelter (place uncertain)
+ep01	I16884	Shelter entrance: a strange pillar
+ep01	I16902	Prompt: first black-card door, locked
+ep01	I16967	Prompt: second black-card door, locked
+ep01	I16955	Prompt: picking up the Black Card Key
+ep01	I16905	Prompt: first black-card door, key used
+ep01	I16974	Prompt: second black-card door, key used
+ep01	I16980	Prompt: shut door on the card key's floor (place uncertain)
+ep01	I17060	Prompt: shut door on the valve's floor
+ep01	I17051	A suspicious room in the shelter
+ep01	I17043	Finding the air duct
+ep01	I17075	A man in a black suit blocks the way
+ep01	I17027	Picking up the valve
+ep01	I00680	Place name: back at the school
+ep01	I16824	Valve fitted, the water runs again
+ep01	I16815	Repeat: checking the water main afterwards
+ep01	I16711	Poolside: somebody is waiting, before the boss fight
+ep01	I16748	Boss fight won, the scene is about to go on
+ep01	I00633	Pool scene: the swimming lesson
+ep01	I16758	The party comments while watching
+ep01	I00654	Pool scene: her wrists
+ep01	I16767	Shana on what they protected
+ep01	I16332	Back in the library: Kizuna is told, a guest appears
+ep01	I17131	Elsewhere: two enemies talk
+ep01	I16395	Library: Entertainers and Zetsumu explained, Iriya joins
+ep01	I00697	Party talk: at the start, what to do
+ep01	I00704	Repeat: party talk at the start
+ep01	I00706	Party talk: the pool is empty
+ep01	I00707	Party talk: the valve is missing
+ep01	I00710	Party talk: in the shelter, first time
+ep01	I00715	Party talk: in the shelter, second time
+ep01	I00717	Repeat: party talk in the shelter
+ep01	I00718	Party talk: valve in hand
+ep01	I00723	Repeat: party talk with the valve in hand
+ep01	I16583	Prompt: leftover debug message, not seen in play
+ep02	I17241	Library: Kizuna introduces Kino's Journey
+ep02	I17219	Prompt: travel to Kino's Journey
+ep02	I17228	If yes: departure
+ep02	I17236	If no: Kizuna asks what is wrong
+ep02	I17215	Repeat: Shana asks again if you are ready
+ep02	I00754	Arrival: two fighters face each other
+ep02	I17685	In the Colosseum: the smell, Shana's warning
+ep02	I17749	Prompt: the main gate is shut
+ep02	I17765	Prompt: another shut gate
+ep02	I17402	A spectator before the match (place uncertain)
+ep02	I17667	The drawbridge goes up in front of the party
+ep02	I17640	Prompt: looking at the raised drawbridge
+ep02	I17612	A local complains about the drawbridge
+ep02	I17768	Prompt: locked door in the passages
+ep02	I17782	Prompt: door locked from this side
+ep02	I17628	Prompt: a switch on the wall
+ep02	I17621	Prompt: answers to the switch question
+ep02	I17635	If yes: a door opens somewhere
+ep02	I17630	Repeat: the switch is already flipped
+ep02	I17778	Prompt: picking up Collected Works: A
+ep02	I17458	Prompt: picking up Smelling Salts
+ep02	I17437	Outside: first look at the town
+ep02	I17387	Optional: a dog in the town (place uncertain)
+ep02	I17392	Prompt: picking up Wheat (place uncertain)
+ep02	I17406	A drunk blocks the way and wants a toll
+ep02	I17404	Repeat: the drunk, still no liquor
+ep02	I17758	Prompt: picking up the Liquor
+ep02	I17760	If the drunk has not been met: hero's comment
+ep02	I17761	If the drunk has been met: hero's comment
+ep02	I17418	Handing the liquor to the drunk
+ep02	I17428	Repeat: the drunk afterwards
+ep02	I17775	Prompt: a lever that will not move yet
+ep02	I17159	Prompt: the three switches set right
+ep02	I17164	Repeat: the three switches afterwards
+ep02	I17772	Prompt: the lever is flipped, the gate opens
+ep02	I17710	Before the final: Shizu speaks to the party, boss fight
+ep02	I17738	Boss fight won, the scene is about to go on
+ep02	I00794	The final: Shizu and Kino talk
+ep02	I17262	Back in the library: worry about Kino, a guest appears
+ep02	I17289	The hero comes to, gun still pointed at him
+ep02	I17302	Next morning: Kino joins, next world chosen
+ep02	I17488	Optional: return to the Colosseum, Accelerator attacks
+ep02	I17531	If the fight is lost: Accelerator leaves
+ep02	I17534	If lost without the Signal Jammer card: talk afterwards
+ep02	I17500	Repeat: Accelerator before a rematch
+ep02	I17537	If lost with the Signal Jammer card: hero's comment
+ep02	I17523	If the fight is won: Accelerator leaves
+ep02	I00834	Party talk: Colosseum, the smell of blood
+ep02	I00842	Repeat: party talk in the Colosseum
+ep02	I00843	Party talk: the bridge is up
+ep02	I00845	Repeat: party talk about the bridge
+ep02	I00847	Party talk: first walk through the town, Iriya feels sick
+ep02	I00852	Repeat: party talk in the town
+ep02	I00854	Party talk: looking for liquor
+ep02	I00856	Repeat: party talk while looking for liquor
+ep02	I00857	Party talk: liquor found, first time
+ep02	I00861	Party talk: liquor found, second time
+ep02	I00864	Party talk: liquor found, third time
+ep02	I00868	Repeat: party talk with the liquor in hand
+ep02	I00869	Party talk: in the town after the toll
+ep02	I00874	Repeat: party talk in the town after the toll
+ep02	I00875	Party talk: past the town, about this world
+ep02	I00879	Party talk: past the town, the Entertainer's words
+ep02	I00884	Party talk: the same words again, Alastor's comment
+ep02	I00885	Repeat: party talk past the town
+ep03	I17873	Library: Kizuna introduces A Certain Magical Index
+ep03	I17849	Prompt: travel to A Certain Magical Index
+ep03	I17857	If yes: departure, Kino's first jump
+ep03	I17870	If no: Kizuna asks what is wrong
+ep03	I17845	Repeat: Shana asks again if you are ready
+ep03	I00907	Arrival: Kamijou tests his right hand on Index
+ep03	I18042	Academy City: the hero has seen too much
+ep03	I18092	Prompt: picking up Salve in the town
+ep03	I18097	Prompt: picking up Honey Sweets in the town
+ep03	I18246	Checkpoint: a robot stops the party over Kino's gun
+ep03	I18142	Back in town: what now, a woman seeks her wallet
+ep03	I18156	Repeat: trying to go back without an ID
+ep03	I18100	A noisy cleaning robot, then an angry girl
+ep03	I18137	Repeat: trying to go near the angry girl
+ep03	I18199	Checkpoint: showing the ID, the girl catches up
+ep03	I18450	Prompt: the broken Security Robot
+ep03	I18454	Prompt: the broken Cleaning Robot
+ep03	I18459	Optional: giving the wallet back
+ep03	I18465	Repeat: the wallet's owner afterwards
+ep03	I18466	If beaten by Accelerator: she gives a card
+ep03	I18475	Repeat: she reminds you to use the card
+ep03	I18477	If Accelerator has been beaten: she is pleased
+ep03	I18435	Prompt: picking up the Rod Mace card
+ep03	I18439	Prompt: picking up Salve in the street
+ep03	I18442	Prompt: picking up Honey Sweets in the street
+ep03	I18444	Prompt: picking up Smelling Salts in the street
+ep03	I18446	Prompt: picking up Attack Fruit in the street
+ep03	I18393	The street that never ends
+ep03	I18431	Repeat: still walking in circles (place uncertain)
+ep03	I18411	If this is the first charm found: charm in the street
+ep03	I18408	If another charm came first: charm in the street
+ep03	I18186	If this is the first charm found: charm by the checkpoint
+ep03	I18176	If another charm came first: charm by the checkpoint
+ep03	I18085	If this is the first charm found: charm in town
+ep03	I18080	If another charm came first: charm in town
+ep03	I18417	The last charm, the barrier is gone
+ep03	I18314	A sorcerer attacks, boss fight
+ep03	I18357	Boss fight won, the scene is about to go on
+ep03	I00948	Index and Kamijou: the fortress has fallen
+ep03	I18369	The party comments while watching
+ep03	I00960	Index asks her question
+ep03	I18377	The party on her words, then home
+ep03	I17897	Library: Kizuna scolds the hero, a guest appears
+ep03	I17926	The hero comes to, Index wants an explanation
+ep03	I18507	Elsewhere: an enemy changes her plans
+ep03	I17947	Library: Index joins, Holo opens her shop
+ep03	I00983	Party talk: in town, first time
+ep03	I00993	Party talk: in town, second time
+ep03	I00998	Repeat: party talk in town
+ep03	I00999	Party talk: an ID is needed
+ep03	I01003	Repeat: party talk about the ID
+ep03	I01004	Party talk: ID found, the electric girl, first time
+ep03	I01009	Party talk: ID found, second time
+ep03	I01011	Repeat: party talk with the ID in hand
+ep03	I01012	Party talk: past the checkpoint
+ep03	I01015	Repeat: party talk past the checkpoint
+ep03	I01016	Party talk: walking in circles
+ep03	I01019	Party talk: some charms found
+ep03	I01023	Repeat: party talk about the charms
+ep03	I01024	Party talk: all charms gone
+ep03	I01027	Repeat: party talk after the charms
+ep04	I18648	Library: Kizuna introduces Haruka Nogizaka's Secret
+ep04	I18635	Prompt: travel to Haruka Nogizaka's Secret
+ep04	I18640	If yes: departure
+ep04	I18645	If no: Kizuna asks what is wrong
+ep04	I18631	Repeat: Shana asks again if you are ready
+ep04	I01057	Arrival: Haruka and Yuuto in the school library
+ep04	I19151	Hakujo High School, front: who to protect
+ep04	I19187	Repeat: trying to leave the school front
+ep04	I19175	Optional: a student at the school front
+ep04	I19177	Optional: another student, on the piano
+ep04	I19179	Optional: another student, on her nickname
+ep04	I19181	Optional: another student, on her talents
+ep04	I19110	School entrance: students overhear the party
+ep04	I19222	Behind the school after the chase
+ep04	I19280	Repeat: trying to leave the back of the school
+ep04	I19238	The back door is locked
+ep04	I18733	Nogizaka Manor, outside: the fan club followed
+ep04	I18775	Repeat: trying to leave the manor without the key
+ep04	I18784	Prompt: picking up the Reset World card outside
+ep04	I18789	Prompt: picking up the Spice and Wolf card outside
+ep04	I18934	In the manor: a maid in despair, a deal
+ep04	I18990	Optional: a maid downstairs, during the search
+ep04	I18993	Prompt: picking up Fine Honey Sweets
+ep04	I19045	Prompt: picking up the Radiant Stone of Life card
+ep04	I19025	Prompt: sheet music found upstairs
+ep04	I19035	If this is the second volume: where is the last
+ep04	I19051	Handing over sheet music, some still missing
+ep04	I19071	Repeat: the maid when you bring nothing new
+ep04	I18875	Optional: a maid outside gives a hint
+ep04	I18879	Prompt: sheet music found on the west rooftop
+ep04	I18880	If this is the second volume: where is the last
+ep04	I18965	On the way to the courtyard: Mika's warning
+ep04	I18974	Repeat: Mika before the courtyard is seen
+ep04	I18844	In the courtyard: something runs past
+ep04	I18975	Optional: asking Mika about the boars
+ep04	I18981	Repeat: Mika on the boars
+ep04	I18836	Prompt: picking up Collected Works: Sa
+ep04	I18818	Third volume of sheet music found
+ep04	I18877	Optional: the maid outside, all sheet music found
+ep04	I18991	Optional: the maid downstairs, all sheet music found
+ep04	I19053	All three volumes handed over, the School Key
+ep04	I18760	Prompt: go back to the school
+ep04	I19257	Unlocking the back door with a joke
+ep04	I19321	School library: the Fan Club Captain, boss fight
+ep04	I19368	Boss fight won, the scene is about to go on
+ep04	I01091	Library scene: Haruka and Yuuto, the accident
+ep04	I19385	The party on the secret, then home
+ep04	I18667	Dengeki library: Zetsumu grows stronger, a guest appears
+ep04	I18687	The hero comes to in front of Haruka
+ep04	I18578	Library: Haruka joins, next world chosen
+ep04	I18758	Prompt: manor gate on a later visit
+ep04	I18884	Optional: later visit, meeting Hazuki with Haruka
+ep04	I18888	Repeat: Hazuki afterwards
+ep04	I18982	Optional: later visit, Mika teases Haruka
+ep04	I18988	Repeat: Mika afterwards
+ep04	I01143	Party talk: at the school front
+ep04	I01152	Repeat: party talk at the school front
+ep04	I01154	Party talk: after the fan club chase
+ep04	I01160	Repeat: party talk behind the school
+ep04	I01161	Party talk: arriving at the manor
+ep04	I01166	Party talk: who might know about the key
+ep04	I01170	Repeat: party talk before meeting the maid
+ep04	I01171	Party talk: looking for sheet music, first time
+ep04	I01175	Party talk: looking for sheet music, second time
+ep04	I01178	Repeat: party talk while looking for sheet music
+ep04	I01179	Party talk: two volumes found
+ep04	I01184	Repeat: party talk with two volumes found
+ep04	I01185	Party talk: after Mika's warning
+ep04	I01189	Repeat: party talk after Mika's warning
+ep04	I01190	Party talk: the wild boars, first time
+ep04	I01195	Party talk: the wild boars, second time
+ep04	I01201	Party talk: the wild boars, third time
+ep04	I01204	Repeat: party talk in the courtyard
+ep04	I01205	Party talk: all sheet music found
+ep04	I01208	Party talk: School Key in hand, first time
+ep04	I01212	Party talk: School Key in hand, second time
+ep04	I01217	Repeat: party talk with the School Key
+ep05	I19551	Kizuna explains the world of Dokuro-chan at school
+ep05	I19541	Prompt: Ready to leave for the world of Dokuro-chan
+ep05	I20445	If no: Kizuna asks what you forgot
+ep05	I20443	If yes: the hero is dragged off
+ep05	I01241	Original scene: Sabato tells Sakura about the future
+ep05	I19743	Arrival at the academy, which looks ordinary
+ep05	I19598	Prompt: The academy's shut door
+ep05	I19770	Prompt: Kino turns you back from the wrong way
+ep05	I19752	Unseen speaker attacks the party at the academy
+ep05	I01322	The hero is sent flying into Lulunerg
+ep05	I19830	Waking up in the maze, first lever found
+ep05	I20411	Prompt: Wrong lever, 5 HP trap
+ep05	I20435	First trap sprung: the party learns how levers work
+ep05	I19852	Index finds the maze's shape weird
+ep05	I19929	First correct lever moves the party ahead
+ep05	I19934	The party discusses the shape of the second maze
+ep05	I19914	Repeat: Second maze, chest lever already pulled
+ep05	I19919	Prompt: Item in the second maze
+ep05	I20002	Prompt: Third maze, lever that will not move yet
+ep05	I19995	Prompt: Third maze, a lever makes a distant sound
+ep05	I19999	Repeat: Third maze, lever already pulled
+ep05	I20004	Prompt: Item in the third maze
+ep05	I20011	Prompt: Second item in the third maze
+ep05	I20416	Prompt: Wrong lever, 10 HP trap
+ep05	I20071	Prompt: Fourth maze, lever that will not move yet
+ep05	I20357	Fifth maze: a disgusting trap catches the hero
+ep05	I20405	Prompt: Wrong lever, 20 HP trap
+ep05	I20401	Prompt: Fifth maze, 100 HP trap
+ep05	I20136	Prompt: Fifth maze, lever that works the 4th floor
+ep05	I20140	Repeat: Fifth maze, lever already pulled
+ep05	I20144	Prompt: Fifth maze, lever that will not move yet
+ep05	I20142	Prompt: Fifth maze, lever makes a sound nearby
+ep05	I20146	Prompt: Item in the fifth maze
+ep05	I20067	Repeat: Back in the fourth maze, lever already pulled
+ep05	I20073	Prompt: Key item in the fourth maze
+ep05	I20203	Prompt: Sixth maze, a lever makes a distant sound
+ep05	I20207	Repeat: Sixth maze, lever already pulled
+ep05	I20209	Prompt: Item in the sixth maze
+ep05	I20317	Last room: letters carved beside the levers
+ep05	I19846	If wrong lever: sent back to the first maze
+ep05	I20322	Prompt: Torn note with a hint for the levers
+ep05	I20277	Prompt: First correct lever of the last room
+ep05	I20287	Prompt: Second lever
+ep05	I20294	Prompt: Third lever
+ep05	I20296	Prompt: Fourth lever
+ep05	I20298	Prompt: Fifth lever
+ep05	I20300	Prompt: Sixth lever
+ep05	I20302	Prompt: Last lever
+ep05	I20285	Repeat: Last room, lever already pulled
+ep05	I19630	Out of the maze, back at the academy
+ep05	I19702	Sabato confronts the party before the boss fight
+ep05	I19676	After the fight with Sabato
+ep05	I01297	Original scene resumes: how immortality was discovered
+ep05	I19654	The party reacts to Sakura's discovery
+ep05	I19523	Back at school, Dokuro is there swinging her bat
+ep05	I19503	Alastor calms Dokuro with a sausage
+ep05	I19460	Dokuro joins, next stop "Toradora!"
+ep05	I19612	Optional: Holo's errand, played later, starts at the academy
+ep05	I19807	Optional: Holo's errand, back in the first maze
+ep05	I20330	Optional: Someone spots the monkey (one line at random)
+ep05	I20340	Optional: The hero gives chase
+ep05	I20342	Optional: The monkey vanishes again
+ep05	I20344	Optional: The monkey is out of sight
+ep05	I20345	Optional: Someone sees no monkey (one line at random)
+ep05	I20351	Optional: The hero decides to search further in
+ep05	I19892	Optional: Holo's errand, second maze
+ep05	I19968	Optional: Holo's errand, third maze
+ep05	I20040	Optional: Holo's errand, fourth maze
+ep05	I20106	Optional: Holo's errand, fifth maze
+ep05	I20180	Optional: Holo's errand, sixth maze
+ep05	I20237	Optional: Holo's errand, the last room
+ep05	I20244	Optional: The monkey is cornered, before the fight
+ep05	I20264	Optional: Holo's wheat sheaf is recovered
+ep05	I01329	Optional: Party talk on arriving at the academy
+ep05	I01338	Repeat: Party talk at the academy
+ep05	I01339	Optional: Party talk about the first lever
+ep05	I01347	Optional: Party talk after the hero's first trap
+ep05	I01353	Optional: Party talk, Iriya on the trap
+ep05	I01361	Repeat: Party talk about the maze's shape
+ep05	I01362	Optional: Party talk in the fifth and sixth mazes
+ep05	I01368	Repeat: Party talk in the fifth and sixth mazes
+ep05	I01369	Optional: Party talk about the letters by the levers
+ep05	I01372	Optional: Party talk, Haruka has seen the letters before
+ep05	I01375	Optional: Party talk away from the last lever room
+ep05	I01377	Repeat: Party talk away from the last lever room
+ep06	I20544	Kizuna explains the world of "Toradora!" at school
+ep06	I20512	Prompt: Ready to leave for the world of "Toradora!"
+ep06	I20540	If no: Kizuna asks what you forgot
+ep06	I20526	If yes: Dokuro does not want to go
+ep06	I01400	Original scene: Taiga attacks Ryuji with a wooden sword
+ep06	I21285	The party arrives in Taiga's apartment
+ep06	I21303	A look at the messy room
+ep06	I21265	Prompt: Item in the apartment
+ep06	I20776	Prompt: 2nd floor elevator is out of service
+ep06	I20781	2nd floor: controlled students attack
+ep06	I20811	After the fight with the students
+ep06	I20825	Dokuro's first switch releases poison gas
+ep06	I20770	Repeat: 2nd floor, the used switch
+ep06	I20905	3rd floor: catching breath, Dokuro's second switch
+ep06	I20868	Repeat: 3rd floor, the used switch
+ep06	I20873	Prompt: 3rd floor elevator is out of service
+ep06	I20898	If going back down: the gas is still there
+ep06	I20895	Prompt: 3rd floor, a land mine goes off
+ep06	I21135	Prompt: Switch that opens the way to the 4th floor
+ep06	I21152	Repeat: The 4th floor switch, already used
+ep06	I21485	If wrong switch: an enemy appears
+ep06	I20993	4th floor: Dokuro's third switch and a pitfall
+ep06	I20953	Repeat: 4th floor, the used switch
+ep06	I20959	Prompt: 4th floor elevator is out of service
+ep06	I20984	Prompt: Key item on the 4th floor
+ep06	I21179	Prompt: Switch that opens the way to the 5th floor
+ep06	I21196	Repeat: The 5th floor switch, already used
+ep06	I21100	5th floor: Dokuro's fourth switch
+ep06	I21048	Repeat: 5th floor, the used switch
+ep06	I21056	Prompt: 5th floor elevator is out of service
+ep06	I21059	Prompt: 5th floor, no way farther up
+ep06	I21053	Prompt: 5th floor, the locked door
+ep06	I21090	Prompt: 5th floor, a wrong spot does damage
+ep06	I21072	Prompt: 5th floor, the right spot unlocks the door
+ep06	I21220	Prompt: Switch that starts the ventilation fans
+ep06	I21242	Repeat: The fan switch, already used
+ep06	I21244	The last switch clears the poison gas
+ep06	I20715	Prompt: 1st floor elevator is out of service
+ep06	I20705	Prompt: 1st floor, a shut door
+ep06	I20719	1st floor: letters written on the floor
+ep06	I20738	If wrong letter: first fall
+ep06	I20678	Below the 1st floor after the first fall
+ep06	I20665	Prompt: Below the 1st floor, a closed shutter (place uncertain)
+ep06	I20672	Prompt: Below the 1st floor, elevator out of service
+ep06	I20740	If wrong letter again: another fall
+ep06	I20685	Below the 1st floor after the second fall
+ep06	I20737	Prompt: The floor letters are solved
+ep06	I21344	A girl claiming to be Minori, before the boss fight
+ep06	I21390	After the fight with the impostor
+ep06	I01450	Original scene resumes: Ryuji offers to return the letter
+ep06	I21424	The party watches the sword miss Ryuji
+ep06	I01469	Original scene: Taiga and Ryuji argue about the letter
+ep06	I20570	Back at school, the hero talks about the love letter
+ep06	I20609	The hero after the beating
+ep06	I21453	Meanwhile, the enemies discuss the failed impostor
+ep06	I20616	The hero wins Taiga over, next stop "Asura Cryin'"
+ep06	I01512	Optional: Party talk in Taiga's apartment
+ep06	I01516	Optional: Party talk after the students' attack
+ep06	I01518	Optional: Party talk after the poison gas
+ep06	I01525	Optional: Party talk about shutting off the gas
+ep06	I01532	Repeat: Party talk on the 3rd floor
+ep06	I01533	Optional: Party talk on the 4th floor
+ep06	I01537	Optional: Party talk about all the traps
+ep06	I01542	Optional: Party talk on the 5th floor
+ep06	I01544	Repeat: Party talk on the 5th floor
+ep06	I01547	Optional: Party talk once the gas is cleared
+ep06	I01550	Repeat: Party talk once the gas is cleared
+ep06	I01552	Optional: Party talk about the letters on the floor
+ep06	I01555	Repeat: Party talk about the letters on the floor
+ep06	I01556	Optional: Party talk after the first fall
+ep06	I01560	Optional: Party talk after more falls, a clue
+ep06	I01564	Optional: Party talk about Shana and Taiga
+ep06	I01568	Repeat: Party talk about the clue
+ep07	I21631	Kizuna explains the world of "Asura Cryin'" at school
+ep07	I21612	Prompt: Ready to leave for the world of "Asura Cryin'"
+ep07	I21627	If no: Kizuna asks what you forgot
+ep07	I21621	If yes: Taiga is dragged along
+ep07	I01596	Original scene: Tomoharu tries to get a paper signed
+ep07	I21713	The party arrives at the old manor
+ep07	I21731	The cherry tree by the gate
+ep07	I21758	Prompt: Healing circle outside the manor
+ep07	I21774	First door: it wants a password
+ep07	I21797	If you give up: nobody knows the password
+ep07	I21818	Entrance hall: the note for the first door
+ep07	I21824	Repeat: The note for the first door
+ep07	I21831	Optional: A reference book in the entrance hall
+ep07	I21849	Optional: Book entry, Asura Machina
+ep07	I21850	Optional: Book entry, Belial Doll
+ep07	I21851	Optional: Book entry, Handler
+ep07	I21852	Optional: Book entry, Dharma Warhead
+ep07	I21740	If the note is unread: letters on the cherry tree
+ep07	I21750	If the note was read: letters on the cherry tree
+ep07	I21812	If wrong: first door, wrong password
+ep07	I21804	First door opens with the right password
+ep07	I22231	Underground: a deep hole
+ep07	I22241	Underground: a caved-in wall
+ep07	I22246	Underground: the second door wants a password
+ep07	I22250	Underground: a locked door with no password
+ep07	I22254	Repeat: The locked door without the key
+ep07	I22260	Underground: the third door wants a password
+ep07	I22007	A creepy suit of armor
+ep07	I22020	The note for the second door
+ep07	I22029	Repeat: The note for the second door
+ep07	I22032	A hole in the floor (place uncertain)
+ep07	I22063	A switch that moves something far away (place uncertain)
+ep07	I22087	Prompt: Item in the switch room
+ep07	I22262	Second door: enter the password
+ep07	I22302	If wrong: second door, wrong password
+ep07	I22289	If wrong too often: a guard comes to the second door
+ep07	I22299	If you run: away from the guard
+ep07	I22306	If you win: the guard's note
+ep07	I22277	Second door opens with the right password
+ep07	I21877	If first seen here: the caved-in wall
+ep07	I21900	Right under the cherry tree, a discovery
+ep07	I21914	Iriya finds a key, then enemies attack
+ep07	I21943	More enemies come
+ep07	I21945	After the fights at the body
+ep07	I21932	Repeat: Touching the body again, Dokuro's click
+ep07	I21950	Repeat: After that fight
+ep07	I21887	If first seen here: the locked door
+ep07	I21891	Repeat: The locked door without the key
+ep07	I21892	The Silver Key opens the locked door
+ep07	I22255	If on the other map: the Silver Key opens the door
+ep07	I21897	If first seen here: the third door
+ep07	I22034	The note for the third door
+ep07	I22044	Prompt: Item near the notes
+ep07	I21952	Third door: enter the password
+ep07	I21983	If wrong: third door, wrong password
+ep07	I21978	If wrong too often: a guard comes to the third door
+ep07	I21982	If you run: away from the guard
+ep07	I21984	If you win: the guard's note
+ep07	I21967	Third door opens with the right password
+ep07	I22313	If on the other map: the third door's password
+ep07	I22318	If on the other map: a guard at the third door
+ep07	I22320	If on the other map: the third door's guard is beaten
+ep07	I22201	Prompt: Item before the last room
+ep07	I22111	Prompt: The way ahead is blocked
+ep07	I22134	Saeki awaits, before the boss fight
+ep07	I22182	After the fight with Saeki
+ep07	I01648	Original scene resumes: Tomoharu calls his Asura Machina
+ep07	I21656	Back at school, the party meets Misao
+ep07	I21683	The hero feels a sudden pain
+ep07	I21687	Unknown voices: the eight are assembled
+ep07	I21570	Misao joins, next stop "Shakugan no Shana"
+ep07	I01705	Optional: Party talk outside the manor
+ep07	I01711	Optional: Party talk in the entrance hall
+ep07	I01716	Repeat: Party talk in the entrance hall
+ep07	I01717	Optional: Party talk about the first door
+ep07	I01720	Repeat: Party talk about the first door
+ep07	I01721	Optional: Party talk about the first password
+ep07	I01725	Optional: Party talk underground
+ep07	I01728	Optional: Party talk about the second door
+ep07	I01730	Optional: Party talk about the second note
+ep07	I01733	Optional: Party talk after the second door
+ep07	I01737	Optional: Party talk after finding the body
+ep07	I01740	Repeat: Party talk after finding the body
+ep07	I01741	Optional: Party talk about the third note
+ep07	I01744	Optional: Party talk after the third door
+ep07	I01750	Repeat: Party talk after the third door
+ep08	I22516	Kizuna explains the world of "Shakugan no Shana" at school
+ep08	I22497	Prompt: Ready to leave for "Shakugan no Shana"
+ep08	I22512	If no: Kizuna asks what you forgot
+ep08	I22506	If yes: the hero is torn
+ep08	I01772	Original scene: Shana moves into Yuji's room
+ep08	I23229	The party arrives in town, the hero wants to see more
+ep08	I23217	Marianne is spotted at a street corner
+ep08	I22358	Marianne calls her minions (one line at random)
+ep08	I23173	First ambush, before the fight
+ep08	I22362	Marianne runs or taunts (one line at random)
+ep08	I23176	Second ambush, before the fight
+ep08	I23179	Third ambush, before the fight
+ep08	I23166	Fourth ambush, before the fight
+ep08	I23200	Back at the starting point, Marianne enters a building
+ep08	I23108	Prompt: Item in the streets
+ep08	I23120	Prompt: Second item in the streets
+ep08	I23125	The apartment building's door is locked
+ep08	I23147	The party finds a cracked wall
+ep08	I23150	Repeat: The cracked wall without a tool
+ep08	I23152	The party finds a pickaxe at a construction site
+ep08	I23132	The hero breaks through the wall
+ep08	I22589	Prompt: Parking area, the closed shutter (place uncertain)
+ep08	I22595	Prompt: Item in the parking area (place uncertain)
+ep08	I22721	Inside the building, the party spots Marianne again
+ep08	I22702	Marianne was buying time, off to the roof
+ep08	I22611	Parking area: the party finds a huge mark
+ep08	I22646	Stepping on the huge mark before reaching the roof
+ep08	I22394	Prompt: The elevator is out of service
+ep08	I22677	Prompt: 1st floor, a shut door
+ep08	I22683	Prompt: Key item on the 1st floor
+ep08	I22378	On the stairs, a moment of weightlessness
+ep08	I22761	Prompt: 2nd floor, a shut door
+ep08	I22954	Prompt: 3rd floor, a shut door
+ep08	I22981	Prompt: 4th floor, a shut door
+ep08	I22987	Prompt: Item on the 4th floor
+ep08	I23017	Prompt: 5th floor, a shut door
+ep08	I23044	Prompt: 6th floor, a shut door
+ep08	I23074	Prompt: 7th floor, a shut door
+ep08	I23079	Prompt: Item on the 7th floor
+ep08	I22791	Prompt: 8th floor, a shut door
+ep08	I23272	The roof is empty
+ep08	I23258	Prompt: Item on the empty roof
+ep08	I22620	Parking area: Index works out the trick
+ep08	I22642	Repeat: The mark, now in the real building
+ep08	I22645	Repeat: The mark, now in the fake building
+ep08	I22350	Marianne shows herself on the floors again
+ep08	I22901	The real roof: Friagne, before the boss fight
+ep08	I22866	After the fight with Friagne
+ep08	I01810	Original scene resumes: Shana and Yuji talk about pajamas
+ep08	I22856	The hero complains about the view
+ep08	I01847	Original scene: Yuji is hit
+ep08	I22837	Shana drags the hero away
+ep08	I22553	Back at school, the eight worlds are done
+ep08	I22446	Planning the next step, "Iriya no Sora"
+ep08	I01870	Optional: Party talk on arriving in town
+ep08	I01876	Repeat: Party talk on arriving in town
+ep08	I01884	Optional: Party talk about Marianne's master
+ep08	I01890	Repeat: Party talk about following Marianne
+ep08	I01877	Optional: Party talk, Index on being chased
+ep08	I01882	Repeat: Party talk about the quick doll
+ep08	I01899	Optional: Party talk after the first ambush
+ep08	I01906	Repeat: Party talk after the first ambush
+ep08	I01891	Optional: Party talk after the second ambush
+ep08	I01898	Repeat: Party talk after the second ambush
+ep08	I01908	Optional: Party talk, something is wrong
+ep08	I01913	Repeat: Party talk, something is wrong
+ep08	I01914	Optional: Party talk outside the apartment building
+ep08	I01918	Repeat: Party talk outside the apartment building
+ep08	I01919	Optional: Party talk on the way to the roof
+ep08	I01922	Repeat: Party talk on the way to the roof
+ep08	I01923	Optional: Party talk after the empty roof
+ep08	I01930	Repeat: Party talk after the empty roof
+ep08	I01931	Optional: Party talk about the two buildings
+ep08	I01936	Repeat: Party talk about the two buildings
+ep09	I23537	Academy: Kizuna explains the mission in Iriya's world
+ep09	I23509	Repeat: Talk to Shana again before leaving
+ep09	I23517	Prompt: Go to Iriya's world?
+ep09	I23524	If yes: The party sets off
+ep09	I23532	If no: Kizuna asks what was forgotten
+ep09	I01961	Novel scene: Enomoto and Asaba talk over noodles
+ep09	I23935	Schoolyard: The party has watched the scene
+ep09	I23953	Schoolyard: Festival preparations all around
+ep09	I23918	Schoolyard: Student up all night
+ep09	I23920	Schoolyard: Festival committee member shouts a slogan
+ep09	I23922	Schoolyard: Committee members answer
+ep09	I23369	Schoolyard: Big letters on the ground
+ep09	I23388	Schoolyard: Student thinking of the bathhouse
+ep09	I23391	Schoolyard: Student thinking of strawberry milk
+ep09	I23970	Prompt: School building door is shut
+ep09	I23966	If the pool is not checked yet: Dokuro won't go to the shelter
+ep09	I23311	School entrance: First try to get in, pool suggested
+ep09	I23314	If the pool is checked: Entrance still closed, shelter suggested
+ep09	I23375	Prompt: Gym door by the pool is shut
+ep09	I23377	Prompt: Item pick-up at the pool
+ep09	I23397	Pool: Asaba and Enomoto are safe
+ep09	I24484	Prompt: Locked door in the air-raid shelter
+ep09	I24096	Prompt: Shut door on shelter floor 5
+ep09	I24055	Prompt: Item pick-up on shelter floor 5
+ep09	I24066	Prompt: Book pick-up on shelter floor 5
+ep09	I24068	Prompt: Item pick-up on shelter floor 5
+ep09	I24127	Prompt: Shut door on shelter floor 6
+ep09	I24131	Prompt: Book pick-up on shelter floor 6
+ep09	I24139	Prompt: Item pick-up on shelter floor 6
+ep09	I24141	Prompt: Book pick-up on shelter floor 6
+ep09	I24146	Shelter floor 6: The party meets Lamies
+ep09	I24163	Repeat: Talk to Lamies again
+ep09	I24494	Shelter exit: Only the school building is left
+ep09	I24022	Repeat: Same talk, other copy of the shelter map (place uncertain)
+ep09	I24248	Schoolyard: The Firestorm tower is gone
+ep09	I24195	Schoolyard: Student up all night, second visit
+ep09	I24198	Schoolyard: Festival committee slogan, second visit
+ep09	I24200	Schoolyard: Committee answers, second visit
+ep09	I24218	Prompt: School building door is shut, second visit
+ep09	I24207	Repeat: Dokuro won't go to the shelter (place uncertain)
+ep09	I23297	School entrance: Refused again, Alastor thinks of Lamies
+ep09	I24155	Shelter floor 6: Lamies lends his handkerchief
+ep09	I24228	School entrance: Shana puts up a Fuzetsu
+ep09	I24334	Inside the Fuzetsu: The student at the entrance moves
+ep09	I24365	After the battle: The way into the school is open
+ep09	I24325	Prompt: Shelter card key is dead inside the Fuzetsu
+ep09	I23426	Fuzetsu schoolyard: Big letters on the ground (place uncertain)
+ep09	I23432	Prompt: Gym door is shut, Fuzetsu copy (place uncertain)
+ep09	I23434	Prompt: Same item at the pool, Fuzetsu copy (place uncertain)
+ep09	I23647	School building: Entrance hall is a mess
+ep09	I23634	Prompt: Card pick-up on the ground floor
+ep09	I23641	Prompt: Item pick-up on the ground floor
+ep09	I23409	Prompt: Book pick-up in a classroom
+ep09	I23421	Prompt: Item pick-up in a classroom
+ep09	I23842	Clock tower: Sydonay is waiting
+ep09	I23811	After the boss battle: Sydonay leaves
+ep09	I02013	Novel scene: Enomoto tells Asaba about the Firestorm
+ep09	I23557	Academy: Iriya is worried about the festival
+ep09	I24661	Villains: Sydonay leaves, two Stiyls meet
+ep09	I23586	Academy: Impostors, and the next world is Index's
+ep09	I23897	Optional: Hat errand, looking for the thief in the schoolyard
+ep09	I24403	Optional: Hat errand, the thief runs inside the Fuzetsu
+ep09	I24316	Repeat: Same scene, copy in the main story map (place uncertain)
+ep09	I24412	Prompt: Shelter card key is dead, hat errand
+ep09	I23349	Optional: Hat errand, thief spotted in the school, random reply
+ep09	I23354	Optional: Hat errand, thief escapes, one random party line
+ep09	I23366	Optional: Hat errand, the hero gives chase each time
+ep09	I23776	Optional: Hat errand, thief cornered at the clock tower
+ep09	I23789	Optional: Hat errand, after the battle, hat recovered
+ep09	I24729	Prompt: Card pick-up on the ground floor, later visit
+ep09	I24740	Prompt: Item pick-up on the ground floor, later visit
+ep09	I23445	Prompt: Book pick-up in a classroom, later visit
+ep09	I24550	Optional: Behind the locked shelter door, Hecate
+ep09	I24613	If the battle is lost: Hecate leaves
+ep09	I24564	If lost before: Shana challenges Hecate again
+ep09	I24590	If the battle is won: Sydonay comes for Hecate
+ep09	I02058	Party talk, schoolyard: What the wooden tower is for
+ep09	I02064	Repeat: Index on the wooden tower
+ep09	I02066	Party talk, arrival: A peaceful world
+ep09	I02070	Party talk, arrival: The night before a festival
+ep09	I02074	Repeat: Kino on the peaceful scene
+ep09	I02075	Party talk, entrance refused: Look around elsewhere
+ep09	I02078	Repeat: Dokuro wants to look around
+ep09	I02079	Party talk, shelter: Dokuro looks for a mastermind
+ep09	I02083	Repeat: Dokuro asks about the android factory
+ep09	I02084	Party talk, after the pool: The shelter is next
+ep09	I02088	Party talk, after meeting Lamies: A traveler
+ep09	I02092	Repeat: Shana on Crimson Lords in this world
+ep09	I02094	Party talk, after the falling desk: To the clock tower
+ep09	I02096	Repeat: Shana on the clock tower
+ep09	I02097	Party talk, refused again: Ask Lamies for help
+ep09	I02100	Repeat: Kino on asking Lamies
+ep09	I02101	Party talk, with the handkerchief: Nice people
+ep09	I02106	Repeat: Shana wants to get back to school
+ep09	I02107	Party talk, Fuzetsu schoolyard: How handy a Fuzetsu is
+ep09	I02111	Repeat: Shana on going into the school
+ep09	I02112	Party talk, inside the school: What a jumble
+ep09	I02116	Repeat: Taiga on tidiness
+ep10	I24876	Academy: Kizuna explains the mission in Index's world
+ep10	I24854	Repeat: Talk to Shana again before leaving
+ep10	I24858	Prompt: Go to Index's world?
+ep10	I24864	If yes: The party sets off
+ep10	I24873	If no: Kizuna asks what was forgotten
+ep10	I02141	Novel scene: Stiyl gives his magic name
+ep10	I24969	City street: Doubts about protecting an enemy
+ep10	I25000	City street: Stiyl is spotted
+ep10	I25009	If going the wrong way: Shana calls the party back
+ep10	I25237	Sewer: Looking for Stiyl
+ep10	I25041	Student dorms: Stiyl is spotted again
+ep10	I25193	Dorm maze: Something is off about this place
+ep10	I25066	Out of the maze: A giant robot sounds its alarm
+ep10	I25270	Inside the Fuzetsu: A plan to stop the robot
+ep10	I25398	Prompt: Electromaster card pick-up in the sewer
+ep10	I25416	Prompt: Card pick-up in the sewer
+ep10	I25420	Prompt: Defense item pick-up in the sewer
+ep10	I25423	Prompt: Attack item pick-up in the sewer
+ep10	I25370	Prompt: Book pick-up on the way to the street
+ep10	I25341	Prompt: Item pick-up on the city street
+ep10	I25352	Prompt: Book pick-up on the city street
+ep10	I25408	Sewer: All three Electromaster cards collected
+ep10	I25299	Back at the robot: Three cards at once
+ep10	I25104	Fuzetsu dropped: Stiyl stands in the way
+ep10	I25151	After the boss battle: Stiyl gives up
+ep10	I02197	Novel scene: Kamijou uses his right hand
+ep10	I24900	Academy: What did Stiyl mean?
+ep10	I24920	Academy: The next world is Kino's
+ep10	I02221	Party talk, arrival: Protecting an enemy
+ep10	I02225	Repeat: Shana on the mission
+ep10	I02227	Party talk, Stiyl spotted: Taiga says to chase him
+ep10	I02229	Party talk, sewer: The stench
+ep10	I02243	Repeat: Index asks where the sorcerer went
+ep10	I02244	Party talk, out of the sewer: Smelly clothes
+ep10	I02248	Repeat: Shana on going after Stiyl
+ep10	I02249	Party talk, dorm maze: Something feels off
+ep10	I02251	Party talk, dorm maze: Going around in circles
+ep10	I02254	Repeat: Kino on getting out of the maze
+ep10	I02255	Party talk, inside the Fuzetsu: How quiet it is
+ep10	I02260	Party talk, card hunt: Magic with cards
+ep10	I02265	Party talk, card hunt: Three cards at once
+ep10	I02267	Party talk, all cards found: Back to the robot
+ep10	I02270	Repeat: Misao on going back to the robot
+ep11	I25823	Academy: Kizuna is gloomy about Kino's world
+ep11	I25807	Repeat: Talk to Shana again before leaving
+ep11	I25810	Prompt: Go to Kino's world?
+ep11	I25816	If yes: The party sets off
+ep11	I25821	If no: Kizuna asks what was forgotten
+ep11	I02295	Novel scene: A traveler angers a fat man
+ep11	I25976	Town: Kino knows this scene
+ep11	I26009	Town: The Fuzetsu won't work, Index draws a circle
+ep11	I26033	Town: The Fuzetsu vanished in a flash
+ep11	I26045	Town: The circle fades, proper paint is needed
+ep11	I25507	Optional: Kino stops before the people of the scene
+ep11	I25512	Repeat: Kino moves on again
+ep11	I26058	Town: Someone warns of the maze-like streets
+ep11	I25490	Town: Someone on helping people for nothing
+ep11	I25462	Town: A mumbling townsperson
+ep11	I25434	Prompt: Collected Works pick-up in town
+ep11	I25442	Town: Someone who has no paint
+ep11	I25611	Paint seller: The paint costs three gold coins
+ep11	I25631	Repeat: The paint is not free
+ep11	I25491	Town: Advice on earning gold coins
+ep11	I25475	If the party has no coins: Flower seller has no paint
+ep11	I26060	If the package is not taken yet: A man waits at the entrance
+ep11	I25516	Package errand: A man who can't leave his spot
+ep11	I25524	Repeat: Please deliver the package
+ep11	I26061	Package errand: Handed over at the town entrance
+ep11	I26066	Repeat: Thanks for the package
+ep11	I25525	Package errand: Two gold coins as a reward
+ep11	I25528	Repeat: Thanks for carrying the package
+ep11	I25630	If the party has two coins: Not enough for the paint
+ep11	I25446	If the party has no bouquet: A man can't choose a present
+ep11	I25476	Flower seller: A bouquet costs two gold coins
+ep11	I25478	Prompt: Buy a bouquet?
+ep11	I25481	If yes: The party gets a bouquet
+ep11	I25483	If no: The flower seller sings on
+ep11	I25484	Repeat: Flower seller after the purchase
+ep11	I25448	With the bouquet: The man buys it for three coins
+ep11	I25616	With three coins: The party buys the paint
+ep11	I25443	If the party has paint: The man without paint is glad
+ep11	I25638	Drawing a magic circle: Index at each spot
+ep11	I25643	If circles are left: Count after each circle
+ep11	I25649	Drawing the last magic circle
+ep11	I26081	Center of town: Shana puts up the Fuzetsu
+ep11	I26164	Inside the Fuzetsu: Townspeople who move
+ep11	I26190	After the battle: There may be more
+ep11	I25721	Prompt: Collected Works pick-up, inside the Fuzetsu
+ep11	I25661	Inside the Fuzetsu: More moving townspeople
+ep11	I25689	After the battle: Disguised as townspeople
+ep11	I25704	Inside the Fuzetsu: People of the scene in danger
+ep11	I25712	After the battle: Time to drop the Fuzetsu
+ep11	I25537	Town: A woman Kino knows appears
+ep11	I25595	After the boss battle: Her last words
+ep11	I02337	Novel scene: The traveler says goodbye to the girl
+ep11	I25837	Academy: What the party saw in Kino's past
+ep11	I25897	Academy: The hero and Kizuna talk alone
+ep11	I25784	Academy: Kino is back, the next world is Shana's
+ep11	I26094	Repeat: Scene Replay copy of the woman's entrance
+ep11	I02433	Party talk, arrival: A crowded town
+ep11	I02440	Party talk, arrival: A lovely scarf
+ep11	I02444	Party talk, paint needed: Kino is lost in thought
+ep11	I02450	Repeat: Shana on getting paint
+ep11	I02451	Party talk, coins needed: Ways to get gold coins
+ep11	I02457	Repeat: Kino on getting gold coins
+ep11	I02458	Party talk, package errand: Take it to the entrance
+ep11	I02459	Party talk, package errand: Report back
+ep11	I02460	Party talk, two coins: One more to go
+ep11	I02463	Repeat: Haruka on helping someone else
+ep11	I02464	Party talk, bouquet bought: Was that all right?
+ep11	I02469	Repeat: Kino on finding someone who needs flowers
+ep11	I02470	Party talk, three coins: Buy the paint
+ep11	I02472	Repeat: Iriya on paint and circles
+ep11	I02473	Party talk, paint bought: Draw the circles
+ep11	I02478	Party talk, circles drawn: To the center of town
+ep11	I02482	Repeat: Shana on putting up the Fuzetsu
+ep11	I02483	Party talk, inside the Fuzetsu: What Rinne are called
+ep11	I02487	Party talk, inside the Fuzetsu: Find the Rinne
+ep11	I02491	Repeat: Shana on finding the Rinne
+ep12	I26415	Academy: Kizuna explains the mission in Shana's world
+ep12	I26401	Repeat: Talk to Shana again before leaving
+ep12	I26405	Prompt: Go to Shana's world?
+ep12	I26487	If yes: The party sets off
+ep12	I26491	If no: Kizuna asks what was forgotten
+ep12	I27085	Repeat: Unused copy of the yes answer (place uncertain)
+ep12	I27087	Repeat: Unused copy of the no answer (place uncertain)
+ep12	I02513	Novel scene: Yuji wakes up beside Shana
+ep12	I26779	Street: The hero has seen too much
+ep12	I26788	Street: Shana senses a strong bloodlust
+ep12	I26755	Prompt: Collected Works pick-up in the street
+ep12	I26795	Street: First meeting with Shuri
+ep12	I26804	Prompt: Fight Shuri?
+ep12	I26830	If no: The party runs away
+ep12	I26846	Street: Shuri finds the party again
+ep12	I26863	First escape: Down a manhole
+ep12	I26655	Sewer: Index knows a weakening spell
+ep12	I26990	Repeat: Unused copy of the spell talk (place uncertain)
+ep12	I26515	Meiou Manor: Looking for something of Shuri's
+ep12	I26573	If going the wrong way: Misao turns the party back
+ep12	I26540	Meiou Manor: Something of Shuri's is found
+ep12	I26684	Sewer: Approach Shuri from below
+ep12	I27013	Repeat: Unused copy of the approach plan (place uncertain)
+ep12	I26620	Sewer: A strong current
+ep12	I26651	If stepping into the current: One of four cries
+ep12	I26641	First time swept away: The water must be stopped
+ep12	I27049	Repeat: Unused copy of the current scene (place uncertain)
+ep12	I26695	Prompt: Floodgate switch
+ep12	I26700	Repeat: Floodgate switch already used
+ep12	I27059	Repeat: Unused copy of the switch texts (place uncertain)
+ep12	I26858	If Shuri finds the party again: Escape and new direction
+ep12	I27065	Repeat: Unused copy of the escape line (place uncertain)
+ep12	I26710	Sewer: Right below Shuri, Haruka casts the spell
+ep12	I26731	Sewer: The spell works
+ep12	I26882	Street: The weakened Shuri
+ep12	I26889	After the battle: Margery and Marchosias appear
+ep12	I26924	After the boss battle: Margery leaves
+ep12	I02539	Novel scene: Alastor explains, Shana wakes up
+ep12	I26441	Academy: Is this world a story, too?
+ep12	I26462	Academy: On Entertainers, and the next world is Index's
+ep12	I02592	Party talk, before meeting Shuri: A dangerous bloodlust
+ep12	I02595	Party talk, after meeting Shuri: How to beat her
+ep12	I02600	Repeat: Shana on falling back
+ep12	I02602	Party talk, Meiou Manor: What the spell needs
+ep12	I02604	Repeat: Misao on what the spell needs
+ep12	I02606	Party talk, sewer: One line per direction of the bloodlust
+ep12	I02615	Party talk, back in the street: Smelly clothes
+ep12	I02619	Repeat: Kino on returning to the sewers
+ep12	I02620	Party talk, after the spell: Index is proud
+ep12	I02625	Repeat: Index on her grimoires
+ep13	I27471	Magic circle at school: Kizuna sends the party to Index's world
+ep13	I27457	Prompt: go to Index's world?
+ep13	I27468	If no: Kizuna asks what was forgotten
+ep13	I27449	Repeat: talking to the party again before leaving
+ep13	I27463	If yes: the party sets off
+ep13	I02657	Cutscene: Touma faces Kanzaki in the street
+ep13	I27554	Arrival in the residential street, after the cutscene
+ep13	I27123	Prompt: item pick-up near the arrival point (place uncertain)
+ep13	I27136	Prompt: second item pick-up near the arrival point (place uncertain)
+ep13	I27144	Prompt: healing circle near the arrival point
+ep13	I27263	If a rune paper is touched: thrown back to the start
+ep13	I27544	Prompt: a closer look at the paper on the gatepost
+ep13	I27280	Said after each rune paper on the street
+ep13	I27585	Main street: nobody around, plan for two magic circles
+ep13	I27609	East side: Index draws a magic circle (first of two)
+ep13	I27633	Prompt: rune paper on the median strip
+ep13	I27636	Prompt: rune paper on the pedestrian bridge
+ep13	I27638	Prompt: rune paper on the phone booth
+ep13	I27186	Prompt: item pick-up in the middle of the street (place uncertain)
+ep13	I27640	Prompt: rune paper on the windmill
+ep13	I27665	Prompt: rune paper in the shrubbery
+ep13	I27628	West side: Alastor points out the second spot
+ep13	I27745	West side: at the spot for the other magic circle
+ep13	I27667	Prompt: rune paper on the wall at the west end
+ep13	I27235	Prompt: key item pick-up at the west end
+ep13	I27255	Prompt: healing circle at the west end
+ep13	I27622	Both magic circles are drawn
+ep13	I27649	At the windmill: Shana uses the Fuzetsu
+ep13	I28153	The city has become invisible, Index knows the way
+ep13	I27205	Invisible city, middle of the street: pop music
+ep13	I27309	First rune charm torn up
+ep13	I27355	First stranger who turns out to be an enemy
+ep13	I27357	Repeat: every later stranger who is an enemy
+ep13	I27368	After the first of these battles: maybe a trap
+ep13	I27331	Second to fifth rune charm torn up
+ep13	I27179	Invisible city, middle of town: low engine
+ep13	I27183	Invisible city, middle road: exhaust fumes
+ep13	I27165	Invisible city, east crossing: crosswalk announcement
+ep13	I27169	Invisible city, east crossing: the bus
+ep13	I27172	Invisible city, east crossing: insects on the median strip
+ep13	I27151	Invisible city, east end: dance music
+ep13	I27155	Invisible city, east end: radio
+ep13	I27158	Invisible city, east crossing: heavy metal
+ep13	I28121	Prompt: item pick-up at the east end (place uncertain)
+ep13	I27112	Invisible city, residential area: smell of curry
+ep13	I27116	Invisible city, residential area: television
+ep13	I27120	Invisible city, residential area: classical music
+ep13	I27213	Invisible city, west crossing: traffic light
+ep13	I27218	Invisible city, west crossing: reggae
+ep13	I27226	Invisible city, west end: smell of grilled meat
+ep13	I27230	Invisible city, west end: high engine
+ep13	I27104	Repeat: same reply to Index, stored a second time
+ep13	I28140	Optional: Haruka asks a lost man near the windmill (place uncertain)
+ep13	I28131	Optional: Haruka asks a frightened person by the phone booth (place uncertain)
+ep13	I28134	Optional: Haruka asks a person counting prime numbers (place uncertain)
+ep13	I28103	Optional: Haruka asks a confused person at the east end (place uncertain)
+ep13	I28113	Optional: Haruka asks a person who thinks it's a dream (place uncertain)
+ep13	I28075	Optional: Haruka asks a man in the residential area (place uncertain)
+ep13	I28085	Optional: Haruka asks a second person in the residential area (place uncertain)
+ep13	I28198	Optional: Haruka asks a drunk at the west crossing (place uncertain)
+ep13	I28207	Optional: Haruka asks a person late for work (place uncertain)
+ep13	I28210	Optional: Haruka asks a gloomy person at the west end (place uncertain)
+ep13	I27346	Sixth rune charm torn up: something flickers
+ep13	I27274	Seventh charm torn up: back in the visible city
+ep13	I27681	West end of the street: an attack and a familiar face
+ep13	I27722	After the boss battle won against her
+ep13	I02695	Cutscene: Touma and Kanzaki, continued
+ep13	I27489	Back at school: Index wants to know more
+ep13	I27427	Later at school: what Zetsumu is after, next world
+ep13	I02767	Party talk on the street: music and Haruka's piano
+ep13	I02773	Party talk on the street: empty cars
+ep13	I02775	Repeat: party talk about the empty city
+ep13	I02776	Party talk on the street: enemies nobody can see
+ep13	I02779	Party talk on the street: magic that empties a city
+ep13	I02785	Party talk on the street: Dokuro calls out
+ep13	I02790	Party talk on the street: back to the magic circles
+ep13	I02762	Party talk with both magic circles drawn
+ep13	I02766	Repeat: party talk with both circles drawn
+ep13	I02741	Party talk in the invisible city: walking by smell and sound
+ep13	I02746	Party talk in the invisible city: bumping into things
+ep13	I02752	Party talk in the invisible city: Index's memory
+ep13	I02756	Party talk in the invisible city: tear up the runes
+ep13	I02758	Repeat: party talk about tearing up the runes
+ep13	I02731	Party talk once the city is visible again
+ep13	I02740	Repeat: party talk once the city is visible again
+ep13	I27768	Repeat: older street map, paper on the median strip
+ep13	I27771	Repeat: older street map, item pick-up
+ep13	I27789	Repeat: older street map, nobody around
+ep13	I27805	Repeat: older street map, east magic circle
+ep13	I27829	Repeat: older street map, paper on the bridge
+ep13	I27848	Repeat: older street map, paper on the phone booth
+ep13	I27869	Repeat: older street map, paper on the windmill
+ep13	I27885	Repeat: older street map, Shana uses the Fuzetsu
+ep13	I27924	Repeat: older street map, paper in the shrubbery
+ep13	I27954	Repeat: older street map, paper on the wall
+ep13	I27974	Repeat: older street map, attack at the west end
+ep13	I28021	Repeat: older street map, after the boss battle
+ep13	I28241	Repeat: older invisible map, confused person
+ep13	I28251	Repeat: older invisible map, person who thinks it's a dream
+ep13	I28258	Repeat: older invisible map, item pick-up
+ep13	I28391	Repeat: older invisible map, person late for work
+ep13	I28401	Repeat: older invisible map, gloomy person
+ep14	I28683	Magic circle at school: Kizuna sends the party to Haruka's world
+ep14	I28666	Prompt: go to Haruka's world?
+ep14	I28680	If no: Kizuna asks what was forgotten
+ep14	I28663	Repeat: talking to the party again before leaving
+ep14	I28675	If yes: the party sets off
+ep14	I02814	Cutscene: a boy and a crying girl in a park
+ep14	I28806	After the cutscene: the party lands in Haruka's room
+ep14	I28832	Prompt: locked door in Haruka's room
+ep14	I28464	First enemy in Haruka's room
+ep14	I28501	After that battle: a voice announces a journey
+ep14	I28731	The hall of doors, first time: sucked in
+ep14	I28571	Behind the first door, whichever room it is
+ep14	I28466	Second battle, in the first room
+ep14	I28752	The hall of doors, second time
+ep14	I28469	Third battle
+ep14	I28756	Repeat: the hall of doors, every later time
+ep14	I28470	Repeat: calls before every later battle (one at random)
+ep14	I28878	School festival, first visit
+ep14	I28891	Prompt: locked door at the school festival
+ep14	I28536	Prompt: memo found at the school festival
+ep14	I28940	Summer Comiket hall, first visit
+ep14	I28956	Prompt: item pick-up in the Comiket hall
+ep14	I28539	Prompt: memo found in the Comiket hall
+ep14	I28987	Yuuto's room, first visit
+ep14	I28543	Prompt: memo found in Yuuto's room
+ep14	I28567	After the third different room: all are Haruka's memories
+ep14	I29028	Hazuki's room, first visit
+ep14	I29042	Prompt: locked door in Hazuki's room
+ep14	I29048	Prompt: item pick-up in Hazuki's room
+ep14	I28544	Prompt: memo found in Hazuki's room
+ep14	I29079	Haruka's classroom, first visit
+ep14	I29094	Prompt: locked door in the classroom
+ep14	I28545	Prompt: memo found in the classroom
+ep14	I29123	Music room, first visit
+ep14	I29138	Prompt: locked door in the music room
+ep14	I28549	Prompt: memo found in the music room
+ep14	I28827	If another member lands the last hit: Haruka's room again
+ep14	I28828	Repeat: Haruka's room again, every later time
+ep14	I28881	School festival, second and third visit
+ep14	I28518	If the festival is the first room seen three times
+ep14	I28944	Comiket hall, second and third visit
+ep14	I28520	If the Comiket hall is the first room seen three times
+ep14	I28994	Yuuto's room, second and third visit
+ep14	I28521	If Yuuto's room is the first room seen three times
+ep14	I29031	Hazuki's room, second and third visit
+ep14	I28523	If Hazuki's room is the first room seen three times
+ep14	I29083	Classroom, second and third visit
+ep14	I28524	If the classroom is the first room seen three times
+ep14	I29127	Music room, second and third visit
+ep14	I28526	If the music room is the first room seen three times
+ep14	I28527	If a second room is seen three times: the festival
+ep14	I28528	If a second room is seen three times: the Comiket hall
+ep14	I28529	If a second room is seen three times: Yuuto's room
+ep14	I28530	If a second room is seen three times: Hazuki's room
+ep14	I28531	If a second room is seen three times: the classroom
+ep14	I28532	If a second room is seen three times: the music room
+ep14	I28884	Repeat: school festival, fourth visit and later
+ep14	I28947	Repeat: Comiket hall, fourth visit and later
+ep14	I28997	Repeat: Yuuto's room, fourth visit and later
+ep14	I29034	Repeat: Hazuki's room, fourth visit and later
+ep14	I29086	Repeat: classroom, fourth visit and later
+ep14	I29130	Repeat: music room, fourth visit and later
+ep14	I28550	All six memos found: what do they mean?
+ep14	I28556	Haruka solves the memos: an order for the last hit
+ep14	I28886	In the right order, Taiga first: the school festival
+ep14	I28948	In the right order, Shana second: the Comiket hall
+ep14	I29188	Dokuro third: piano competition waiting room, first visit
+ep14	I29178	Prompt: locked door in the waiting room
+ep14	I29191	If the party has been to the waiting room before
+ep14	I29194	Waiting room: the order seems right, Kino is next
+ep14	I29240	Kino fourth: the beach, first visit
+ep14	I29244	If the party has been to the beach before
+ep14	I29247	Beach: the order seems right, the hero is next
+ep14	I29291	The hero fifth: the library, first visit
+ep14	I29294	If the party has been to the library before
+ep14	I29297	Library: the order is right, Iriya is last
+ep14	I29357	Iriya last: the park from the beginning
+ep14	I29382	In the park: the boss before the battle
+ep14	I29406	After the boss battle is won
+ep14	I02867	Cutscene: the boy and girl in the park, continued
+ep14	I29422	The party leaves the park, a watcher stays behind
+ep14	I28703	Back at school: Haruka's childhood memory
+ep14	I28633	Later at school: feelings, Zetsumu's whereabouts, next world
+ep14	I28412	Optional: Yoko's necklace, the cat is found in Haruka's room
+ep14	I28448	Optional: Yoko's necklace, the cat vanishes the first time
+ep14	I28431	Optional: Yoko's necklace, cat seen again (one at random)
+ep14	I28447	Optional: Yoko's necklace, the cat vanishes again
+ep14	I28415	Optional: Yoko's necklace, the cat cornered in the park
+ep14	I29328	Optional: Yoko's necklace, after the battle with the cat
+ep14	I02918	Party talk in Haruka's room on arrival
+ep14	I02923	Repeat: party talk in Haruka's room on arrival
+ep14	I02925	Party talk in Haruka's room later on
+ep14	I02930	Party talk at the school festival: other schools' festivals
+ep14	I02934	Party talk at the school festival: which one to visit
+ep14	I02938	Repeat: party talk at the school festival
+ep14	I02939	Party talk in the Comiket hall: the smell
+ep14	I02945	Party talk in the Comiket hall: Haruka sees the books
+ep14	I02948	Repeat: party talk in the Comiket hall
+ep14	I02949	Party talk in Yuuto's room
+ep14	I02953	Party talk in Hazuki's room: stuffed animals
+ep14	I02956	Party talk in Hazuki's room: Haruka's family is rich
+ep14	I02960	Repeat: party talk in Hazuki's room
+ep14	I02961	Party talk in the classroom
+ep14	I02964	Repeat: party talk in the classroom
+ep14	I02965	Party talk in the music room
+ep14	I02969	Repeat: party talk in the music room
+ep14	I02989	Party talk with all six memos: names and foods
+ep14	I02992	Party talk with all six memos: Dokuro's counting rhyme
+ep14	I02995	Repeat: party talk with all six memos
+ep14	I02996	Party talk once the order is known
+ep14	I02970	Party talk in the piano competition waiting room
+ep14	I02973	Repeat: party talk in the waiting room
+ep14	I02974	Party talk on the beach: time for a swim
+ep14	I02981	Party talk on the beach: who they'd come with
+ep14	I02985	Party talk in the library
+ep14	I02987	Repeat: party talk in the library
+ep14	I02998	Party talk in the park
+ep14	I03001	Repeat: party talk in the park
+ep15	I29549	Library: Kizuna's briefing for the third trip to Shana's world
+ep15	I29527	Prompt: go to the world of "Shakugan no Shana"?
+ep15	I29534	If yes: the party sets off
+ep15	I29544	If no: Kizuna asks what you forgot
+ep15	I29519	Repeat: Shana asks again after you said no
+ep15	I03024	Cutscene: Friagne and Marianne wait for Shana, first half
+ep15	I29714	First floor of the ruined department store: arrival
+ep15	I29756	Optional: accessory department, first floor
+ep15	I29762	Repeat: accessory department, second look
+ep15	I29764	Optional: general goods department, first floor
+ep15	I29733	First floor: the enemy blocking the stairs, before the fight
+ep15	I29750	After the first fight with the poisonous enemy
+ep15	I29831	Optional: men's clothing, second floor
+ep15	I29836	Repeat: men's clothing, second look
+ep15	I29822	Optional: bookstore on the second floor, before the clue is known
+ep15	I29838	Optional: second-floor stairs that only go down
+ep15	I29792	Second floor: the enemy guarding the stairs up, before the fight
+ep15	I29816	After the first fight with the confusing enemy
+ep15	I29929	Optional: women's underwear, third floor
+ep15	I29936	Repeat: women's underwear, second look
+ep15	I29882	Third floor: the enemy at the stairs, before the fight
+ep15	I29906	After the first fight with the paralyzing enemy: a key
+ep15	I29938	Third floor: the stairs up give way
+ep15	I29847	Back on the second floor after the stairs collapse
+ep15	I29735	If you fight again: the poisonous enemy, back after the fall
+ep15	I29797	If you fight again: the confusing enemy, back after the fall
+ep15	I29887	If you fight again: the paralyzing enemy, back after the fall
+ep15	I29946	Third floor: a hole in the floor
+ep15	I29948	Down through the hole in the floor
+ep15	I29843	Second floor: the part that was blocked before
+ep15	I29840	Optional: another hole, leading down to the first floor
+ep15	I29916	Third floor, by the elevator: Marianne, before the fight
+ep15	I29920	After the fight with Marianne: her last words
+ep15	I29971	The elevator reaches the roof
+ep15	I29982	If the Small Key is missing: the roof door is locked
+ep15	I29983	Prompt: the Small Key opens the roof door
+ep15	I30061	Beyond the door: Friagne behind his barrier
+ep15	I30180	Optional: key item pick-up near Friagne
+ep15	I30112	First steps on the floor around the barrier
+ep15	I30117	Walking up to the barrier without the answer
+ep15	I30008	Thrown back to the roof entrance, into three fights
+ep15	I30031	After the three fights: what was the clue again?
+ep15	I29824	Bookstore, second floor: looking up "the lost joy"
+ep15	I29829	Repeat: bookstore, once the clue is written down
+ep15	I30131	The barrier is solved: facing Friagne, before the fight
+ep15	I30162	After the fight with Friagne
+ep15	I03071	Cutscene: Marianne, Friagne and Shana, second half
+ep15	I29584	Library: back at school, Shana has been watching someone
+ep15	I29603	Chapter 16 opening (stored in ep15): the hero's headache
+ep15	I03108	Chapter 16 opening (stored in ep15): a voice in the dark
+ep15	I29616	Chapter 16 opening (stored in ep15): Zetsumu appears in the library
+ep15	I29634	Chapter 16 opening (stored in ep15): Zetsumu's aim, before the fight
+ep15	I29646	Chapter 16 opening (stored in ep15): after the fight nobody can win
+ep15	I30206	Chapter 16 opening (stored in ep15): Zetsumu's words come back
+ep15	I29683	Chapter 16 opening (stored in ep15): Kizuna leaves the choice open
+ep15	I03176	Party talk: first floor, before the first enemy
+ep15	I03179	Repeat: party talk, before the first enemy
+ep15	I03144	Party talk: accessory department
+ep15	I03147	Party talk: general goods department
+ep15	I03155	Party talk: general goods department, second talk
+ep15	I03160	Repeat: party talk, general goods department, from the third talk
+ep15	I03180	Party talk: after the poisonous enemy
+ep15	I03184	Repeat: party talk, after the poisonous enemy
+ep15	I03161	Party talk: bookstore
+ep15	I03166	Repeat: party talk, bookstore
+ep15	I03167	Party talk: men's clothing
+ep15	I03171	Repeat: party talk, men's clothing
+ep15	I03172	Party talk: women's underwear
+ep15	I03175	Repeat: party talk, women's underwear
+ep15	I03185	Party talk: after the stairs collapse
+ep15	I03190	Party talk: after the drop into the blocked part
+ep15	I03193	Repeat: party talk, looking for a way to the roof
+ep15	I03195	Party talk: after seeing Friagne's barrier
+ep15	I03198	Party talk: after being thrown back by the barrier
+ep15	I03201	Party talk: after looking up the clue
+ep15	I03204	Repeat: party talk, after looking up the clue
+ep16	I31547	Repeat: Zetsumu's words from the opening in ep15, unused copy (place uncertain)
+ep16	I30615	Library: the hero tells Kizuna what he has decided
+ep16	I30584	Prompt: head for Zetsumu? Are you really sure?
+ep16	I30588	If the game was cleared before: warning about a stronger Zetsumu
+ep16	I30593	If yes: the party leaves, Kizuna says goodbye
+ep16	I30611	If no: Kizuna asks what you forgot
+ep16	I30576	Repeat: Shana asks again after you said no
+ep16	I30727	Cemetery of Zetsumu's castle: arrival
+ep16	I30742	Optional: a gate that is shut tight
+ep16	I30757	Cemetery: a crumbling wall and the pickaxe
+ep16	I30766	Optional: grave of the Chamberlain
+ep16	I30776	Cemetery: a second wall resists the pickaxe
+ep16	I30782	Repeat: the second wall, tried again
+ep16	I30772	Optional: a collapsed gate
+ep16	I30769	Grave of the Gunpowder Maker: the way in
+ep16	I30881	Inside the grave: Gunpowder Balls
+ep16	I30895	If you already tried the second wall: Misao has an idea
+ep16	I30902	Inside the grave: enemies turn up
+ep16	I30783	Cemetery: the Gunpowder Ball against the second wall
+ep16	I30825	Optional: a door that is shut tight, upper cemetery
+ep16	I30837	Optional: a gate that is shut tight, upper cemetery
+ep16	I30833	Optional: a collapsed gate, upper cemetery
+ep16	I30813	Optional: item pick-up, upper cemetery (place uncertain)
+ep16	I30840	Upper cemetery: a well
+ep16	I30842	Prompt: go down into the well?
+ep16	I30848	If no: staying out of the well
+ep16	I30920	Prompt: climb back out of the well?
+ep16	I30924	If no: staying in the well, or leaving the lever alone
+ep16	I30926	Underground waterway: a strong current
+ep16	I30935	Underground waterway: swept away
+ep16	I30943	Washed ashore at a mirror: a school on the other side
+ep16	I31586	Iriya's world: arrival at the school
+ep16	I31580	Repeat: Iriya's world, entered again
+ep16	I31782	Optional: the school door, Iriya's world
+ep16	I31788	Optional: the card key lock, Iriya's world
+ep16	I31792	Optional: writing on the wall, Iriya's world
+ep16	I31797	Optional: the gym door, Iriya's world
+ep16	I31808	Optional: writing on the wall, other half of the school
+ep16	I31814	Optional: the gym door, other half of the school
+ep16	I31688	Iriya's world, the pool: Asaba and the Soul Tablet
+ep16	I30315	Back from Iriya's world: the collapse has begun
+ep16	I31080	Optional: a door that is shut tight, castle passage
+ep16	I31099	Castle passage: a locked door
+ep16	I30271	Prompt: enter the world in the mirror? (from the second mirror on)
+ep16	I31599	Kino's world: arrival
+ep16	I31598	Repeat: Kino's world, entered again
+ep16	I31764	If you step into the void: thrown out of a mirror world
+ep16	I31832	Optional: item pick-up, Kino's world
+ep16	I31693	Kino's world: Hermes and the Soul Tablet
+ep16	I30327	Back from Kino's world
+ep16	I30956	Eastern waterway: Shana senses enemies
+ep16	I30962	Eastern waterway: the first enemies
+ep16	I30959	Eastern waterway: more enemies
+ep16	I31606	Index's world: arrival
+ep16	I31605	Repeat: Index's world, entered again
+ep16	I31700	Index's world: Kamijou and the Soul Tablet
+ep16	I30332	Back from Index's world
+ep16	I30965	Prompt: pull the lever in the waterway?
+ep16	I30969	If yes: a floodgate closes
+ep16	I30970	Repeat: the lever, already pulled
+ep16	I30972	Waterway without the current: the Chamberlain's Key
+ep16	I31002	Repeat: the lever, once the current has stopped
+ep16	I31012	Repeat: the way out of the well, once the current has stopped
+ep16	I31024	Repeat: the current, other copy of the waterway
+ep16	I31028	If not met before: enemies sensed, once the current has stopped
+ep16	I31031	If not fought before: enemies, once the current has stopped
+ep16	I31051	If not fought before: more enemies, once the current has stopped
+ep16	I31054	If not found before: the Chamberlain's Key, once the current has stopped
+ep16	I31613	Haruka's world: arrival, Hazuki's message
+ep16	I31611	Repeat: Haruka's world, entered again
+ep16	I31907	Optional: the school gate, Haruka's world
+ep16	I31705	Haruka's world: Mika, Yuuto and the Soul Tablet
+ep16	I30335	Back from Haruka's world
+ep16	I31096	Castle passage: the Chamberlain's Key opens the locked door
+ep16	I31139	Inside the castle: enemies at the next mirror
+ep16	I31636	Dokuro's world: arrival
+ep16	I31634	Dokuro's world: a voice, heard on every visit
+ep16	I31638	Dokuro's world: whose voice it was
+ep16	I31635	Repeat: Dokuro's world, entered again
+ep16	I31951	If you walk into a trap: the first place again
+ep16	I31959	Dokuro's world: Sakura in sight, and a trap
+ep16	I31976	If the painted floor is still a secret: Dokuro runs to Sakura
+ep16	I31954	If you walk onto the painted floor yourself: it holds your weight
+ep16	I32000	Dokuro's world: Sakura in danger, before the fight
+ep16	I31713	Dokuro's world: Sakura and the Soul Tablet
+ep16	I30338	Back from Dokuro's world
+ep16	I31275	Upper catwalk: an enemy at the next mirror
+ep16	I31641	Taiga's world: arrival
+ep16	I31640	Repeat: Taiga's world, entered again
+ep16	I32055	Optional: elevator, apartment building
+ep16	I32078	Optional: elevator, Taiga's floor
+ep16	I32086	Apartment building: the way to Taiga's room is cut off
+ep16	I32112	Optional: elevator, one floor further up
+ep16	I32134	Optional: elevator, top floor
+ep16	I32217	The room above Taiga's: a Gunpowder Ball
+ep16	I32159	Landing in Taiga's apartment
+ep16	I32154	Optional: the apartment door
+ep16	I31720	Taiga's world: Ryuji and the Soul Tablet
+ep16	I30341	Back from Taiga's world
+ep16	I31652	Misao's world: arrival
+ep16	I31650	Repeat: Misao's world, entered again
+ep16	I32263	Optional: the body on the floor, Misao's world
+ep16	I32273	Prompt: the password for the security door
+ep16	I32286	Prompt: the two spellings the password check accepts
+ep16	I32292	If right: security is off
+ep16	I32298	If you cancel: stop entering the password?
+ep16	I32300	If wrong: the hero reminds you of the password
+ep16	I31730	Misao's world: Tomoharu and the Soul Tablet
+ep16	I30343	Back from Misao's world
+ep16	I30231	First fall from the catwalk, where the bridge has broken
+ep16	I30251	After the first fall: maybe falling helps
+ep16	I31258	If you first fall from the upper catwalk: same cry (place uncertain)
+ep16	I31196	If you first fall from the middle catwalk: same cry (place uncertain)
+ep16	I31129	If you first land on the castle floor: same thought (place uncertain)
+ep16	I31215	If you first land on the middle catwalk: same thought (place uncertain)
+ep16	I31162	Castle floor: two enemies at the last mirror
+ep16	I31164	Castle floor: more enemies follow
+ep16	I31658	Shana's world: arrival, a faint voice
+ep16	I31657	Repeat: Shana's world, entered again
+ep16	I32344	Optional: item pick-up, Shana's world
+ep16	I32359	Shana's world: Yuji's voice from the west
+ep16	I31741	Shana's world: Yuji's last words
+ep16	I30345	Back from Shana's world: all eight worlds visited
+ep16	I30275	Prompt: the broken mirrors afterwards, one line per world
+ep16	I31168	If this is your first fall: the hole beside the last mirror
+ep16	I31104	If this was your first fall: landing in front of the graves
+ep16	I31341	The eight graves: arrival
+ep16	I31367	The eight graves: Zetsumu's voice makes a demand
+ep16	I30367	Prompt: a gravestone with a hollow
+ep16	I30369	Setting the Soul Tablets into the gravestones, one by one
+ep16	I30366	Repeat: a gravestone with its tablet in place
+ep16	I31405	All eight tablets are set: the way to Zetsumu opens
+ep16	I03363	Party talk: cemetery, start
+ep16	I03368	Party talk: with the Gunpowder Balls
+ep16	I03370	Repeat: party talk, with the Gunpowder Balls
+ep16	I03371	Party talk: behind the second wall
+ep16	I03373	Repeat: party talk, behind the second wall
+ep16	I03315	Party talk: inside Iriya's world
+ep16	I03318	Repeat: party talk, inside Iriya's world
+ep16	I03339	Party talk: after Iriya's world
+ep16	I03374	Party talk: the underground current
+ep16	I03376	Repeat: party talk, the underground current
+ep16	I03319	Party talk: inside Kino's world
+ep16	I03321	Repeat: party talk, inside Kino's world
+ep16	I03342	Party talk: after Kino's world
+ep16	I03322	Party talk: inside Index's world
+ep16	I03345	Party talk: after Index's world
+ep16	I03377	Party talk: after the lever, before the key
+ep16	I03379	Party talk: with the Chamberlain's Key
+ep16	I03382	Repeat: party talk, with the Chamberlain's Key
+ep16	I03324	Party talk: inside Haruka's world
+ep16	I03326	Repeat: party talk, inside Haruka's world
+ep16	I03350	Party talk: after Haruka's world
+ep16	I03383	Party talk: behind the locked door
+ep16	I03385	Repeat: party talk, behind the locked door
+ep16	I03327	Party talk: inside Dokuro's world
+ep16	I03354	Party talk: after Dokuro's world
+ep16	I03331	Party talk: inside Taiga's world
+ep16	I03333	Repeat: party talk, inside Taiga's world
+ep16	I03355	Party talk: after Taiga's world
+ep16	I03334	Party talk: inside Misao's world
+ep16	I03336	Repeat: party talk, inside Misao's world
+ep16	I03356	Party talk: after Misao's world
+ep16	I03337	Party talk: inside Shana's world
+ep16	I03338	Repeat: party talk, inside Shana's world
+ep16	I03360	Party talk: after Shana's world
+ep16	I03309	Party talk: at the eight graves
+ep16	I03313	Repeat: party talk, at the eight graves
+ep16	I03386	Party talk: all tablets set, before the last battle
+ep16	I03390	Party talk: before the last battle, second talk
+ep16	I03395	Repeat: party talk, before the last battle
+ep16	I31463	Facing Zetsumu: before the first round
+ep16	I31506	Facing Zetsumu: before the second round
+ep16	I31526	After the last battle: Zetsumu's question
+ep16	I03258	Ending, after the staff roll: Shana speaks to you
+ep16	I03273	Ending: words on the screen while a book opens
+ep16	I03281	Ending: Kizuna's voice over the book
+ep16	I30477	Ending, library in the dark: Kizuna wakes up
+ep16	I30635	Ending, library: Kizuna and the hero
+ep16	I03294	Prompt: save your clear data?
+ep16	I03301	If no: the clear data is not saved, really?
+ep17	I32450	First ruined world ("Spice and Wolf"): arrival
+ep17	I32515	Prompt: magic circle, first ruined world
+ep17	I32405	Prompt: the way back to school, first ruined world
+ep17	I32411	If yes: back to school, first ruined world
+ep17	I32434	If no: staying in the first ruined world
+ep17	I32436	If you touch the wrong thing: first ruined world
+ep17	I32476	First ruined world: the Story Seed is found
+ep17	I32503	Library: Kizuna takes the first Story Seed
+ep17	I03424	Second ruined world ("Baccano!"): voices in the dark
+ep17	I32578	Second ruined world: arrival
+ep17	I32649	Prompt: magic circle, second ruined world
+ep17	I32536	Prompt: the way back to school, second ruined world
+ep17	I32542	If yes: back to school, second ruined world
+ep17	I32565	If no: staying in the second ruined world
+ep17	I32567	If you touch the wrong thing: second ruined world
+ep17	I32600	Second ruined world: the Story Seed is found
+ep17	I32631	If the arcade offer is still new: the voice says farewell
+ep17	I32632	If the arcade offer is already known: the voice says farewell
+ep17	I32633	Second ruined world: who was that voice?
+ep17	I32640	Library: Kizuna takes the second Story Seed
+ep17	I32715	Third ruined world ("Inukami!"): arrival
+ep17	I32767	Prompt: magic circle, third ruined world
+ep17	I32670	Prompt: the way back to school, third ruined world
+ep17	I32676	If yes: back to school, third ruined world
+ep17	I32699	If no: staying in the third ruined world
+ep17	I32701	If you touch the wrong thing: third ruined world
+ep17	I32727	Third ruined world: the Story Seed is found
+ep17	I32759	Library: Kizuna takes the third Story Seed
+ep17	I03485	Repeat: scene replay, Holo and Lawrence
+ep17	I03497	Repeat: scene replay, Firo and Ennis (the voices come first)
+ep17	I03508	Repeat: scene replay, Keita and Yoko
+ep17	I03441	Party talk: first ruined world
+ep17	I03450	Party talk: first ruined world, second talk
+ep17	I03453	Repeat: party talk, what a Story Seed looks like
+ep17	I03454	Party talk: second ruined world
+ep17	I03461	Party talk: second ruined world, second talk
+ep17	I03466	Repeat: party talk, second ruined world
+ep17	I03467	Party talk: third ruined world
+ep17	I03470	Party talk: third ruined world, second talk
+ep17	I03473	Party talk: third ruined world, third talk
+hub0	I14065	Prompt: a room that is still closed
+hub0	I14004	Asaba: first meeting at school, after chapter 1
+hub0	I14018	Repeat: Asaba, first meeting
+hub0	I14001	Asaba: card hint, after chapter 4
+hub0	I14021	Asaba: offers Iriya a haircut, after chapter 5
+hub0	I14037	Repeat: Asaba, asks for understanding for Iriya
+hub0	I14040	Asaba: runs into Enomoto, after chapter 9
+hub0	I14052	Repeat: Asaba, Iriya looks relieved here
+hub0	I14055	Asaba: before the last battle
+hub0	I14062	Repeat: Asaba, before the last battle
+hub0	I13901	Dokuro: first talk at school, sick of Zetsumu
+hub0	I13911	Repeat: Dokuro, off to share the icky feeling
+hub0	I13889	Dokuro: card hint, after chapter 5
+hub0	I13913	Dokuro: the Sensitive Salaryman Sausage, after chapter 8
+hub0	I13932	Repeat: Dokuro, the Sensitive Salaryman Sausage
+hub0	I13935	Dokuro: a code name for Sakura, after chapter 11
+hub0	I13951	Repeat: Dokuro, Sakura's code name is official
+hub0	I13954	Dokuro: volunteers before the last battle
+hub0	I13962	Repeat: Dokuro, before the last battle
+hub0	I13967	Enomoto: first meeting at school
+hub0	I13975	Repeat: Enomoto, first meeting
+hub0	I13977	Enomoto: cup noodles on the roof, after chapter 12
+hub0	I13987	Repeat: Enomoto, cup noodles on the roof
+hub0	I13991	Enomoto: before the last battle
+hub0	I13998	Repeat: Enomoto, before the last battle
+hub0	I13988	Optional: Enomoto's rumor of a ghost, after the ending
+hub1	I14132	Iriya: first talk at school, after chapter 1
+hub1	I14145	Repeat: Iriya, first talk
+hub1	I14120	Iriya: card hint, after chapter 4
+hub1	I14149	Iriya: says it again, Asaba steps in, after chapter 5
+hub1	I14147	Repeat: Iriya, will do what Asaba says
+hub1	I14126	Iriya: card hint without the stammer, after chapter 9
+hub1	I14159	Iriya: one of us could be an impostor, after chapter 9
+hub1	I14167	Repeat: Iriya, none of us could trust anyone
+hub1	I14169	Iriya: before the last battle
+hub1	I14179	Repeat: Iriya, before the last battle
+hub1	I14187	Asaba: first meeting at school, after chapter 1
+hub1	I14197	Repeat: Asaba, first meeting
+hub1	I14184	Asaba: card hint, after chapter 4
+hub1	I14200	Asaba: offers Iriya a haircut, after chapter 5
+hub1	I14214	Repeat: Asaba, asks for understanding for Iriya
+hub1	I14217	Asaba: runs into Enomoto, after chapter 9
+hub1	I14230	Repeat: Asaba, Iriya looks relieved here
+hub1	I14105	Optional: Asaba and Iriya recall who wore Firo's hat (place uncertain)
+hub1	I14233	Asaba: before the last battle
+hub1	I14240	Repeat: Asaba, before the last battle
+hub1	I14246	Ryuji: first meeting, mistaken for a servant of Zetsumu
+hub1	I14258	Repeat: Ryuji, just has mean-looking eyes
+hub1	I14242	Ryuji: card hint, after chapter 6
+hub1	I14260	Ryuji: Enomoto tries to recruit him, after chapter 9
+hub1	I14270	Repeat: Ryuji, tired of talk about his eyes
+hub1	I14272	Ryuji: asks Kitamura to cheer Taiga on, after chapter 11
+hub1	I14285	Repeat: Ryuji, worries how Taiga will take it
+hub1	I14288	Ryuji: before the last battle
+hub1	I14297	Repeat: Ryuji, before the last battle
+hub1	I14301	Yusaku: first meeting, Haruka shows him around
+hub1	I14313	Repeat: Yusaku, leaves Zetsumu to the party
+hub1	I14315	Yusaku: Shuri asks for his help, after chapter 9
+hub1	I14330	Repeat: Yusaku, a fascinating crowd
+hub1	I14333	Yusaku: talks to Riku, after chapter 12
+hub1	I14344	Repeat: Yusaku, a dog you can talk to
+hub1	I14346	Yusaku: before the last battle
+hub1	I14353	Repeat: Yusaku, before the last battle
+hub1	I14357	Komoe: first meeting with Kamijou
+hub1	I14371	Repeat: Komoe, thought she had blacked out again
+hub1	I14374	Komoe: feeds Riku and Sabato, after chapter 13
+hub1	I14388	Repeat: Komoe, feeds Riku and Sabato
+hub1	I14392	Komoe: before the last battle
+hub1	I14397	Repeat: Komoe, before the last battle
+hub2	I14520	Shana: what is known about Zetsumu, early chapters
+hub2	I14530	Repeat: Shana, why destroy the worlds
+hub2	I14511	Shana: card advice, after chapter 4
+hub2	I14515	Repeat: Shana, card advice
+hub2	I14533	Shana: the fake Minori, after chapter 6
+hub2	I14547	Repeat: Shana, Zetsumu's sudden growth
+hub2	I14550	Shana: every tampered world visited, after chapter 8
+hub2	I14561	Repeat: Shana, keep searching the worlds
+hub2	I14564	Shana: Margery and Marchosias turn up, after chapter 12
+hub2	I14579	Repeat: Shana, Margery and Marchosias
+hub2	I14582	Shana: this world was made for two, before the last battle
+hub2	I14595	Repeat: Shana, before the last battle
+hub2	I14430	Lawrence: first meeting, opens his shop
+hub2	I14441	Lawrence: separated from Holo, before the Spice and Wolf seed
+hub2	I14448	Prompt: Lawrence's shop greeting
+hub2	I14447	Prompt: Lawrence's shop greeting, new goods in stock
+hub2	I14442	Lawrence: thanks after the Spice and Wolf seed
+hub2	I14444	Prompt: Lawrence offers the book "Baccano!", after chapter 7
+hub2	I14445	Prompt: Lawrence offers the book "Inukami!", after chapter 11
+hub2	I14449	Lawrence: before the last battle
+hub2	I14491	Holo: first meeting at her card shop
+hub2	I14496	Repeat: Holo, is Holo and naught else
+hub2	I14499	Prompt: Holo's shop greeting, new wares
+hub2	I14500	Holo: a smile for sale
+hub2	I14502	Holo: business is business, after her world is saved
+hub2	I14454	Optional: Holo has lost her wheat, after chapter 5
+hub2	I14470	Prompt: take on Holo's request?
+hub2	I14473	If yes: the party will look for the wheat
+hub2	I14477	If no: Holo will not force anyone
+hub2	I14509	If no: Holo, asked again
+hub2	I14482	Optional: Holo gets her wheat back
+hub2	I14497	Holo: closing sale before the last battle
+hub2	I14601	Yasuko: first meeting with Ryuji's mother
+hub2	I14616	Repeat: Yasuko, introduces herself
+hub2	I14619	Yasuko: Ryuji's father, after chapter 9
+hub2	I14630	Repeat: Yasuko, Ryuji's father was so cool
+hub2	I14633	Yasuko: drinks with Komoe and Margery, after chapter 12
+hub2	I14651	Repeat: Yasuko, wants to go home
+hub2	I14653	Yasuko: summer vacation, before the last battle
+hub2	I14668	Repeat: Yasuko, before the last battle
+hub2	I14716	Tomoharu: he and Misao can split up, after chapter 7
+hub2	I14728	Repeat: Tomoharu, glad they can split up
+hub2	I14712	Tomoharu: card hint, after chapter 7
+hub2	I14730	Tomoharu: explains what Misao is, after chapter 8
+hub2	I14737	Repeat: Tomoharu, Misao is a projection
+hub2	I14739	Tomoharu: wishes Misao could make friends, after chapter 11
+hub2	I14747	Repeat: Tomoharu, wishes Misao could make friends
+hub2	I14749	Tomoharu: before the last battle
+hub2	I14754	Repeat: Tomoharu, before the last battle
+hub2	I14674	Misao: angry at Zetsumu's fakes, after chapter 7
+hub2	I14682	Repeat: Misao, angry at Zetsumu's fakes
+hub2	I14670	Misao: card hint, after chapter 7
+hub2	I14684	Misao: all eight worlds visited, after chapter 8
+hub2	I14691	Repeat: Misao, so many people together
+hub2	I14693	Misao: envies readers of the books, after chapter 11
+hub2	I14701	Repeat: Misao, envies readers of the books
+hub2	I14703	Misao: Zetsumu knows you, before the last battle
+hub2	I14710	Repeat: Misao, before the last battle
+hub2	I14757	Optional: Mikoto stalks Kamijou, after the ending
+hub2	I14768	Repeat: Mikoto, why she picks the fight
+hub4	I14846	Kizuna: boys from the book worlds, after chapter 1
+hub4	I14857	Repeat: Kizuna reads "Kino's Journey", before chapter 2
+hub4	I14864	Kizuna: reads "A Certain Magical Index", before chapter 3
+hub4	I14867	Kizuna: reads "Haruka Nogizaka's Secret", before chapter 4
+hub4	I14869	Kizuna: jealous over Haruka, after chapter 4
+hub4	I14879	Repeat: Kizuna reads "Dokuro-chan", before chapter 5
+hub4	I15331	Kizuna: gets the "Spice and Wolf" seed (place uncertain)
+hub4	I14881	Kizuna: reads "Toradora!", before chapter 6
+hub4	I14883	Kizuna: reads "Asura Cryin'", before chapter 7
+hub4	I14885	Kizuna: reads "Shakugan no Shana", before chapter 8
+hub4	I14859	Kizuna: the new book "Baccano!", after chapter 7
+hub4	I15340	Kizuna: gets the "Baccano!" seed
+hub4	I14887	Kizuna: reads on in "Iriya no Sora", before chapter 9
+hub4	I14889	Kizuna: cannot tell Iriya her future, after chapter 9
+hub4	I14900	Repeat: Kizuna reads on in "Index", before chapter 10
+hub4	I14902	Kizuna: reads on in "Kino's Journey", before chapter 11
+hub4	I14904	Kizuna: finds the hero tougher, after chapter 11
+hub4	I14913	Repeat: Kizuna reads on in "Shana", before chapter 12
+hub4	I14861	Kizuna: the new book "Inukami!", after chapter 11
+hub4	I15345	Kizuna: gets the "Inukami!" seed
+hub4	I14915	Kizuna: reads on in "Index", before chapter 13
+hub4	I14917	Kizuna: reads on in "Haruka", before chapter 14
+hub4	I14919	Kizuna: reads on in "Shana", before chapter 15
+hub4	I14921	Kizuna: before the last battle
+hub4	I14943	Index: sums up the mission, after chapter 3
+hub4	I14952	Repeat: Index, sums up the mission
+hub4	I14937	Index: card hint, after chapter 4
+hub4	I14954	Index: life on the run back home, after chapter 8
+hub4	I14961	Repeat: Index, life on the run back home
+hub4	I14963	Index: wonders about her future, after chapter 13
+hub4	I14972	Repeat: Index, wonders about her future
+hub4	I14974	Index: can you remember it all, before the last battle
+hub4	I14981	Repeat: Index, before the last battle
+hub4	I15018	Haruka: thrilled to meet everyone, after chapter 4
+hub4	I15029	Repeat: Haruka, happy to have met everyone
+hub4	I15032	Haruka: the magazine that began it all, after chapter 8
+hub4	I15045	Repeat: Haruka, making people happy is amazing
+hub4	I15047	Haruka: praises Kizuna's care, after chapter 11
+hub4	I15057	Repeat: Haruka, praises Kizuna's care
+hub4	I15060	Haruka: gives a charm before the last battle
+hub4	I15065	Repeat: Haruka, a cat or a bear
+hub4	I15069	Yuuto: take good care of Kizuna, first meeting
+hub4	I15080	Repeat: Yuuto, take good care of Kizuna
+hub4	I15067	Yuuto: card hint, after chapter 4
+hub4	I15082	Yuuto: creations can kill each other, after chapter 8
+hub4	I15085	Yuuto: goes on, look after Haruka
+hub4	I15088	Repeat: Yuuto, creations can kill each other
+hub4	I15090	Yuuto: other kinds of Entertainers, after chapter 13
+hub4	I15097	Repeat: Yuuto, other kinds of Entertainers
+hub4	I15100	Yuuto: before the last battle
+hub4	I15108	Repeat: Yuuto, before the last battle
+hub4	I15125	Dokuro: sick of Zetsumu, after chapter 5
+hub4	I15134	Repeat: Dokuro, off to share the icky feeling
+hub4	I15121	Dokuro: card hint, after chapter 5
+hub4	I15136	Dokuro: the Sensitive Salaryman Sausage, after chapter 8
+hub4	I15155	Repeat: Dokuro, the Sensitive Salaryman Sausage
+hub4	I15158	Dokuro: a code name for Sakura, after chapter 11
+hub4	I15174	Repeat: Dokuro, Sakura's code name is official
+hub4	I15177	Dokuro: volunteers before the last battle
+hub4	I15185	Repeat: Dokuro, before the last battle
+hub4	I15191	Sakura: Dokuro exposes his secrets, first talk
+hub4	I15204	Repeat: Sakura, Dokuro answers for him
+hub4	I15187	Sakura: card hint, after chapter 5
+hub4	I15111	Optional: Sakura and Dokuro on Holo's lost wheat
+hub4	I15207	Sakura: exposed in front of the girls, after chapter 8
+hub4	I15224	Repeat: Sakura, exposed in front of the girls
+hub4	I15227	Sakura: Komoe offers to listen, after chapter 11
+hub4	I15246	Repeat: Sakura, tormented in another world too
+hub4	I15248	Sakura: overheard by Dokuro, before the last battle
+hub4	I15263	Repeat: Sakura, left injured
+hub4	I15267	Kanade: alone with Tomoharu until Misao comes, first talk
+hub4	I15289	Repeat: Kanade, a contract with Tomoharu
+hub4	I15292	Kanade: takes Ryuji for a demon, after chapter 8
+hub4	I15303	Repeat: Kanade, takes Ryuji for a demon
+hub4	I15305	Kanade: silent talk with Iriya, after chapter 11
+hub4	I15317	Repeat: Kanade, not good at talking
+hub4	I15319	Kanade: before the last battle
+hub4	I15329	Repeat: Kanade, before the last battle
+hub4	I15405	Yoko: first meeting, offers Shukuchi
+hub4	I15412	Repeat: Yoko asks where to go
+hub4	I14796	Prompt: menu of places for Yoko's Shukuchi
+hub4	I15413	Yoko: gives her necklace after the "Inukami!" seed
+hub4	I15382	Optional: Yoko has lost a necklace, after chapter 14
+hub4	I15398	Prompt: take on Yoko's request?
+hub4	I15401	If yes: the hero will find the necklace
+hub4	I15403	If no: Yoko hopes he will change his mind
+hub4	I14991	Optional: Yuuto and Haruka on the necklace thief
+hub4	I15355	Optional: Yoko gets her necklace back
+hub4	I15424	Optional: the hero thinks of Keita, after Yoko's errand
+hub4	I15422	Yoko: before the last battle
+hub6	I15946	Prompt: the Editorial Office is still closed
+hub6	I15470	Kino: test firing at school, after chapter 2
+hub6	I15483	Repeat: Kino, test firing at school
+hub6	I15458	Kino: card advice, after chapter 4
+hub6	I15486	Kino: points the gun at Ryuji, after chapter 6
+hub6	I15505	Repeat: Kino, Ryuji's eyes
+hub6	I15509	Kino: aims at the hero again, daily training, after chapter 9
+hub6	I15520	Repeat: Kino, words never forgotten
+hub6	I15523	Kino: the journey is on hold, after chapter 11
+hub6	I15534	Repeat: Kino, the journey is on hold
+hub6	I15537	Kino: before the last battle
+hub6	I15547	Repeat: Kino, before the last battle
+hub6	I15555	Hermes: not allowed to ride, first meeting
+hub6	I15568	Repeat: Hermes, dying of boredom
+hub6	I15552	Hermes: card hint, after chapter 4
+hub6	I15570	Hermes: meets Shizu and Riku, after chapter 5
+hub6	I15589	Repeat: Hermes, stuck next to the pervy dog
+hub6	I15592	Hermes: Suizenji and Shuri examine him, after chapter 9
+hub6	I15610	Repeat: Hermes, weird people touch him
+hub6	I15612	Hermes: where Zetsumu might hide, after chapter 12
+hub6	I15622	Repeat: Hermes, wants to go home
+hub6	I15625	Hermes: before the last battle
+hub6	I15630	Repeat: Hermes, before the last battle
+hub6	I15633	Shizu: first meeting at school
+hub6	I15644	Repeat: Shizu, not a dangerous place
+hub6	I15646	Shizu: compares swords with Shana, after chapter 6
+hub6	I15657	Repeat: Shizu, Shana's magnificent sword
+hub6	I15660	Shizu: why real ones and impostors, after chapter 11
+hub6	I15668	Repeat: Shizu, why real ones and impostors
+hub6	I15672	Shizu: before the last battle
+hub6	I15683	Repeat: Shizu, before the last battle
+hub6	I15669	Optional: Shizu's Colosseum tip, after Mikoto's challenge
+hub6	I15687	Riku: first meeting, a talking dog
+hub6	I15697	Repeat: Riku, introduces himself
+hub6	I15699	Riku: Dokuro calls him Gutsmaru, after chapter 5
+hub6	I15715	Repeat: Riku, not named Gutsmaru
+hub6	I15718	Riku: suspicious of Misao, after chapter 7
+hub6	I15730	Repeat: Riku, ashamed over a ghost
+hub6	I15732	Riku: Iriya pets him, after chapter 11
+hub6	I15755	Repeat: Riku, not to be petted by a man
+hub6	I15757	Riku: before the last battle
+hub6	I15764	Repeat: Riku, before the last battle
+hub6	I15768	Sabato: apologizes for her attack, first meeting
+hub6	I15781	Repeat: Sabato, apologizes for her attack
+hub6	I15784	Sabato: bad luck contest with Kamijou, after chapter 8
+hub6	I15802	Repeat: Sabato, lives in a cardboard box
+hub6	I15804	Sabato: Taiga's and Shana's worries, after chapter 11
+hub6	I15813	Repeat: Sabato, everybody's worries are luxuries
+hub6	I15816	Sabato: before the last battle
+hub6	I15825	Repeat: Sabato, before the last battle
+hub6	I15831	Yuji: first meeting at school
+hub6	I15843	Repeat: Yuji, used to this sort of thing
+hub6	I15828	Yuji: card hint, after chapter 4
+hub6	I15845	Yuji: how to tell impostors, after chapter 6
+hub6	I15854	Repeat: Yuji, how to tell impostors
+hub6	I15857	Yuji: Zetsumu summons real creations, after chapter 8
+hub6	I15864	Repeat: Yuji, the final battle is getting close
+hub6	I15867	Yuji: Shana's bad mood, after chapter 12
+hub6	I15878	Repeat: Yuji, everyone saw them
+hub6	I15880	Yuji: Zetsumu's true goal, before the last battle
+hub6	I15889	Repeat: Yuji, before the last battle
+hub6	I15893	Margery: drunk at school, first talk
+hub6	I15906	Repeat: Margery, drunk at school
+hub6	I15909	Margery: before the last battle
+hub6	I15921	Repeat: Margery, before the last battle
+hub6	I15926	Mika: first meeting at school
+hub6	I15932	Repeat: Mika, wonders about Haruka and Yuuto
+hub6	I15934	Mika: before the last battle
+hub6	I15942	Repeat: Mika, before the last battle
+hub9	I16013	Kamijou: first talk, with Index
+hub9	I16025	Repeat: Kamijou, free of the zappy girl
+hub9	I15996	Kamijou: card hint, after chapter 4
+hub9	I16028	Kamijou: Zetsumu is growing, after chapter 6
+hub9	I16034	Repeat: Kamijou, Zetsumu is growing
+hub9	I16045	Kamijou: Zetsumu calls up real people, after chapter 9
+hub9	I16054	Repeat: Kamijou, Zetsumu and Entertainers
+hub9	I16036	Kamijou: trusting each other, after chapter 12
+hub9	I16043	Repeat: Kamijou, trusting each other
+hub9	I16057	Kamijou: before the last battle
+hub9	I16062	Repeat: Kamijou, before the last battle
+hub9	I16007	Optional: Kamijou, with the Radio Noise card, after the ending
+hub9	I16070	Taiga: angry about the love letter, after chapter 6
+hub9	I16087	Repeat: Taiga, still in a snit
+hub9	I16066	Taiga: card hint, after chapter 6
+hub9	I16089	Taiga: Shana was in a boy's house, after chapter 8
+hub9	I16101	Repeat: Taiga, something similar about her and Shana
+hub9	I16104	Taiga: worries about Kitamura, after chapter 12
+hub9	I16117	Repeat: Taiga, worries about Kitamura
+hub9	I16120	Taiga: before the last battle
+hub9	I16129	Repeat: Taiga, before the last battle
+hub9	I16132	Minori: first meeting with Taiga and Ryuji
+hub9	I16149	Repeat: Minori, wants to see the sights
+hub9	I16151	Minori: autographs, watched by Ryuji, after chapter 8
+hub9	I16163	Repeat: Minori, everybody's autographs
+hub9	I16165	Minori: what "Toradora!" means, after chapter 11
+hub9	I16176	Repeat: Minori, what "Toradora!" means
+hub9	I16178	Minori: before the last battle
+hub9	I16183	Repeat: Minori, before the last battle
+hub9	I16186	Shuri: first meeting, collecting samples
+hub9	I16191	Repeat: Shuri, collecting samples
+hub9	I16193	Shuri: an enemy who preys on hearts, after chapter 8
+hub9	I16200	Repeat: Shuri, an enemy who preys on hearts
+hub9	I16202	Shuri: wants data on other worlds, after chapter 11
+hub9	I16207	Repeat: Shuri, wants data on other worlds
+hub9	I16209	Shuri: before the last battle
+hub9	I16216	Repeat: Shuri, before the last battle
+hub9	I16219	Suizenji: first meeting at school
+hub9	I16233	Repeat: Suizenji, will solve the mystery
+hub9	I16236	Suizenji: his memories will be erased, after chapter 12
+hub9	I16245	Suizenji: the hero's thought on telepathy
+hub9	I16246	Repeat: Suizenji, his memories will be erased
+hub9	I16249	Suizenji: before the last battle
+hub9	I16258	Repeat: Suizenji, before the last battle

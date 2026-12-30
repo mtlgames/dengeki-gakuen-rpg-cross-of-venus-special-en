@@ -160,6 +160,9 @@ def insert(values, full=False):
         videos = {v: rom.filenames.idOf(f"data/warp{v}.mods") for v in warp.table()}
         for v, data in warp.english({v: bytes(rom.files[i]) for v, i in videos.items()}).items():
             rom.files[videos[v]] = data
+        import opening
+        i = rom.filenames.idOf("data/opening.mods")
+        rom.files[i] = opening.build(bytes(rom.files[i]))
         for (stem, name), ops in recipes().items():
             if stem == "data":
                 i = rom.filenames.idOf("data/" + name)

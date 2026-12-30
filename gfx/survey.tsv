@@ -145,7 +145,7 @@ CardMenu/mn12_01d3.iba	redraw	cardmenu
 CardMenu/mn12_01d3_01.iba	redraw	cardmenu
 CardMenu/mn12_01d4.iba	redraw	cardmenu
 CardMenu/mn12_02.iba	redraw	cardmenu
-CardMenu/mn12_02d1.iba	kept	frame without text
+CardMenu/mn12_02d1.iba	none	frame without text
 CardMenu/mn12_02d2.iba	redraw	cardmenu
 CardMenu/mn12_02_01.iba	redraw	cardmenu
 CardMenu/mn12_03.iba	redraw	cardmenu
@@ -156,7 +156,7 @@ CardMenu/zoksei00.iba	redraw	cardmenu
 CardMenu/zoksei01.iba	redraw	cardmenu
 CardMenu/zoksei02.iba	redraw	cardmenu
 CardMenu/zoksei03.iba	redraw	cardmenu
-Main_Gakuen/page_l.ebp	kept	blank page, digits and BGM
+Main_Gakuen/page_l.ebp	none	blank page, digits and BGM
 Main_Gakuen/mn17_01_00.iba	redraw	shop
 Main_Gakuen/mn17_01_01.iba	redraw	shop
 Main_Gakuen/mn17_01_02.iba	redraw	shop
@@ -341,7 +341,7 @@ MiniGame_Sub3/mn20_03_01.iba	redraw	library
 MiniGame_Sub3/mn20_04_00.iba	redraw	library
 MiniGame_Sub3/mn20_04_10.iba	redraw	library
 Main_Menu/moji.ebp	redraw	keyboard
-Main_Menu/moji2.ebp	kept	no script loads it
+Main_Menu/moji2.ebp	unused	no script loads it
 Main_Menu/ac01_name.iba	redraw	config
 Main_Menu/battle.iba	redraw	config
 Main_Menu/bd01_name.iba	redraw	config
@@ -394,7 +394,7 @@ Main_Menu/mn16_04on.iba	redraw	menu
 Main_Menu/mn16_base.iba	redraw	menu
 Main_Menu/mn30_01.iba	redraw	mainmenu
 Main_Menu/mn30_base.iba	redraw	mainmenu
-Main_Menu/moji.iba	kept	no script loads it
+Main_Menu/moji.iba	unused	no script loads it
 Main_Menu/nh01_name.iba	redraw	config
 Main_Menu/or01_name.iba	redraw	config
 Main_Menu/ss01_name.iba	redraw	config
@@ -485,166 +485,166 @@ Main_Zukan/mn25_02_03.iba	redraw	zukan
 Main_Zukan/mn25_03.iba	redraw	zukan
 Main_Zukan/mn27_00.iba	redraw	zukan
 Main_Zukan/mn27_01.iba	redraw	zukan
-Main_Zukan_book/9s.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/abextreme.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/aerialcity.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/afterdays.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/agartha.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/akumanomikata.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/akumanomikata666.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/alexandra.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/alice.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/apokaripusu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/arisachange.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/arisonn.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/arisu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/aruhibakudanga.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/arukamiresu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/asurakurainn.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/bakkarno.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/beatdiscipline.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/blackrod.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/bokudoko.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/bokuhakanojono.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/bokunoimoutoga.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/bokuseka.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/boogiepop.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/brightlights.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/bsb.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/c3.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/customchild.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/daburuburiddo1.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/dannsyou.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/dengekiaegis5.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/densitosi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/dhietti.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/dhurarara.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/dokuro.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/dragonbuster.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/dreamknocker.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/duansurk.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/eag.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/egcombat.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/gakkouwodeyou.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/gakuennkino.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/garuguru.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/ginirofuwari.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/hanitora.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/hannbunnnotuki.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/hariyamasan.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/haszakura.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/heisatosi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/hho.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/himenomiko.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/houkagohyaku.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/husuigaito.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/infinityzero.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/inukami.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/iriya.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/jisyoukei.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/jityann.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/justboild.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/kagenoouji.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/kagetunoumi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/kaguya.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/kakurehime.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kamisamanomemo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kamisureina.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kanasimichimaira.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kanojohaq.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kiiri.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kikaijikakeno.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kikoutosi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kiminotameno.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kimitoaruku.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kinonotai.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kisekinohyougen.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/koimati.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kuronikuru.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kyuketukino.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/lastkiss.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/lbf.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/legion2.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/lilithni.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mama.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mamorukunn.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/megusero.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/meikyuu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/meioutokemono.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/messiahnoitiniti.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mewmew.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mimizukuto.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/minamino.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/missing.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mizutama.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/moriguti.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mouhuobake.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/multiplex.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mysterychrono.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/nanahime.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/natuki.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/nogisaka.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/novem.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/oinarisama.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/onmyounomiyako.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/ookamisann.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/ookamito.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/orusubanshee.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/paincapture.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/panzerpolis.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/parasitemoon.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/pianosonata.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/rakkiityansu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/rakuinno.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/redhibato.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/rejinnkyasuto.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/shift.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sigofumi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sinfortune.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sinigami.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sionomati.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sisinogyokuza.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sisyotohasami.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sorairona.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/soranokane.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sougakutosi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/soulunder.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/starsip.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/stopmarika.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/syana.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tabinideyou.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tamurakunn.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tarotto.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tenngoku.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tetora.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/theta.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tiisanakunino.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tikyuugi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/timeleap.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/toaru.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tobiranosoto.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tojirareta.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/toradora.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/torajima.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/torikagosou.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/toudouke.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/trickstars.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tukikoi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tukinotate.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tukumodo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/umiwomiagete.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/under.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/usotuki.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/vamp.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/varupurugisu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/vowwow.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/wesutadhia.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/wizarzu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/xtalk.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/yurayurato.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/zarathustra.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/zefagarudo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/zepetno.iba	kept	photo of the published Japanese book cover
+Main_Zukan_book/9s.iba	redraw	covers7
+Main_Zukan_book/abextreme.iba	redraw	covers7
+Main_Zukan_book/aerialcity.iba	redraw	covers7
+Main_Zukan_book/afterdays.iba	redraw	covers7
+Main_Zukan_book/agartha.iba	redraw	covers7
+Main_Zukan_book/akumanomikata.iba	redraw	covers7
+Main_Zukan_book/akumanomikata666.iba	redraw	covers7
+Main_Zukan_book/alexandra.iba	redraw	covers7
+Main_Zukan_book/alice.iba	redraw	covers7
+Main_Zukan_book/apokaripusu.iba	redraw	covers7
+Main_Zukan_book/arisachange.iba	redraw	covers7
+Main_Zukan_book/arisonn.iba	redraw	covers7
+Main_Zukan_book/arisu.iba	redraw	covers7
+Main_Zukan_book/aruhibakudanga.iba	redraw	covers7
+Main_Zukan_book/arukamiresu.iba	redraw	covers7
+Main_Zukan_book/asurakurainn.iba	redraw	covers7
+Main_Zukan_book/bakkarno.iba	redraw	covers7
+Main_Zukan_book/beatdiscipline.iba	redraw	covers7
+Main_Zukan_book/blackrod.iba	redraw	covers7
+Main_Zukan_book/bokudoko.iba	redraw	covers7
+Main_Zukan_book/bokuhakanojono.iba	redraw	covers7
+Main_Zukan_book/bokunoimoutoga.iba	redraw	covers7
+Main_Zukan_book/bokuseka.iba	redraw	covers4
+Main_Zukan_book/boogiepop.iba	redraw	covers4
+Main_Zukan_book/brightlights.iba	redraw	covers4
+Main_Zukan_book/bsb.iba	redraw	covers4
+Main_Zukan_book/c3.iba	redraw	covers4
+Main_Zukan_book/customchild.iba	redraw	covers4
+Main_Zukan_book/daburuburiddo1.iba	redraw	covers4
+Main_Zukan_book/dannsyou.iba	redraw	covers4
+Main_Zukan_book/dengekiaegis5.iba	redraw	covers4
+Main_Zukan_book/densitosi.iba	redraw	covers4
+Main_Zukan_book/dhietti.iba	redraw	covers4
+Main_Zukan_book/dhurarara.iba	redraw	covers4
+Main_Zukan_book/dokuro.iba	redraw	covers4
+Main_Zukan_book/dragonbuster.iba	redraw	covers4
+Main_Zukan_book/dreamknocker.iba	redraw	covers4
+Main_Zukan_book/duansurk.iba	redraw	covers4
+Main_Zukan_book/eag.iba	redraw	covers4
+Main_Zukan_book/egcombat.iba	redraw	covers4
+Main_Zukan_book/gakkouwodeyou.iba	redraw	covers4
+Main_Zukan_book/gakuennkino.iba	redraw	covers4
+Main_Zukan_book/garuguru.iba	redraw	covers4
+Main_Zukan_book/ginirofuwari.iba	redraw	covers4
+Main_Zukan_book/hanitora.iba	redraw	covers4
+Main_Zukan_book/hannbunnnotuki.iba	redraw	covers8
+Main_Zukan_book/hariyamasan.iba	redraw	covers8
+Main_Zukan_book/haszakura.iba	redraw	covers8
+Main_Zukan_book/heisatosi.iba	redraw	covers8
+Main_Zukan_book/hho.iba	redraw	covers8
+Main_Zukan_book/himenomiko.iba	redraw	covers8
+Main_Zukan_book/houkagohyaku.iba	redraw	covers8
+Main_Zukan_book/husuigaito.iba	redraw	covers8
+Main_Zukan_book/infinityzero.iba	redraw	covers8
+Main_Zukan_book/inukami.iba	redraw	covers8
+Main_Zukan_book/iriya.iba	redraw	covers8
+Main_Zukan_book/jisyoukei.iba	redraw	covers8
+Main_Zukan_book/jityann.iba	redraw	covers8
+Main_Zukan_book/justboild.iba	redraw	covers8
+Main_Zukan_book/kagenoouji.iba	redraw	covers8
+Main_Zukan_book/kagetunoumi.iba	redraw	covers8
+Main_Zukan_book/kaguya.iba	redraw	covers8
+Main_Zukan_book/kakurehime.iba	redraw	covers8
+Main_Zukan_book2/kamisamanomemo.iba	redraw	covers1
+Main_Zukan_book2/kamisureina.iba	redraw	covers1
+Main_Zukan_book2/kanasimichimaira.iba	redraw	covers1
+Main_Zukan_book2/kanojohaq.iba	redraw	covers1
+Main_Zukan_book2/kiiri.iba	redraw	covers1
+Main_Zukan_book2/kikaijikakeno.iba	redraw	covers1
+Main_Zukan_book2/kikoutosi.iba	redraw	covers1
+Main_Zukan_book2/kiminotameno.iba	redraw	covers1
+Main_Zukan_book2/kimitoaruku.iba	redraw	covers1
+Main_Zukan_book2/kinonotai.iba	redraw	covers1
+Main_Zukan_book2/kisekinohyougen.iba	redraw	covers1
+Main_Zukan_book2/koimati.iba	redraw	covers1
+Main_Zukan_book2/kuronikuru.iba	redraw	covers1
+Main_Zukan_book2/kyuketukino.iba	redraw	covers1
+Main_Zukan_book2/lastkiss.iba	redraw	covers1
+Main_Zukan_book2/lbf.iba	redraw	covers1
+Main_Zukan_book2/legion2.iba	redraw	covers1
+Main_Zukan_book2/lilithni.iba	redraw	covers1
+Main_Zukan_book2/mama.iba	redraw	covers1
+Main_Zukan_book2/mamorukunn.iba	redraw	covers1
+Main_Zukan_book2/megusero.iba	redraw	covers1
+Main_Zukan_book2/meikyuu.iba	redraw	covers1
+Main_Zukan_book2/meioutokemono.iba	redraw	covers1
+Main_Zukan_book2/messiahnoitiniti.iba	redraw	covers1
+Main_Zukan_book2/mewmew.iba	redraw	covers1
+Main_Zukan_book2/mimizukuto.iba	redraw	covers5
+Main_Zukan_book2/minamino.iba	redraw	covers5
+Main_Zukan_book2/missing.iba	redraw	covers5
+Main_Zukan_book2/mizutama.iba	redraw	covers5
+Main_Zukan_book2/moriguti.iba	redraw	covers5
+Main_Zukan_book2/mouhuobake.iba	redraw	covers5
+Main_Zukan_book2/multiplex.iba	redraw	covers5
+Main_Zukan_book2/mysterychrono.iba	redraw	covers5
+Main_Zukan_book2/nanahime.iba	redraw	covers5
+Main_Zukan_book2/natuki.iba	redraw	covers5
+Main_Zukan_book2/nogisaka.iba	redraw	covers5
+Main_Zukan_book2/novem.iba	redraw	covers5
+Main_Zukan_book2/oinarisama.iba	redraw	covers5
+Main_Zukan_book2/onmyounomiyako.iba	redraw	covers5
+Main_Zukan_book2/ookamisann.iba	redraw	covers5
+Main_Zukan_book2/ookamito.iba	redraw	covers5
+Main_Zukan_book2/orusubanshee.iba	redraw	covers5
+Main_Zukan_book2/paincapture.iba	redraw	covers5
+Main_Zukan_book2/panzerpolis.iba	redraw	covers5
+Main_Zukan_book2/parasitemoon.iba	redraw	covers2
+Main_Zukan_book2/pianosonata.iba	redraw	covers2
+Main_Zukan_book2/rakkiityansu.iba	redraw	covers2
+Main_Zukan_book2/rakuinno.iba	redraw	covers2
+Main_Zukan_book2/redhibato.iba	redraw	covers2
+Main_Zukan_book2/rejinnkyasuto.iba	redraw	covers2
+Main_Zukan_book3/shift.iba	redraw	covers2
+Main_Zukan_book3/sigofumi.iba	redraw	covers2
+Main_Zukan_book3/sinfortune.iba	redraw	covers2
+Main_Zukan_book3/sinigami.iba	redraw	covers2
+Main_Zukan_book3/sionomati.iba	redraw	covers2
+Main_Zukan_book3/sisinogyokuza.iba	redraw	covers6
+Main_Zukan_book3/sisyotohasami.iba	redraw	covers6
+Main_Zukan_book3/sorairona.iba	redraw	covers6
+Main_Zukan_book3/soranokane.iba	redraw	covers6
+Main_Zukan_book3/sougakutosi.iba	redraw	covers6
+Main_Zukan_book3/soulunder.iba	redraw	covers6
+Main_Zukan_book3/starsip.iba	redraw	covers6
+Main_Zukan_book3/stopmarika.iba	redraw	covers6
+Main_Zukan_book3/syana.iba	redraw	covers6
+Main_Zukan_book3/tabinideyou.iba	redraw	covers6
+Main_Zukan_book3/tamurakunn.iba	redraw	covers6
+Main_Zukan_book3/tarotto.iba	redraw	covers6
+Main_Zukan_book3/tenngoku.iba	redraw	covers6
+Main_Zukan_book3/tetora.iba	redraw	covers6
+Main_Zukan_book3/theta.iba	redraw	covers6
+Main_Zukan_book3/tiisanakunino.iba	redraw	covers6
+Main_Zukan_book3/tikyuugi.iba	redraw	covers6
+Main_Zukan_book3/timeleap.iba	redraw	covers6
+Main_Zukan_book3/toaru.iba	redraw	covers6
+Main_Zukan_book3/tobiranosoto.iba	redraw	covers6
+Main_Zukan_book3/tojirareta.iba	redraw	covers3
+Main_Zukan_book3/toradora.iba	redraw	covers3
+Main_Zukan_book3/torajima.iba	redraw	covers3
+Main_Zukan_book3/torikagosou.iba	redraw	covers3
+Main_Zukan_book3/toudouke.iba	redraw	covers3
+Main_Zukan_book3/trickstars.iba	redraw	covers3
+Main_Zukan_book3/tukikoi.iba	redraw	covers3
+Main_Zukan_book3/tukinotate.iba	redraw	covers3
+Main_Zukan_book3/tukumodo.iba	redraw	covers3
+Main_Zukan_book3/umiwomiagete.iba	redraw	covers3
+Main_Zukan_book3/under.iba	redraw	covers3
+Main_Zukan_book3/usotuki.iba	redraw	covers3
+Main_Zukan_book3/vamp.iba	redraw	covers3
+Main_Zukan_book3/varupurugisu.iba	redraw	covers3
+Main_Zukan_book3/vowwow.iba	redraw	covers3
+Main_Zukan_book3/wesutadhia.iba	redraw	covers3
+Main_Zukan_book3/wizarzu.iba	redraw	covers3
+Main_Zukan_book3/xtalk.iba	redraw	covers3
+Main_Zukan_book3/yurayurato.iba	redraw	covers3
+Main_Zukan_book3/zarathustra.iba	redraw	covers3
+Main_Zukan_book3/zefagarudo.iba	redraw	covers3
+Main_Zukan_book3/zepetno.iba	redraw	covers3
 Main_Zukan_card1/hoj_ef01.iba	redraw	cards
 Main_Zukan_card1/hoj_ef02.iba	redraw	cards
 Main_Zukan_card1/hoj_ef03.iba	redraw	cards
@@ -742,120 +742,120 @@ Main_Zukan_card1/syo_ef18.iba	redraw	cards
 Main_Zukan_card1/syo_ef19.iba	redraw	cards
 Main_Zukan_card1/syo_ef20.iba	redraw	cards
 Main_Zukan_card1/tok_ef01.iba	redraw	cards
-Main_Zukan_card2/c_01.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_02.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_03.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_04.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_05.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_06.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_07.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_08.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_09.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_10.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_11.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_12.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_13.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_14.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_15.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_16.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_17.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_18.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_19.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_20.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_21.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_22.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_23.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_24.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_25.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_26.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_27.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_28.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_29.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_30.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card2/c_31.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_01.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_02.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_03.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_04.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_05.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_06.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_07.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_08.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_10.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_11.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_12.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_13.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_14.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_15.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_16.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_17.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_18.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_19.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_21.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_22.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_23.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_24.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_25.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_26.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_27.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_28.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_29.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_30.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_31.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_32.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_33.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_34.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_35.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_36.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_37.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_38.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_39.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_40.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_41.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_42.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_43.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_44.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_45.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_46.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_47.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_48.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_49.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_50.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_51.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_52.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_53.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_54.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_55.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_56.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_57.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_58.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_59.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_60.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_61.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_62.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_63.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_64.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_65.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_66.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_67.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_69.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_70.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_71.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_72.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_73.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_74.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_75.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_76.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_80.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_81.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_82.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_83.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_84.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_85.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_86.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_87.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_88.iba	kept	card art is the published Japanese book cover
-Main_Zukan_card3/u_90.iba	kept	card art is the published Japanese book cover
+Main_Zukan_card2/c_01.iba	redraw	covercards
+Main_Zukan_card2/c_02.iba	redraw	covercards
+Main_Zukan_card2/c_03.iba	redraw	covercards
+Main_Zukan_card2/c_04.iba	redraw	covercards
+Main_Zukan_card2/c_05.iba	redraw	covercards
+Main_Zukan_card2/c_06.iba	redraw	covercards
+Main_Zukan_card2/c_07.iba	redraw	covercards
+Main_Zukan_card2/c_08.iba	redraw	covercards
+Main_Zukan_card2/c_09.iba	redraw	covercards
+Main_Zukan_card2/c_10.iba	redraw	covercards
+Main_Zukan_card2/c_11.iba	redraw	covercards
+Main_Zukan_card2/c_12.iba	redraw	covercards
+Main_Zukan_card2/c_13.iba	redraw	covercards
+Main_Zukan_card2/c_14.iba	redraw	covercards
+Main_Zukan_card2/c_15.iba	redraw	covercards
+Main_Zukan_card2/c_16.iba	redraw	covercards
+Main_Zukan_card2/c_17.iba	redraw	covercards
+Main_Zukan_card2/c_18.iba	redraw	covercards
+Main_Zukan_card2/c_19.iba	redraw	covercards
+Main_Zukan_card2/c_20.iba	redraw	covercards
+Main_Zukan_card2/c_21.iba	redraw	covercards
+Main_Zukan_card2/c_22.iba	redraw	covercards
+Main_Zukan_card2/c_23.iba	redraw	covercards
+Main_Zukan_card2/c_24.iba	redraw	covercards
+Main_Zukan_card2/c_25.iba	redraw	covercards
+Main_Zukan_card2/c_26.iba	redraw	covercards
+Main_Zukan_card2/c_27.iba	redraw	covercards
+Main_Zukan_card2/c_28.iba	redraw	covercards
+Main_Zukan_card2/c_29.iba	redraw	covercards
+Main_Zukan_card2/c_30.iba	redraw	covercards
+Main_Zukan_card2/c_31.iba	redraw	covercards
+Main_Zukan_card3/u_01.iba	redraw	covercards
+Main_Zukan_card3/u_02.iba	redraw	covercards
+Main_Zukan_card3/u_03.iba	redraw	covercards
+Main_Zukan_card3/u_04.iba	redraw	covercards
+Main_Zukan_card3/u_05.iba	redraw	covercards
+Main_Zukan_card3/u_06.iba	redraw	covercards
+Main_Zukan_card3/u_07.iba	redraw	covercards
+Main_Zukan_card3/u_08.iba	redraw	covercards
+Main_Zukan_card3/u_10.iba	redraw	covercards
+Main_Zukan_card3/u_11.iba	redraw	covercards
+Main_Zukan_card3/u_12.iba	redraw	covercards
+Main_Zukan_card3/u_13.iba	redraw	covercards
+Main_Zukan_card3/u_14.iba	redraw	covercards
+Main_Zukan_card3/u_15.iba	redraw	covercards
+Main_Zukan_card3/u_16.iba	redraw	covercards
+Main_Zukan_card3/u_17.iba	redraw	covercards
+Main_Zukan_card3/u_18.iba	redraw	covercards
+Main_Zukan_card3/u_19.iba	redraw	covercards
+Main_Zukan_card3/u_21.iba	redraw	covercards
+Main_Zukan_card3/u_22.iba	redraw	covercards
+Main_Zukan_card3/u_23.iba	redraw	covercards
+Main_Zukan_card3/u_24.iba	redraw	covercards
+Main_Zukan_card3/u_25.iba	redraw	covercards
+Main_Zukan_card3/u_26.iba	redraw	covercards
+Main_Zukan_card3/u_27.iba	redraw	covercards
+Main_Zukan_card3/u_28.iba	redraw	covercards
+Main_Zukan_card3/u_29.iba	redraw	covercards
+Main_Zukan_card3/u_30.iba	redraw	covercards
+Main_Zukan_card3/u_31.iba	redraw	covercards
+Main_Zukan_card3/u_32.iba	redraw	covercards
+Main_Zukan_card3/u_33.iba	redraw	covercards
+Main_Zukan_card3/u_34.iba	redraw	covercards
+Main_Zukan_card3/u_35.iba	redraw	covercards
+Main_Zukan_card3/u_36.iba	redraw	covercards
+Main_Zukan_card3/u_37.iba	redraw	covercards
+Main_Zukan_card3/u_38.iba	redraw	covercards
+Main_Zukan_card3/u_39.iba	redraw	covercards
+Main_Zukan_card3/u_40.iba	redraw	covercards
+Main_Zukan_card3/u_41.iba	redraw	covercards
+Main_Zukan_card3/u_42.iba	redraw	covercards
+Main_Zukan_card3/u_43.iba	redraw	covercards
+Main_Zukan_card3/u_44.iba	redraw	covercards
+Main_Zukan_card3/u_45.iba	redraw	covercards
+Main_Zukan_card3/u_46.iba	redraw	covercards
+Main_Zukan_card3/u_47.iba	redraw	covercards
+Main_Zukan_card3/u_48.iba	redraw	covercards
+Main_Zukan_card3/u_49.iba	redraw	covercards
+Main_Zukan_card3/u_50.iba	redraw	covercards
+Main_Zukan_card3/u_51.iba	redraw	covercards
+Main_Zukan_card3/u_52.iba	redraw	covercards
+Main_Zukan_card3/u_53.iba	redraw	covercards
+Main_Zukan_card3/u_54.iba	redraw	covercards
+Main_Zukan_card3/u_55.iba	redraw	covercards
+Main_Zukan_card3/u_56.iba	redraw	covercards
+Main_Zukan_card3/u_57.iba	redraw	covercards
+Main_Zukan_card3/u_58.iba	redraw	covercards
+Main_Zukan_card3/u_59.iba	redraw	covercards
+Main_Zukan_card3/u_60.iba	redraw	covercards
+Main_Zukan_card3/u_61.iba	redraw	covercards
+Main_Zukan_card3/u_62.iba	redraw	covercards
+Main_Zukan_card3/u_63.iba	redraw	covercards
+Main_Zukan_card3/u_64.iba	redraw	covercards
+Main_Zukan_card3/u_65.iba	redraw	covercards
+Main_Zukan_card3/u_66.iba	redraw	covercards
+Main_Zukan_card3/u_67.iba	redraw	covercards
+Main_Zukan_card3/u_69.iba	redraw	covercards
+Main_Zukan_card3/u_70.iba	redraw	covercards
+Main_Zukan_card3/u_71.iba	redraw	covercards
+Main_Zukan_card3/u_72.iba	redraw	covercards
+Main_Zukan_card3/u_73.iba	redraw	covercards
+Main_Zukan_card3/u_74.iba	redraw	covercards
+Main_Zukan_card3/u_75.iba	redraw	covercards
+Main_Zukan_card3/u_76.iba	redraw	covercards
+Main_Zukan_card3/u_80.iba	redraw	covercards
+Main_Zukan_card3/u_81.iba	redraw	covercards
+Main_Zukan_card3/u_82.iba	redraw	covercards
+Main_Zukan_card3/u_83.iba	redraw	covercards
+Main_Zukan_card3/u_84.iba	redraw	covercards
+Main_Zukan_card3/u_85.iba	redraw	covercards
+Main_Zukan_card3/u_86.iba	redraw	covercards
+Main_Zukan_card3/u_87.iba	redraw	covercards
+Main_Zukan_card3/u_88.iba	redraw	covercards
+Main_Zukan_card3/u_90.iba	redraw	covercards
 Main_Zukan_image_evcg/evcg07_02.iba	redraw	maps
 Main_Zukan_image_evcg/evcg07_03.iba	redraw	maps
 data/moji.ebp	redraw	keyboard
@@ -877,7 +877,7 @@ Rpg_Map_MapName/mapname14_01.iba	redraw	banners
 Rpg_Map_MapName/mapname15_01.iba	redraw	banners
 Rpg_Map_MapName/mapname16_01.iba	redraw	banners
 System/ev_btn.iba	redraw	mainmenu
-System/mapname00_00.iba	kept	empty bar, no text
+System/mapname00_00.iba	none	empty bar, no text
 System/mapname00_01.iba	redraw	banners
 System/mapname01_00.iba	redraw	banners
 System/mapname02_00.iba	redraw	banners
@@ -964,142 +964,162 @@ Rpg_Map_Map008/map06_01_tx15.ebp	redraw	signs
 Rpg_Map_Map016/map06_01_tx15.ebp	redraw	signs
 Rpg_Map_Map008/map08_00_tx17.ebp	redraw	signs
 Rpg_Map_Map009/map09_10_tx21.ebp	redraw	signs
-Main_Zukan_book/5656.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/akano.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/akuseruwa-rudo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/arikawayuuna.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/bakumatumahousi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/beibi-purinnsesu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/dadowinnno.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/dennpaonnna.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/e-utyuusyoujo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/earieru.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/fusiawase.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/gosyujinnsann.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/gosyuzinnsamaha.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/gurasyati.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/gurimowa-ru.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/gyaruge-.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/hanahana.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/hevi-obujekuto.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/houkagogenntei.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/isukariote.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/ituwarinodoragu-nn.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/kaminakisekai.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book/kaminomanimani.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kamisamanoiutoori.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kamitodorei.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kannnousyousetu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kanojohatukkomare.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kikaijjikake.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/koigataki.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/koisurukimonn.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kubatunoakuma.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kurenaihakurenai.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kurisuna-ga.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kuronosekusu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kurukurukurokki-.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/kyoukai.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/magisutoratto.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/majidora.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/makaitanntei.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/marizzirowaiyaru.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mayunosyoujo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mib.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/mineruva.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/murasakiiro.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/nareru.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/nekomimito-sann.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/nekosisu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/no-buraddo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/odawara.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/pararaba.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/pikusi-wa-kusu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/pureibu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/pusyukenonamida.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/rabutyu-.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/radikarupurinnsesu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/rannsakasuteki.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/rapunntueru.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/renngokuhimme.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book2/renntarufuruu-nn.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/resetworld.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/reverseend.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/reversekiss.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/rinkannomadousi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/rinngu-rinnku.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/riritore.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/risounokanojo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/romionosainan.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/roukyu-bu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/ruka.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/ryuutoaituto.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sakuradake.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sakurasou.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sanjusangendo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/seirennsanngokusi.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sekaiheiwa.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/senpaitoboku.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/seriousrage.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/setukamakiri.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sirayamasann.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sisoutosyokann.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sitihana.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sizunosanntokono.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/so-doa-to.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sorawotugumono.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sui-to.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sukimaonnna.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/sumigahara.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/syounenntenngu.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tamakosann.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tennkyuunokamui.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/tisuimura.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/titoyoruno.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/toukyouvannpaia.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/twuittiseru.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/uturonohako.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/vi-kuruenndo.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/yama.iba	kept	photo of the published Japanese book cover
-Main_Zukan_book3/yomesenn.iba	kept	photo of the published Japanese book cover
-Rpg_Map_Map000/map00_00_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_00_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_01_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_01_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_02_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_02_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_04_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_04_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_05_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_05_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_06_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_06_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_07_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_07_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_08_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_08_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_09_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map000/map00_09_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map001/map00_00_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map001/map01_00_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map001/map01_00_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map001/map01_04_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map001/map01_04_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map001/map01_05_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map001/map01_05_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map001/map01_06_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map001/map01_06_tex2.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map009/map00_00_tex1.ebp	kept	leftover texture sheet that no map model names; never drawn
-Rpg_Map_Map009/map09_40_tx36.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map009/map09_40_tx37.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map009/map09_40_tx38.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map014/map09_40_tx36.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map014/map09_40_tx37.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map014/map09_40_tx38.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map014/map14_02_tx64.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map014/map14_02_tx65.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map014/map14_02_tx66.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map014/map14_02_tx67.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map014/map14_02_tx68.ebp	kept	poster of published Japanese artwork; same open question as the book covers
-Rpg_Map_Map014/map14_02_tx69.ebp	kept	poster of published Japanese artwork; same open question as the book covers
+Main_Zukan_book/5656.iba	redraw	covers9
+Main_Zukan_book/akano.iba	redraw	covers9
+Main_Zukan_book/akuseruwa-rudo.iba	redraw	covers9
+Main_Zukan_book/arikawayuuna.iba	redraw	covers9
+Main_Zukan_book/bakumatumahousi.iba	redraw	covers9
+Main_Zukan_book/beibi-purinnsesu.iba	redraw	covers9
+Main_Zukan_book/dadowinnno.iba	redraw	covers9
+Main_Zukan_book/dennpaonnna.iba	redraw	covers9
+Main_Zukan_book/e-utyuusyoujo.iba	redraw	covers9
+Main_Zukan_book/earieru.iba	redraw	covers9
+Main_Zukan_book/fusiawase.iba	redraw	covers9
+Main_Zukan_book/gosyujinnsann.iba	redraw	covers9
+Main_Zukan_book/gosyuzinnsamaha.iba	redraw	covers9
+Main_Zukan_book/gurasyati.iba	redraw	covers9
+Main_Zukan_book/gurimowa-ru.iba	redraw	covers9
+Main_Zukan_book/gyaruge-.iba	redraw	covers10
+Main_Zukan_book/hanahana.iba	redraw	covers10
+Main_Zukan_book/hevi-obujekuto.iba	redraw	covers10
+Main_Zukan_book/houkagogenntei.iba	redraw	covers10
+Main_Zukan_book/isukariote.iba	redraw	covers10
+Main_Zukan_book/ituwarinodoragu-nn.iba	redraw	covers10
+Main_Zukan_book/kaminakisekai.iba	redraw	covers1
+Main_Zukan_book/kaminomanimani.iba	redraw	covers10
+Main_Zukan_book2/kamisamanoiutoori.iba	redraw	covers10
+Main_Zukan_book2/kamitodorei.iba	redraw	covers10
+Main_Zukan_book2/kannnousyousetu.iba	redraw	covers10
+Main_Zukan_book2/kanojohatukkomare.iba	redraw	covers10
+Main_Zukan_book2/kikaijjikake.iba	redraw	covers10
+Main_Zukan_book2/koigataki.iba	redraw	covers10
+Main_Zukan_book2/koisurukimonn.iba	redraw	covers10
+Main_Zukan_book2/kubatunoakuma.iba	redraw	covers10
+Main_Zukan_book2/kurenaihakurenai.iba	redraw	covers11
+Main_Zukan_book2/kurisuna-ga.iba	redraw	covers11
+Main_Zukan_book2/kuronosekusu.iba	redraw	covers11
+Main_Zukan_book2/kurukurukurokki-.iba	redraw	covers11
+Main_Zukan_book2/kyoukai.iba	redraw	covers11
+Main_Zukan_book2/magisutoratto.iba	redraw	covers11
+Main_Zukan_book2/majidora.iba	redraw	covers11
+Main_Zukan_book2/makaitanntei.iba	redraw	covers11
+Main_Zukan_book2/marizzirowaiyaru.iba	redraw	covers11
+Main_Zukan_book2/mayunosyoujo.iba	redraw	covers11
+Main_Zukan_book2/mib.iba	redraw	covers11
+Main_Zukan_book2/mineruva.iba	redraw	covers11
+Main_Zukan_book2/murasakiiro.iba	redraw	covers11
+Main_Zukan_book2/nareru.iba	redraw	covers11
+Main_Zukan_book2/nekomimito-sann.iba	redraw	covers11
+Main_Zukan_book2/nekosisu.iba	redraw	covers12
+Main_Zukan_book2/no-buraddo.iba	redraw	covers12
+Main_Zukan_book2/odawara.iba	redraw	covers12
+Main_Zukan_book2/pararaba.iba	redraw	covers12
+Main_Zukan_book2/pikusi-wa-kusu.iba	redraw	covers12
+Main_Zukan_book2/pureibu.iba	redraw	covers12
+Main_Zukan_book2/pusyukenonamida.iba	redraw	covers12
+Main_Zukan_book2/rabutyu-.iba	redraw	covers12
+Main_Zukan_book2/radikarupurinnsesu.iba	redraw	covers12
+Main_Zukan_book2/rannsakasuteki.iba	redraw	covers12
+Main_Zukan_book2/rapunntueru.iba	redraw	covers12
+Main_Zukan_book2/renngokuhimme.iba	redraw	covers12
+Main_Zukan_book2/renntarufuruu-nn.iba	redraw	covers12
+Main_Zukan_book3/resetworld.iba	redraw	covers2
+Main_Zukan_book3/reverseend.iba	redraw	covers2
+Main_Zukan_book3/reversekiss.iba	redraw	covers2
+Main_Zukan_book3/rinkannomadousi.iba	redraw	covers2
+Main_Zukan_book3/rinngu-rinnku.iba	redraw	covers12
+Main_Zukan_book3/riritore.iba	redraw	covers2
+Main_Zukan_book3/risounokanojo.iba	redraw	covers12
+Main_Zukan_book3/romionosainan.iba	redraw	covers2
+Main_Zukan_book3/roukyu-bu.iba	redraw	covers13
+Main_Zukan_book3/ruka.iba	redraw	covers2
+Main_Zukan_book3/ryuutoaituto.iba	redraw	covers13
+Main_Zukan_book3/sakuradake.iba	redraw	covers2
+Main_Zukan_book3/sakurasou.iba	redraw	covers13
+Main_Zukan_book3/sanjusangendo.iba	redraw	covers2
+Main_Zukan_book3/seirennsanngokusi.iba	redraw	covers13
+Main_Zukan_book3/sekaiheiwa.iba	redraw	covers2
+Main_Zukan_book3/senpaitoboku.iba	redraw	covers2
+Main_Zukan_book3/seriousrage.iba	redraw	covers2
+Main_Zukan_book3/setukamakiri.iba	redraw	covers13
+Main_Zukan_book3/sirayamasann.iba	redraw	covers13
+Main_Zukan_book3/sisoutosyokann.iba	redraw	covers13
+Main_Zukan_book3/sitihana.iba	redraw	covers13
+Main_Zukan_book3/sizunosanntokono.iba	redraw	covers13
+Main_Zukan_book3/so-doa-to.iba	redraw	covers13
+Main_Zukan_book3/sorawotugumono.iba	redraw	covers13
+Main_Zukan_book3/sui-to.iba	redraw	covers13
+Main_Zukan_book3/sukimaonnna.iba	redraw	covers13
+Main_Zukan_book3/sumigahara.iba	redraw	covers13
+Main_Zukan_book3/syounenntenngu.iba	redraw	covers13
+Main_Zukan_book3/tamakosann.iba	redraw	covers14
+Main_Zukan_book3/tennkyuunokamui.iba	redraw	covers14
+Main_Zukan_book3/tisuimura.iba	redraw	covers14
+Main_Zukan_book3/titoyoruno.iba	redraw	covers14
+Main_Zukan_book3/toukyouvannpaia.iba	redraw	covers14
+Main_Zukan_book3/twuittiseru.iba	redraw	covers14
+Main_Zukan_book3/uturonohako.iba	redraw	covers14
+Main_Zukan_book3/vi-kuruenndo.iba	redraw	covers14
+Main_Zukan_book3/yama.iba	redraw	covers14
+Main_Zukan_book3/yomesenn.iba	redraw	covers14
+Rpg_Map_Map000/map00_00_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_00_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_01_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_01_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_02_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_02_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_04_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_04_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_05_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_05_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_06_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_06_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_07_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_07_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_08_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_08_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_09_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map000/map00_09_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map001/map00_00_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map001/map01_00_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map001/map01_00_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map001/map01_04_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map001/map01_04_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map001/map01_05_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map001/map01_05_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map001/map01_06_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map001/map01_06_tex2.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map009/map00_00_tex1.ebp	unused	leftover texture sheet that no map model names; never drawn
+Rpg_Map_Map009/map09_40_tx36.ebp	redraw	posters
+Rpg_Map_Map009/map09_40_tx37.ebp	none	two book covers, a few pixels each; no lettering can be made out in the original
+Rpg_Map_Map009/map09_40_tx38.ebp	none	two book covers; the only lettering is a smudge of the English BACCANO logo
+Rpg_Map_Map014/map09_40_tx36.ebp	redraw	posters
+Rpg_Map_Map014/map09_40_tx37.ebp	none	two book covers, a few pixels each; no lettering can be made out in the original
+Rpg_Map_Map014/map09_40_tx38.ebp	none	two book covers; the only lettering is a smudge of the English BACCANO logo
+Rpg_Map_Map014/map14_02_tx64.ebp	redraw	posters
+Rpg_Map_Map014/map14_02_tx65.ebp	none	a girl on a chequered ground; no lettering
+Rpg_Map_Map014/map14_02_tx66.ebp	redraw	posters
+Rpg_Map_Map014/map14_02_tx67.ebp	redraw	posters
+Rpg_Map_Map014/map14_02_tx68.ebp	redraw	posters
+Rpg_Map_Map014/map14_02_tx69.ebp	redraw	posters
 MiniGame_Sub1/mg04_00.iba	redraw	casino
+data/opening.mods	video	opening
+data/ending.mods	none	a book opens on portraits of the heroines; no lettering
+data/warp01.mods	video	warp
+data/warp02.mods	video	warp
+data/warp03.mods	video	warp
+data/warp04.mods	video	warp
+data/warp05.mods	video	warp
+data/warp06.mods	video	warp
+data/warp07.mods	video	warp
+data/warp08.mods	video	warp
+data/warp09.mods	video	warp
+data/warp10.mods	video	warp
+data/warp11.mods	video	warp
+data/warp12.mods	video	warp
+data/warp13.mods	video	warp
+data/warp14.mods	video	warp
+data/warp15.mods	video	warp
+data/warp17_bk.mods	video	warp
+data/warp17_ik.mods	video	warp
+data/warp17_ok.mods	video	warp

@@ -4,6 +4,7 @@
     python -X utf8 tools/story_review.py run [--jobs N] review the chapters that have no report on today's text
     python -X utf8 tools/story_review.py status         assessment per chapter, and the open findings
     python -X utf8 tools/story_review.py fixes FILE     collect the reports' suggested lines as id<TAB>English
+    python -X utf8 tools/story_review.py polish         file the Minor suggestions in docs/polish.md, each id once
 
 A report counts only for the exact text it read: its first line keeps the SHA-1 of the chapter file. `run` writes the
 verdict that qa_gate.py checks, straight from the report's assessment; nothing here marks a chapter as fixed by hand.
@@ -24,6 +25,7 @@ from skill import SCRIPTS
 STORY = ROOT / "work/qa/story"
 MANIFEST, VERDICTS, REPORTS = STORY / "manifest.tsv", STORY / "verdicts", STORY / "reports"
 DECLINED = ROOT / "docs/story-declined.md"  # suggestions turned down, with the reason
+POLISH = ROOT / "docs/polish.md"
 AGENT = "codex"  # docs/decisions.md D8
 PY = [sys.executable, "-X", "utf8"]
 BLOCK = re.compile(r"^#+ Fixes\s*\n+```\w*\n(.*?)^```", re.S | re.M)
@@ -97,15 +99,45 @@ def review(chapter):
     return f"{chapter.stem}: {result} ({time.time() - start:.0f}s)"
 
 
+def suggestions(report):
+    """[(id, C|I|M, English)] of a report"""
+    block = BLOCK.search(report.read_text("utf8")) if report else None
+    rows = [row.split("\t") for row in (block[1] if block else "").splitlines()]
+    return [tuple(row) for row in rows if len(row) == 3]
+
+
+def file_minors():
+    """Every Minor suggestion of today's reports gets a line in docs/polish.md, once: an id that already has a line there
+    (open, done or ruled out) or in the declined list is left alone."""
+    known = POLISH.read_text("utf8") + DECLINED.read_text("utf8")
+    english = {}
+    for path in (ROOT / "script").glob("*.tsv"):
+        rows = [line.split("\t") for line in path.read_text("utf8").splitlines()]
+        if "id" in rows[0] and "en" in rows[0]:
+            a, b = rows[0].index("id"), rows[0].index("en")
+            english.update((row[a], row[b]) for row in rows[1:] if len(row) > b)
+    new = []
+    for chapter in sorted((STORY / "chapters").glob("*.txt")):
+        for key, weight, text in suggestions(current(chapter)):
+            if weight == "M" and not re.search(rf"\b{key}\b", known) and english.get(key) != text:
+                new.append(f"- [ ] {key}: {english.get(key, '')} -> {text}\n")
+                known += key + " "
+    if new:
+        POLISH.write_bytes((POLISH.read_text("utf8").rstrip("\n") + "\n" + "".join(new)).encode("utf8"))
+    print(f"{len(new)} new lines in docs/polish.md")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=("export", "run", "status", "fixes"))
+    ap.add_argument("command", choices=("export", "run", "status", "fixes", "polish"))
     ap.add_argument("file", nargs="?", type=Path)
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--only", default=".", help="regex on chapter file names")
     args = ap.parse_args()
     if args.command == "export":
         return export()
+    if args.command == "polish":
+        return file_minors()
     chapters = [c for c in sorted((STORY / "chapters").glob("*.txt")) if re.search(args.only, c.name)]
     if args.command == "run":
         for folder in (REPORTS, VERDICTS):
@@ -121,13 +153,10 @@ def main():
             if report:
                 verdict(chapter)
             print(f"{chapter.stem}: {assessment(report) if report else 'no report on this text'}")
-        if not report:
-            continue
-        for row in (BLOCK.search(report.read_text("utf8")) or ["", ""])[1].splitlines():
-            if len(cols := row.split("\t")) == 3:
-                lines.append((chapter.stem, *cols))
-                if args.command == "status" and cols[1] != "M":
-                    print("   ", *cols)
+        for cols in suggestions(report):
+            lines.append((chapter.stem, *cols))
+            if args.command == "status" and cols[1] != "M":
+                print("   ", *cols)
     if args.command == "fixes":
         args.file.write_bytes("".join(f"{i}\t{en}\n" for _, i, _, en in lines).encode("utf8"))
         print(args.file, len(lines), "lines")

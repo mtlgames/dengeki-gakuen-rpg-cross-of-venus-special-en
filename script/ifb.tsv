@@ -710,7 +710,7 @@ I00708	Chapter_Ep01	script.ifb	0:Episode	192	0x11ab	64		dialogue	わからない
 I00709	Chapter_Ep01	script.ifb	0:Episode	193	0x11ed	50		dialogue	なんとしても<BR>バルブを　捜しだすのよ<BR>急いで！	We have to find that valve, no matter what. Hurry!	text
 I00710	Chapter_Ep01	script.ifb	0:Episode	194	0x1221	58		dialogue	なんで　学校の中に<BR>秘密基地みたいなものが<BR>あるんだ？	Why is there some kind of secret base inside a school?	text
 I00711	Chapter_Ep01	script.ifb	0:Episode	195	0x125d	42		dialogue	防空壕よ<BR>敵の攻撃から　身を守るためのね	It's an air-raid shelter. It's for protection against enemy attacks.	text
-I00712	Chapter_Ep01	script.ifb	0:Episode	196	0x1289	54		dialogue	敵の攻撃ぃ？<BR>絶夢以外にも<BR>誰か　襲ってくるのか!?	Enemy attacks?! You mean someone besides Zetsumu is coming after us?!	text
+I00712	Chapter_Ep01	script.ifb	0:Episode	196	0x1289	54		dialogue	敵の攻撃ぃ？<BR>絶夢以外にも<BR>誰か　襲ってくるのか!?	Enemy attacks!? You mean someone besides Zetsumu is coming after us!?	text
 I00713	Chapter_Ep01	script.ifb	0:Episode	197	0x12c1	23			syujinkou_odoroki_kaiwa		data
 I00714	Chapter_Ep01	script.ifb	0:Episode	198	0x12da	60		dialogue	この世界の　中での話よ<BR>私たちには　関係ないから<BR>大丈夫	I mean within this world. It has nothing to do with us, so don't worry.	text
 I00715	Chapter_Ep01	script.ifb	0:Episode	199	0x1318	64		dialogue	防空壕には<BR>部屋が　いくつもある<BR>物を隠すには　うってつけね	The shelter has a lot of rooms. It's the perfect place to hide something.	text
@@ -810,12 +810,12 @@ I00808	Chapter_Ep02	script.ifb	0:Episode	81	0x6d0	57		dialogue	<SE0>なぜだい
 I00809	Chapter_Ep02	script.ifb	0:Episode	82	0x70b	19			data/vo_kin_009.ahx		data
 I00810	Chapter_Ep02	script.ifb	0:Episode	83	0x720	65		dialogue	<SE0>答えは　簡単ですよ<BR>今ここで　戦いたいんです<BR>だからです	The answer is simple. I want to fight, here and now. That's why.	text
 I00811	Chapter_Ep02	script.ifb	0:Episode	84	0x763	13			data/ev11.ahx		data
-I00812	Chapter_Ep02	script.ifb	0:Episode	85	0x772	95		dialogue	<SE0>お！　戦闘開始のラッパ？<BR>あのふたり　やっぱり戦うの!?<BR>じゃあ　キノって方を助ければ…	Oh! Is that the trumpet to start? They're fighting after all?! So if I help the one called Kino...	text
+I00812	Chapter_Ep02	script.ifb	0:Episode	85	0x772	95		dialogue	<SE0>お！　戦闘開始のラッパ？<BR>あのふたり　やっぱり戦うの!?<BR>じゃあ　キノって方を助ければ…	Oh! Is that the trumpet to start? They're fighting after all!? So if I help the one called Kino...	text
 I00813	Chapter_Ep02	script.ifb	0:Episode	86	0x7d3	19			syujinkou_emi_kaiwa		data
 I00814	Chapter_Ep02	script.ifb	0:Episode	87	0x7e8	23			show_Charctor_id_L1_Pos		data
 I00815	Chapter_Ep02	script.ifb	0:Episode	88	0x801	15			delete_Charctor		data
 I00816	Chapter_Ep02	script.ifb	0:Episode	89	0x812	13			data/ev05.ahx		data
-I00817	Chapter_Ep02	script.ifb	0:Episode	90	0x821	87		dialogue	<SE0>…ええ？　帰るの!?<BR>これから　いいところなのに！<BR>ホントに帰るの？　マジかよ！	...Huh? We're leaving?! It's just getting good! We're really leaving? Seriously?!	text
+I00817	Chapter_Ep02	script.ifb	0:Episode	90	0x821	87		dialogue	<SE0>…ええ？　帰るの!?<BR>これから　いいところなのに！<BR>ホントに帰るの？　マジかよ！	...Huh? We're leaving!? It's just getting good! We're really leaving? Seriously!?	text
 I00818	Chapter_Ep02	script.ifb	0:Episode	91	0x87a	15			MAP_TITLE_1_ADV		data
 I00819	Chapter_Ep02	script.ifb	0:Episode	92	0x88b	10			EVENT02_06		data
 I00820	Chapter_Ep02	script.ifb	0:Episode	93	0x897	7			EV_0203		data
@@ -847,7 +847,7 @@ I00845	Chapter_Ep02	script.ifb	0:Episode	118	0xb4e	48		dialogue	橋が　渡れ�
 I00846	Chapter_Ep02	script.ifb	0:Episode	119	0xb80	17			flag_GetNowAreaID		data
 I00847	Chapter_Ep02	script.ifb	0:Episode	120	0xb93	38		dialogue	……………………<BR>…………気持ち悪い	......... ......I feel sick.	text
 I00848	Chapter_Ep02	script.ifb	0:Episode	121	0xbbb	18			iriya_kintyo_kaiwa		data
-I00849	Chapter_Ep02	script.ifb	0:Episode	122	0xbcf	24		dialogue	おっ　おい<BR>大丈夫か!?	H-Hey, are you okay?!	text
+I00849	Chapter_Ep02	script.ifb	0:Episode	122	0xbcf	24		dialogue	おっ　おい<BR>大丈夫か!?	H-Hey, are you okay!?	text
 I00850	Chapter_Ep02	script.ifb	0:Episode	123	0xbe9	23			syujinkou_odoroki_kaiwa		data
 I00851	Chapter_Ep02	script.ifb	0:Episode	124	0xc02	52		dialogue	ゴミのニオイに　やられたのね<BR>早く　通り過ぎましょ	The smell of the garbage got to her. Let's get past here quickly.	text
 I00852	Chapter_Ep02	script.ifb	0:Episode	125	0xc38	46		dialogue	ゴミの山になんて　用はないわ<BR>早く行きましょ	We have no business with a mountain of garbage. Let's hurry up and go.	text
@@ -1631,7 +1631,7 @@ I01629	Chapter_Ep07	script.ifb	0:Episode	59	0x4b1	13		dialogue	<SE0>筆記用具
 I01630	Chapter_Ep07	script.ifb	0:Episode	60	0x4c0	19			data/vo_tom_007.ahx		data
 I01631	Chapter_Ep07	script.ifb	0:Episode	61	0x4d5	79		dialogue	<SE0>用紙を　渡すことだけで<BR>頭が　いっぱいで<BR>ペンとか　用意してこなかった	I was so focused on getting the form to her, I forgot to bring a pen or anything.	text
 I01632	Chapter_Ep07	script.ifb	0:Episode	62	0x526	19			data/vo_mis_004.ahx		data
-I01633	Chapter_Ep07	script.ifb	0:Episode	63	0x53b	13		dialogue	<SE0>はあっ!?	Whaaat?!	text
+I01633	Chapter_Ep07	script.ifb	0:Episode	63	0x53b	13		dialogue	<SE0>はあっ!?	Whaaat!?	text
 I01634	Chapter_Ep07	script.ifb	0:Episode	64	0x54a	0					data
 I01635	Chapter_Ep07	script.ifb	0:Episode	65	0x54c	13			m_GD_MapTitle		data
 I01636	Chapter_Ep07	script.ifb	0:Episode	66	0x55b	9			set_title		data
@@ -1648,7 +1648,7 @@ I01646	Chapter_Ep07	script.ifb	0:Episode	76	0x5d7	9			evcg07_04		data
 I01647	Chapter_Ep07	script.ifb	0:Episode	77	0x5e2	19			data/vo_mis_005.ahx		data
 I01648	Chapter_Ep07	script.ifb	0:Episode	78	0x5f7	27		dialogue	<SE0>へえ……<BR>やるじゃん	Well, well... Not bad!	text
 I01649	Chapter_Ep07	script.ifb	0:Episode	79	0x614	19			data/vo_res_016.ahx		data
-I01650	Chapter_Ep07	script.ifb	0:Episode	80	0x629	55		dialogue	<SE0>なにをしてる　おまえたち――<BR>止めさせろ　翡翠！	What are you two doing?! Stop them, Hisui!	text
+I01650	Chapter_Ep07	script.ifb	0:Episode	80	0x629	55		dialogue	<SE0>なにをしてる　おまえたち――<BR>止めさせろ　翡翠！	What are you two doing!? Stop them, Hisui!	text
 I01651	Chapter_Ep07	script.ifb	0:Episode	81	0x662	19			data/vo_mis_006.ahx		data
 I01652	Chapter_Ep07	script.ifb	0:Episode	82	0x677	21		dialogue	<SE0>やらせないよ――	Oh no, you don't!	text
 I01653	Chapter_Ep07	script.ifb	0:Episode	83	0x68e	19			data/vo_tom_008.ahx		data
@@ -1663,7 +1663,7 @@ I01661	Chapter_Ep07	script.ifb	0:Episode	91	0x767	13		dialogue	<SE0>あー……
 I01662	Chapter_Ep07	script.ifb	0:Episode	92	0x776	13			data/ev25.ahx		data
 I01663	Chapter_Ep07	script.ifb	0:Episode	93	0x785	10			evcg07_06b		data
 I01664	Chapter_Ep07	script.ifb	0:Episode	94	0x791	19			data/vo_res_018.ahx		data
-I01665	Chapter_Ep07	script.ifb	0:Episode	95	0x7a6	43		dialogue	<SE0>……シュバルツシルドの<BR>闇だと……!?	...The darkness of Schwarzschild...?!	text
+I01665	Chapter_Ep07	script.ifb	0:Episode	95	0x7a6	43		dialogue	<SE0>……シュバルツシルドの<BR>闇だと……!?	...The darkness of Schwarzschild...!?	text
 I01666	Chapter_Ep07	script.ifb	0:Episode	96	0x7d3	12			data/e46.adx		data
 I01667	Chapter_Ep07	script.ifb	0:Episode	97	0x7e1	12			evcg07_07_02		data
 I01668	Chapter_Ep07	script.ifb	0:Episode	98	0x7ef	19			data/vo_mis_007.ahx		data
@@ -1671,7 +1671,7 @@ I01669	Chapter_Ep07	script.ifb	0:Episode	99	0x804	47		dialogue	<SE0>闇より暗
 I01670	Chapter_Ep07	script.ifb	0:Episode	100	0x835	19			data/vo_mis_008.ahx		data
 I01671	Chapter_Ep07	script.ifb	0:Episode	101	0x84a	35		dialogue	<SE0>其は　科学の光が落とす影――！	Thou art the shadow cast by the light of science--!	text
 I01672	Chapter_Ep07	script.ifb	0:Episode	102	0x86f	19			data/vo_res_019.ahx		data
-I01673	Chapter_Ep07	script.ifb	0:Episode	103	0x884	27		dialogue	<SE0>《ζ鐵》の　機巧魔神!?	The Asura Machina Kurogane?!	text
+I01673	Chapter_Ep07	script.ifb	0:Episode	103	0x884	27		dialogue	<SE0>《ζ鐵》の　機巧魔神!?	The Asura Machina Kurogane!?	text
 I01674	Chapter_Ep07	script.ifb	0:Episode	104	0x8a1	7			stopBGM		data
 I01675	Chapter_Ep07	script.ifb	0:Episode	105	0x8aa	15			MAP_TITLE_1_ADV		data
 I01676	Chapter_Ep07	script.ifb	0:Episode	106	0x8bb	10			EVENT07_06		data
@@ -1724,7 +1724,7 @@ I01722	Chapter_Ep07	script.ifb	0:Episode	152	0xd61	82		dialogue	でも　あれ�
 I01723	Chapter_Ep07	script.ifb	0:Episode	153	0xdb5	52		dialogue	おかげで　オレたちは<BR>助かったんだから　いいじゃん	It got us out of a jam, so who cares?	text
 I01724	Chapter_Ep07	script.ifb	0:Episode	154	0xdeb	11			PT_TALK_ALL		data
 I01725	Chapter_Ep07	script.ifb	0:Episode	155	0xdf8	36		dialogue	地下に　こんな施設が<BR>あるなんて…	I didn't expect to find a facility like this underground...	text
-I01726	Chapter_Ep07	script.ifb	0:Episode	156	0xe1e	70		dialogue	いったいなんなのよ　ここは<BR>マンガや　小説の世界じゃ<BR>あるまいし！	What the heck is this place?! It's not like we're in some manga or novel!	text
+I01726	Chapter_Ep07	script.ifb	0:Episode	156	0xe1e	70		dialogue	いったいなんなのよ　ここは<BR>マンガや　小説の世界じゃ<BR>あるまいし！	What the heck is this place!? It's not like we're in some manga or novel!	text
 I01727	Chapter_Ep07	script.ifb	0:Episode	157	0xe66	22		dialogue	いや　小説の世界だよ…	Uh, no, we ARE in a novel...	text
 I01728	Chapter_Ep07	script.ifb	0:Episode	158	0xe7e	88		dialogue	もしかして　どこかのドジが<BR>その辺にパスワードの　手がかりを<BR>残してるんじゃないの？	Maybe some klutz went and left a clue to the password lying around here somewhere?	text
 I01729	Chapter_Ep07	script.ifb	0:Episode	159	0xed8	84		dialogue	それだと　ラクでいいですけどね<BR>とにかく　パスワードの<BR>手がかりを　探しましょう	That would make things easy for us. In any case, let's look for a clue to the password.	text
@@ -1747,7 +1747,7 @@ I01745	Chapter_Ep07	script.ifb	0:Episode	175	0x1246	42		dialogue	これ以上は
 I01746	Chapter_Ep07	script.ifb	0:Episode	176	0x1272	70		dialogue	まったくだ　大河のかんしゃくが<BR>爆発したら<BR>たまったもんじゃないよ	You said it. If Taiga blows her top, we'll never hear the end of it.	text
 I01747	Chapter_Ep07	script.ifb	0:Episode	177	0x12ba	28		dialogue	ホント　そうよね<BR>……ん？	Yeah, no kidding. ...Hm?	text
 I01748	Chapter_Ep07	script.ifb	0:Episode	178	0x12d8	5			ikari		data
-I01749	Chapter_Ep07	script.ifb	0:Episode	179	0x12df	32		dialogue	ちょっと！<BR>今　なんか言った!?	Hey! What did you just say?!	text
+I01749	Chapter_Ep07	script.ifb	0:Episode	179	0x12df	32		dialogue	ちょっと！<BR>今　なんか言った!?	Hey! What did you just say!?	text
 I01750	Chapter_Ep07	script.ifb	0:Episode	180	0x1301	58		dialogue	余計な　時間を使ったわ<BR>早く　絶夢の一味を<BR>探しましょ	That was a waste of time. Let's hurry and find Zetsumu's gang.	text
 I01751	Chapter_Ep07	script.ifb	0:Episode	181	0x133d	14			SCENE_REQ_MIS4		data
 I01752	Chapter_Ep08	script.ifb	0:Episode	0	0x17	4			Base		data
@@ -1808,11 +1808,11 @@ I01806	Chapter_Ep08	script.ifb	0:Episode	54	0x4bd	7			EV_0802		data
 I01807	Chapter_Ep08	script.ifb	0:Episode	55	0x4c6	13			data/ev26.ahx		data
 I01808	Chapter_Ep08	script.ifb	0:Episode	56	0x4d5	6			playSE		data
 I01809	Chapter_Ep08	script.ifb	0:Episode	57	0x4dd	19			data/vo_yuj_006.ahx		data
-I01810	Chapter_Ep08	script.ifb	0:Episode	58	0x4f2	29		dialogue	<SE0>……寝巻きとか　持わっ!?	...Do you have any pajam-- Whoa?!	text
+I01810	Chapter_Ep08	script.ifb	0:Episode	58	0x4f2	29		dialogue	<SE0>……寝巻きとか　持わっ!?	...Do you have any pajam-- Whoa!?	text
 I01811	Chapter_Ep08	script.ifb	0:Episode	59	0x511	19			data/vo_sya_112.ahx		data
 I01812	Chapter_Ep08	script.ifb	0:Episode	60	0x526	31		dialogue	<SE0>覗くなって　言ったでしょ！	I told you not to peek!	text
 I01813	Chapter_Ep08	script.ifb	0:Episode	61	0x547	19			data/vo_yuj_007.ahx		data
-I01814	Chapter_Ep08	script.ifb	0:Episode	62	0x55c	51		dialogue	<SE0>覗いてないって！<BR>ふすま見れば　分かるだろ!?	I'm not peeking! You can tell from the sliding door, can't you?!	text
+I01814	Chapter_Ep08	script.ifb	0:Episode	62	0x55c	51		dialogue	<SE0>覗いてないって！<BR>ふすま見れば　分かるだろ!?	I'm not peeking! You can tell from the sliding door, can't you!?	text
 I01815	Chapter_Ep08	script.ifb	0:Episode	63	0x591	19			data/vo_yuj_008.ahx		data
 I01816	Chapter_Ep08	script.ifb	0:Episode	64	0x5a6	57		dialogue	<SE0>ね…　寝巻き　持ってるのか<BR>…って　訊いてるんだよ	I-I'm just asking... if you've got any pajamas.	text
 I01817	Chapter_Ep08	script.ifb	0:Episode	65	0x5e1	19			data/vo_sya_113.ahx		data
@@ -1845,7 +1845,7 @@ I01843	Chapter_Ep08	script.ifb	0:Episode	91	0x953	17		dialogue	<SE0>んな　馬
 I01844	Chapter_Ep08	script.ifb	0:Episode	92	0x966	12			EVENT08_05_2		data
 I01845	Chapter_Ep08	script.ifb	0:Episode	93	0x974	7			EV_0803		data
 I01846	Chapter_Ep08	script.ifb	0:Episode	94	0x97d	19			data/vo_yuj_017.ahx		data
-I01847	Chapter_Ep08	script.ifb	0:Episode	95	0x992	13		dialogue	<SE0>ぅ痛っ!?	Oww?!	text
+I01847	Chapter_Ep08	script.ifb	0:Episode	95	0x992	13		dialogue	<SE0>ぅ痛っ!?	Oww!?	text
 I01848	Chapter_Ep08	script.ifb	0:Episode	96	0x9a1	13			data/ev28.ahx		data
 I01849	Chapter_Ep08	script.ifb	0:Episode	97	0x9b0	10			evcg08_03a		data
 I01850	Chapter_Ep08	script.ifb	0:Episode	98	0x9bc	19			data/vo_yuj_018.ahx		data
@@ -1897,7 +1897,7 @@ I01895	Chapter_Ep08	script.ifb	0:Episode	143	0xf2a	16		dialogue	……………�
 I01896	Chapter_Ep08	script.ifb	0:Episode	144	0xf3c	17			iriya_sinken_tati		data
 I01897	Chapter_Ep08	script.ifb	0:Episode	145	0xf4f	70		dialogue	状況は　同じなのに<BR>それぞれの反応は<BR>こうも違うのか…　面白いなぁ	Same situation, but everybody reacts so differently... This is kinda fun to watch.	text
 I01898	Chapter_Ep08	script.ifb	0:Episode	146	0xf97	54		dialogue	また　逃げられた…<BR>マリアンヌを追いかけて<BR>早く！	She got away again... Go after Marianne, quick!	text
-I01899	Chapter_Ep08	script.ifb	0:Episode	147	0xfcf	82		dialogue	なんなんだよ　あの人形！<BR>あんな見た目のクセして<BR>えげつないこと　しやがって！	What is WITH that doll?! She looks like that, and then she pulls such dirty tricks!	text
+I01899	Chapter_Ep08	script.ifb	0:Episode	147	0xfcf	82		dialogue	なんなんだよ　あの人形！<BR>あんな見た目のクセして<BR>えげつないこと　しやがって！	What is WITH that doll!? She looks like that, and then she pulls such dirty tricks!	text
 I01900	Chapter_Ep08	script.ifb	0:Episode	148	0x1023	23			syujinkou_odoroki_kaiwa		data
 I01901	Chapter_Ep08	script.ifb	0:Episode	149	0x103c	92		dialogue	愛らしい見た目で　誘っておいて…<BR>というのは　よくある話です<BR>警戒心が　少し足りないかと	Using a cute face to lure people in is an old trick. You could be a little more wary.	text
 I01902	Chapter_Ep08	script.ifb	0:Episode	150	0x109a	20			kino_muhyoujou_kaiwa		data
@@ -13740,7 +13740,7 @@ I13738	Rpg_Ep00	script.ifb	7:Map000_07	23	0x40e1	8			WAIT_ALL		data
 I13739	Rpg_Ep00	script.ifb	7:Map000_07	24	0x40eb	0					data
 I13740	Rpg_Ep00	script.ifb	7:Map000_07	25	0x40ed	9			CHAR_TALK		data
 I13741	Rpg_Ep00	script.ifb	7:Map000_07	26	0x40f8	7			odoroki		data
-I13742	Rpg_Ep00	script.ifb	7:Map000_07	27	0x4101	35		dialogue	<SE0>うわッ！！<BR>おまえ　誰だよ！	Whoa!! Who the heck are you?!	text
+I13742	Rpg_Ep00	script.ifb	7:Map000_07	27	0x4101	35		dialogue	<SE0>うわッ！！<BR>おまえ　誰だよ！	Whoa!! Who the heck are you!?	text
 I13743	Rpg_Ep00	script.ifb	7:Map000_07	28	0x4126	9			muhyoujou		data
 I13744	Rpg_Ep00	script.ifb	7:Map000_07	29	0x4131	59		dialogue	<SE0>ふむ　これが異世界か<BR>見かけの違いは　特にないらしい	Hmm. So this is another world. I see no obvious differences.	text
 I13745	Rpg_Ep00	script.ifb	7:Map000_07	30	0x416e	10			vo_are_001		data
@@ -16497,7 +16497,7 @@ I16495	Rpg_Ep01	script.ifb	1:Map000_07	42	0x2598	13			data/sy29.adx		data
 I16496	Rpg_Ep01	script.ifb	1:Map000_07	43	0x25a7	6			playSE		data
 I16497	Rpg_Ep01	script.ifb	1:Map000_07	44	0x25af	39		dialogue	<SE0>…って　アレ…<BR>……………………	...Wait, is that... .........	text
 I16498	Rpg_Ep01	script.ifb	1:Map000_07	45	0x25d8	22			syujinkou_sinken_kaiwa		data
-I16499	Rpg_Ep01	script.ifb	1:Map000_07	46	0x25f0	49		dialogue	<SE0>ひぃ～!!　いきなり!!<BR>出…　出…　出たぁ!?	Eeeek!! Already?! It's... It's... It's heeere!!	text
+I16499	Rpg_Ep01	script.ifb	1:Map000_07	46	0x25f0	49		dialogue	<SE0>ひぃ～!!　いきなり!!<BR>出…　出…　出たぁ!?	Eeeek!! Already!? It's... It's... It's heeere!!	text
 I16500	Rpg_Ep01	script.ifb	1:Map000_07	47	0x2623	23			syujinkou_odoroki_kaiwa		data
 I16501	Rpg_Ep01	script.ifb	1:Map000_07	48	0x263c	13			CAMERA_DELETE		data
 I16502	Rpg_Ep01	script.ifb	1:Map000_07	49	0x264b	4			Talk		data
@@ -16522,7 +16522,7 @@ I16520	Rpg_Ep01	script.ifb	1:Map000_07	67	0x280b	13			Object_KEWPIE		data
 I16521	Rpg_Ep01	script.ifb	1:Map000_07	68	0x281a	16			OBJ_SEND_MESSAGE		data
 I16522	Rpg_Ep01	script.ifb	1:Map000_07	69	0x282c	13			data/ev45.adx		data
 I16523	Rpg_Ep01	script.ifb	1:Map000_07	70	0x283b	8			OBJ_LOOK		data
-I16524	Rpg_Ep01	script.ifb	1:Map000_07	71	0x2845	61		dialogue	<SE0>…って　アレ？　アレなんだ？<BR>…今度こそ　本物の幽霊!?	...Huh? Wait, what's that? ...Is it a real ghost this time?!	text
+I16524	Rpg_Ep01	script.ifb	1:Map000_07	71	0x2845	61		dialogue	<SE0>…って　アレ？　アレなんだ？<BR>…今度こそ　本物の幽霊!?	...Huh? Wait, what's that? ...Is it a real ghost this time!?	text
 I16525	Rpg_Ep01	script.ifb	1:Map000_07	72	0x2884	19			data/vo_sya_001.ahx		data
 I16526	Rpg_Ep01	script.ifb	1:Map000_07	73	0x2899	13		dialogue	<SE0>危ない！	Look out!	text
 I16527	Rpg_Ep01	script.ifb	1:Map000_07	74	0x28a8	17			syana_ikari_kaiwa		data
@@ -16533,8 +16533,8 @@ I16531	Rpg_Ep01	script.ifb	1:Map000_07	78	0x28eb	12			mapPosBackup		data
 I16532	Rpg_Ep01	script.ifb	1:Map000_07	79	0x28f9	17			funcBATTLE_EFFECT		data
 I16533	Rpg_Ep01	script.ifb	1:Map000_07	80	0x290c	12			BattleSystem		data
 I16534	Rpg_Ep01	script.ifb	1:Map000_07	81	0x291a	19			data/vo_sya_002.ahx		data
-I16535	Rpg_Ep01	script.ifb	1:Map000_07	82	0x292f	73		dialogue	<SE0>敵を前にして<BR>ボケっと　突ったってるなんて<BR>おまえ　死にたいの!?	Standing there like an idiot with an enemy right in front of you... Do you want to die?!	text
-I16536	Rpg_Ep01	script.ifb	1:Map000_07	83	0x297a	57		dialogue	<SE0>はぁ？<BR>なんだよ　えらっそうに<BR>おまえ　誰だよ！	Huh? What's with the attitude? Who the heck are you?!	text
+I16535	Rpg_Ep01	script.ifb	1:Map000_07	82	0x292f	73		dialogue	<SE0>敵を前にして<BR>ボケっと　突ったってるなんて<BR>おまえ　死にたいの!?	Standing there like an idiot with an enemy right in front of you... Do you want to die!?	text
+I16536	Rpg_Ep01	script.ifb	1:Map000_07	83	0x297a	57		dialogue	<SE0>はぁ？<BR>なんだよ　えらっそうに<BR>おまえ　誰だよ！	Huh? What's with the attitude? Who the heck are you!?	text
 I16537	Rpg_Ep01	script.ifb	1:Map000_07	84	0x29b5	19			data/vo_sya_003.ahx		data
 I16538	Rpg_Ep01	script.ifb	1:Map000_07	85	0x29ca	59		dialogue	<SE0>フレイムヘイズ<BR>「炎髪灼眼の討ち手」<BR>名前はシャナ	A Flame Haze. The "Flame-Haired Burning-Eyed Hunter." My name is Shana.	text
 I16539	Rpg_Ep01	script.ifb	1:Map000_07	86	0x2a07	18			syana_sinken_kaiwa		data
@@ -16659,7 +16659,7 @@ I16657	Rpg_Ep01	script.ifb	2:Map001_00	71	0x43bd	23			syujinkou_odoroki_kaiwa		d
 I16658	Rpg_Ep01	script.ifb	2:Map001_00	72	0x43d6	15			OBJ_PUT_EMOTION		data
 I16659	Rpg_Ep01	script.ifb	2:Map001_00	73	0x43e7	13			data/sy29.adx		data
 I16660	Rpg_Ep01	script.ifb	2:Map001_00	74	0x43f6	8			WAIT_ALL		data
-I16661	Rpg_Ep01	script.ifb	2:Map001_00	75	0x4400	31		dialogue	<SE0>ここ　どこだよ!?<BR>学校？	Where the heck are we?! A school?	text
+I16661	Rpg_Ep01	script.ifb	2:Map001_00	75	0x4400	31		dialogue	<SE0>ここ　どこだよ!?<BR>学校？	Where the heck are we!? A school?	text
 I16662	Rpg_Ep01	script.ifb	2:Map001_00	76	0x4421	22			syujinkou_sinken_kaiwa		data
 I16663	Rpg_Ep01	script.ifb	2:Map001_00	77	0x4439	19			data/vo_sya_243.ahx		data
 I16664	Rpg_Ep01	script.ifb	2:Map001_00	78	0x444e	9			playVOICE		data
@@ -16667,7 +16667,7 @@ I16665	Rpg_Ep01	script.ifb	2:Map001_00	79	0x4459	81		dialogue	<SE0>言ったで�
 I16666	Rpg_Ep01	script.ifb	2:Map001_00	80	0x44ac	18			syana_sinken_kaiwa		data
 I16667	Rpg_Ep01	script.ifb	2:Map001_00	81	0x44c0	19			data/vo_sya_244.ahx		data
 I16668	Rpg_Ep01	script.ifb	2:Map001_00	82	0x44d5	59		dialogue	<SE0>私たちは　絶夢という存在から<BR>「夜のプール」　を守る	We're protecting the Pool at Night from a being called Zetsumu.	text
-I16669	Rpg_Ep01	script.ifb	2:Map001_00	83	0x4512	89		dialogue	<SE0>わかんねーよ！　絶夢ってなんだよ！<BR>もうちょっと　わかるように<BR>説明してくれよ！	I don't get it! What's a Zetsumu?! Come on, explain it so I can understand!	text
+I16669	Rpg_Ep01	script.ifb	2:Map001_00	83	0x4512	89		dialogue	<SE0>わかんねーよ！　絶夢ってなんだよ！<BR>もうちょっと　わかるように<BR>説明してくれよ！	I don't get it! What's a Zetsumu!? Come on, explain it so I can understand!	text
 I16670	Rpg_Ep01	script.ifb	2:Map001_00	84	0x456d	23			syujinkou_tukkomi_kaiwa		data
 I16671	Rpg_Ep01	script.ifb	2:Map001_00	85	0x4586	19			data/vo_sya_011.ahx		data
 I16672	Rpg_Ep01	script.ifb	2:Map001_00	86	0x459b	19		dialogue	<SE0>そんなヒマない	There's no time for that.	text
@@ -16709,7 +16709,7 @@ I16707	Rpg_Ep01	script.ifb	2:Map001_00	121	0x4a1d	13			CAMERA_ADD_PL		data
 I16708	Rpg_Ep01	script.ifb	2:Map001_00	122	0x4a2c	13			data/ev07.ahx		data
 I16709	Rpg_Ep01	script.ifb	2:Map001_00	123	0x4a3b	14			OBJ_MOVE_RIGHT		data
 I16710	Rpg_Ep01	script.ifb	2:Map001_00	124	0x4a4b	13			data/ev08.ahx		data
-I16711	Rpg_Ep01	script.ifb	2:Map001_00	125	0x4a5a	39		dialogue	<SE0>うわッ!!<BR>な！　なんだ　こりゃ！	Whoa!! Wh-What the heck is this?!	text
+I16711	Rpg_Ep01	script.ifb	2:Map001_00	125	0x4a5a	39		dialogue	<SE0>うわッ!!<BR>な！　なんだ　こりゃ！	Whoa!! Wh-What the heck is this!?	text
 I16712	Rpg_Ep01	script.ifb	2:Map001_00	126	0x4a83	14			data/bgm25.adx		data
 I16713	Rpg_Ep01	script.ifb	2:Map001_00	127	0x4a93	16			CAMERA_MOVE_LEFT		data
 I16714	Rpg_Ep01	script.ifb	2:Map001_00	128	0x4aa5	13			OBJ_MOVE_DASH		data
@@ -16735,7 +16735,7 @@ I16733	Rpg_Ep01	script.ifb	2:Map001_00	147	0x4d59	101		dialogue	<SE0>絶夢に�
 I16734	Rpg_Ep01	script.ifb	2:Map001_00	148	0x4dc0	43		dialogue	<SE0>なんだよ？<BR>そのエンターテイナーって	What? What's this Entertainer thing?	text
 I16735	Rpg_Ep01	script.ifb	2:Map001_00	149	0x4ded	17		dialogue	<SE0>………………	.........	text
 I16736	Rpg_Ep01	script.ifb	2:Map001_00	150	0x4e00	17			syana_sinken_tati		data
-I16737	Rpg_Ep01	script.ifb	2:Map001_00	151	0x4e13	41		dialogue	<SE0>おまえら<BR>ちょっとは　説明しろよ！	Would you guys explain something for once?!	text
+I16737	Rpg_Ep01	script.ifb	2:Map001_00	151	0x4e13	41		dialogue	<SE0>おまえら<BR>ちょっとは　説明しろよ！	Would you guys explain something for once!?	text
 I16738	Rpg_Ep01	script.ifb	2:Map001_00	152	0x4e3e	19			data/vo_sya_246.ahx		data
 I16739	Rpg_Ep01	script.ifb	2:Map001_00	153	0x4e53	43		dialogue	<SE0>敵は目の前よ　そんなのあと<BR>…来る！	The enemy's right in front of us. That can wait. ...Here he comes!	text
 I16740	Rpg_Ep01	script.ifb	2:Map001_00	154	0x4e80	17			PLAYER_SET_NOWPOS		data
@@ -16758,7 +16758,7 @@ I16756	Rpg_Ep01	script.ifb	2:Map001_00	170	0x4fde	7			EV_0105		data
 I16757	Rpg_Ep01	script.ifb	2:Map001_00	171	0x4fe7	10			EVENT01_07		data
 I16758	Rpg_Ep01	script.ifb	2:Map001_00	172	0x4ff3	87		dialogue	<SE0>あ！　あいつ　ボクが<BR>手をつかまえてるからさ…　とか<BR>うまいこと　いっちゃって	Hey! "I'll be holding on to your hands," he says... What a smooth talker!	text
 I16759	Rpg_Ep01	script.ifb	2:Map001_00	173	0x504c	57		dialogue	<SE0>女の子の手　にぎろうとしてるぞ<BR>や～らし～…　い？	He's trying to hold a girl's hands! What a per... vert?	text
-I16760	Rpg_Ep01	script.ifb	2:Map001_00	174	0x5087	75		dialogue	<SE0>ひぃ～～！　なんだありゃ<BR>あの子の手首…<BR>あの子　普通じゃないぞ！	Eeeek! What is that?! That girl's wrists... There's something not normal about her!	text
+I16760	Rpg_Ep01	script.ifb	2:Map001_00	174	0x5087	75		dialogue	<SE0>ひぃ～～！　なんだありゃ<BR>あの子の手首…<BR>あの子　普通じゃないぞ！	Eeeek! What is that!? That girl's wrists... There's something not normal about her!	text
 I16761	Rpg_Ep01	script.ifb	2:Map001_00	175	0x50d4	19			data/vo_sya_022.ahx		data
 I16762	Rpg_Ep01	script.ifb	2:Map001_00	176	0x50e9	55		dialogue	<SE0>しぃ～…　ジャマしちゃダメ<BR>次が　肝心なんだから	Shhh... Don't interrupt. The next part is the one that matters.	text
 I16763	Rpg_Ep01	script.ifb	2:Map001_00	177	0x5122	7			EV_0106		data
@@ -17052,7 +17052,7 @@ I17050	Rpg_Ep01	script.ifb	8:Map001_06	53	0x908c	12			AIRDUCT_LOOK		data
 I17051	Rpg_Ep01	script.ifb	8:Map001_06	54	0x909a	28		dialogue	この部屋　なにか<BR>におう…	Something smells off in here...	text
 I17052	Rpg_Ep01	script.ifb	8:Map001_06	55	0x90b8	18			syana_sinken_kaiwa		data
 I17053	Rpg_Ep01	script.ifb	8:Map001_06	56	0x90cc	38		dialogue	そうか？<BR>なにも　におわないけどな…	Really? I don't smell anything...	text
-I17054	Rpg_Ep01	script.ifb	8:Map001_06	57	0x90f4	36		dialogue	…って　犯人は<BR>オレじゃないぞ…！	...Hey, it wasn't me, okay?!	text
+I17054	Rpg_Ep01	script.ifb	8:Map001_06	57	0x90f4	36		dialogue	…って　犯人は<BR>オレじゃないぞ…！	...Hey, it wasn't me, okay!?	text
 I17055	Rpg_Ep01	script.ifb	8:Map001_06	58	0x911a	23			syujinkou_odoroki_kaiwa		data
 I17056	Rpg_Ep01	script.ifb	8:Map001_06	59	0x9133	82		dialogue	バカ！　そういう意味じゃない！<BR>この部屋に　なにか<BR>秘密が　あるかもってこと！	Idiot! Not that kind of smell! I mean this room might be hiding some kind of secret!	text
 I17057	Rpg_Ep01	script.ifb	8:Map001_06	60	0x9187	21			syana_tereikari_kaiwa		data
@@ -17256,7 +17256,7 @@ I17254	Rpg_Ep02	script.ifb	1:Map000_04	89	0xb4a	18			syana_sinken_kaiwa		data
 I17255	Rpg_Ep02	script.ifb	1:Map000_04	90	0xb5e	19			data/vo_iri_009.ahx		data
 I17256	Rpg_Ep02	script.ifb	1:Map000_04	91	0xb73	17		dialogue	<SE0>………………	.........	text
 I17257	Rpg_Ep02	script.ifb	1:Map000_04	92	0xb86	17			iriya_kintyo_tati		data
-I17258	Rpg_Ep02	script.ifb	1:Map000_04	93	0xb99	47		dialogue	<SE0>…って　おい！<BR>オレには　断りなしかよ！	...Hey! Aren't you going to ask me?!	text
+I17258	Rpg_Ep02	script.ifb	1:Map000_04	93	0xb99	47		dialogue	<SE0>…って　おい！<BR>オレには　断りなしかよ！	...Hey! Aren't you going to ask me!?	text
 I17259	Rpg_Ep02	script.ifb	1:Map000_04	94	0xbca	23			syujinkou_tukkomi_kaiwa		data
 I17260	Rpg_Ep02	script.ifb	1:Map000_04	95	0xbe3	15			delete_Charctor		data
 I17261	Rpg_Ep02	script.ifb	1:Map000_04	96	0xbf4	10			EVENT02_06		data
@@ -17294,7 +17294,7 @@ I17292	Rpg_Ep02	script.ifb	1:Map000_04	127	0xfb2	50		dialogue	（注・パース
 I17293	Rpg_Ep02	script.ifb	1:Map000_04	128	0xfe6	77		dialogue	<SE0>うるせえよ！<BR>拳銃なのは見りゃあ　わかるよ！<BR>銃口　こっち向けんな！	Shut up! I can see it's a handgun! Quit pointing it at me!	text
 I17294	Rpg_Ep02	script.ifb	1:Map000_04	129	0x1035	19			data/vo_kin_012.ahx		data
 I17295	Rpg_Ep02	script.ifb	1:Map000_04	130	0x104a	71		dialogue	<SE0>…………すみません<BR>あなたがたの話が　終わるまでは<BR>このままで	.........I'm sorry. It stays like this until you've all finished explaining.	text
-I17296	Rpg_Ep02	script.ifb	1:Map000_04	131	0x1093	65		dialogue	<SE0>なんで　こんな　ぶっそうなの<BR>連れてきちゃうんだよぉぉぉ！	Why'd you have to bring back someone this dangerouuus?!	text
+I17296	Rpg_Ep02	script.ifb	1:Map000_04	131	0x1093	65		dialogue	<SE0>なんで　こんな　ぶっそうなの<BR>連れてきちゃうんだよぉぉぉ！	Why'd you have to bring back someone this dangerouuus!?	text
 I17297	Rpg_Ep02	script.ifb	1:Map000_04	132	0x10d6	12			MAP_HEAL_ALL		data
 I17298	Rpg_Ep02	script.ifb	1:Map000_04	133	0x10e4	10			EVENT03_01		data
 I17299	Rpg_Ep02	script.ifb	1:Map000_04	134	0x10f0	4			SAVE		data
@@ -17489,7 +17489,7 @@ I17487	Rpg_Ep02	script.ifb	6:Map002_04	18	0x3d65	6			futeki		data
 I17488	Rpg_Ep02	script.ifb	6:Map002_04	19	0x3d6d	93		dialogue	<SE0>オイ　そこのオマエ<BR>ここは　コロシアムなンだってなァ？<BR>さァって　そこでナゾナゾです	Hey, you there. So this is the Colosseum, huh? Weeell then, it's riddle time.	text
 I17489	Rpg_Ep02	script.ifb	6:Map002_04	20	0x3dcc	10			vo_aku_001		data
 I17490	Rpg_Ep02	script.ifb	6:Map002_04	21	0x3dd8	11			CHAR_TALK_V		data
-I17491	Rpg_Ep02	script.ifb	6:Map002_04	22	0x3de5	101		dialogue	<SE0>この一方通行（アクセラレータ）は<BR>こォンなトコロで　いったいナニを<BR>やってるンでしょォかァ!?	What in the wooorld could Accelerator be doin' in a plaaace like this, hmmm?!	text
+I17491	Rpg_Ep02	script.ifb	6:Map002_04	22	0x3de5	101		dialogue	<SE0>この一方通行（アクセラレータ）は<BR>こォンなトコロで　いったいナニを<BR>やってるンでしょォかァ!?	What in the wooorld could Accelerator be doin' in a plaaace like this, hmmm!?	text
 I17492	Rpg_Ep02	script.ifb	6:Map002_04	23	0x3e4c	10			vo_aku_002		data
 I17493	Rpg_Ep02	script.ifb	6:Map002_04	24	0x3e58	93		dialogue	<SE0>正解はァ　俺が強くなるための<BR>モルモット探しさ…　アハハ！<BR>ウヒャヒャヒャヒャッ！！	The answeeer is, huntin' for guinea pigs to make me stronger... Ahaha! Uhya-hya-hya-hya!!	text
 I17494	Rpg_Ep02	script.ifb	6:Map002_04	25	0x3eb7	10			vo_aku_003		data
@@ -17610,7 +17610,7 @@ I17608	Rpg_Ep02	script.ifb	15:EVENT_SET	4	0x4f0a	14			getObjIDByName		data
 I17609	Rpg_Ep02	script.ifb	15:EVENT_SET	5	0x4f1a	8			OBJ_LOOK		data
 I17610	Rpg_Ep02	script.ifb	15:EVENT_SET	6	0x4f24	8			WAIT_ALL		data
 I17611	Rpg_Ep02	script.ifb	15:EVENT_SET	7	0x4f2e	9			waitFrame		data
-I17612	Rpg_Ep02	script.ifb	15:EVENT_SET	8	0x4f39	90		dialogue	勝手に跳ね橋を　上げやがったのは<BR>どこの　どいつだ！<BR>コロシアムへ　行けねえだろうが！	Who's the wise guy that went and raised the drawbridge?! Now I can't get to the Colosseum!	text
+I17612	Rpg_Ep02	script.ifb	15:EVENT_SET	8	0x4f39	90		dialogue	勝手に跳ね橋を　上げやがったのは<BR>どこの　どいつだ！<BR>コロシアムへ　行けねえだろうが！	Who's the wise guy that went and raised the drawbridge!? Now I can't get to the Colosseum!	text
 I17613	Rpg_Ep02	script.ifb	15:EVENT_SET	9	0x4f95	25			func_TALK_TALK_MESSAGE_L2		data
 I17614	Rpg_Ep02	script.ifb	15:EVENT_SET	10	0x4fb0	20			func_TALK_WAIT_TOUCH		data
 I17615	Rpg_Ep02	script.ifb	15:EVENT_SET	11	0x4fc6	19			deleteShowMessage_L		data
@@ -17688,15 +17688,15 @@ I17686	Rpg_Ep02	script.ifb	15:EVENT_SET	82	0x5468	24			func_TALK_TALK_MESSAGE_L	
 I17687	Rpg_Ep02	script.ifb	15:EVENT_SET	83	0x5482	23			syujinkou_tukkomi_kaiwa		data
 I17688	Rpg_Ep02	script.ifb	15:EVENT_SET	84	0x549b	15			OBJ_PUT_EMOTION		data
 I17689	Rpg_Ep02	script.ifb	15:EVENT_SET	85	0x54ac	13			data/sy29.adx		data
-I17690	Rpg_Ep02	script.ifb	15:EVENT_SET	86	0x54bb	21		dialogue	<SE0>ここ　どこだよ!?	Where the heck are we?!	text
-I17691	Rpg_Ep02	script.ifb	15:EVENT_SET	87	0x54d2	49		dialogue	<SE0>…うわ！　くっせぇ！<BR>なんだ　このニオイ！	...Ugh! It reeks! What is that smell?!	text
+I17690	Rpg_Ep02	script.ifb	15:EVENT_SET	86	0x54bb	21		dialogue	<SE0>ここ　どこだよ!?	Where the heck are we!?	text
+I17691	Rpg_Ep02	script.ifb	15:EVENT_SET	87	0x54d2	49		dialogue	<SE0>…うわ！　くっせぇ！<BR>なんだ　このニオイ！	...Ugh! It reeks! What is that smell!?	text
 I17692	Rpg_Ep02	script.ifb	15:EVENT_SET	88	0x5505	23			syujinkou_odoroki_kaiwa		data
 I17693	Rpg_Ep02	script.ifb	15:EVENT_SET	89	0x551e	19			data/vo_sya_040.ahx		data
 I17694	Rpg_Ep02	script.ifb	15:EVENT_SET	90	0x5533	9			playVOICE		data
 I17695	Rpg_Ep02	script.ifb	15:EVENT_SET	91	0x553e	85		dialogue	<SE0>ここはコロシアム　戦いの場<BR>このニオイは　７年間<BR>人が殺しあった　血のニオイ	The Colosseum, a place of battle. It smells of blood, from seven years of people killing each other.	text
 I17696	Rpg_Ep02	script.ifb	15:EVENT_SET	92	0x5595	19			data/vo_sya_041.ahx		data
 I17697	Rpg_Ep02	script.ifb	15:EVENT_SET	93	0x55aa	57		dialogue	<SE0>いつ誰が　襲ってくるか<BR>わからないから　気をつけて	There's no telling who might attack us, or when. Be careful.	text
-I17698	Rpg_Ep02	script.ifb	15:EVENT_SET	94	0x55e5	69		dialogue	<SE0>はぁ!?　殺しあい？　血ぃ？<BR>ぶっそうなジョーダン<BR>いうなよ！	Huh?! Killing each other? Blood? Don't make creepy jokes like that!	text
+I17698	Rpg_Ep02	script.ifb	15:EVENT_SET	94	0x55e5	69		dialogue	<SE0>はぁ!?　殺しあい？　血ぃ？<BR>ぶっそうなジョーダン<BR>いうなよ！	Huh!? Killing each other? Blood? Don't make creepy jokes like that!	text
 I17699	Rpg_Ep02	script.ifb	15:EVENT_SET	95	0x562c	19			data/vo_ara_086.ahx		data
 I17700	Rpg_Ep02	script.ifb	15:EVENT_SET	96	0x5641	99		dialogue	<SE0>少年　動揺が過ぎるぞ　…いや<BR>多少なりと　おびえのあるほうが<BR>耳も目も　冴えるというものか	Boy, you are far too shaken. ...No, perhaps a touch of fear sharpens the ears and eyes.	text
 I17701	Rpg_Ep02	script.ifb	15:EVENT_SET	97	0x56a6	14			alastor_normal		data
@@ -21619,7 +21619,7 @@ I21617	Rpg_Ep07	script.ifb	0:Map000_04	104	0x830	13			data/ev05.ahx		data
 I21618	Rpg_Ep07	script.ifb	0:Map000_04	105	0x83f	15			OBJ_PUT_EMOTION		data
 I21619	Rpg_Ep07	script.ifb	0:Map000_04	106	0x850	9			CHAR_TALK		data
 I21620	Rpg_Ep07	script.ifb	0:Map000_04	107	0x85b	19			data/vo_tag_023.ahx		data
-I21621	Rpg_Ep07	script.ifb	0:Map000_04	108	0x870	61		dialogue	<SE0>……ひゃッ!!<BR>なによ　これ！<BR>きゃああああああああ!!	...Eek!! What is this?! Kyaaaaaaaah!!	text
+I21621	Rpg_Ep07	script.ifb	0:Map000_04	108	0x870	61		dialogue	<SE0>……ひゃッ!!<BR>なによ　これ！<BR>きゃああああああああ!!	...Eek!! What is this!? Kyaaaaaaaah!!	text
 I21622	Rpg_Ep07	script.ifb	0:Map000_04	109	0x8af	17			taiga_ikari_kaiwa		data
 I21623	Rpg_Ep07	script.ifb	0:Map000_04	110	0x8c2	9			WAIT_TIME		data
 I21624	Rpg_Ep07	script.ifb	0:Map000_04	111	0x8cd	8			OBJ_HIDE		data
@@ -21933,7 +21933,7 @@ I21931	Rpg_Ep07	script.ifb	3:Map007_02	78	0x4a62	14			TAIRETU_HENKOU		data
 I21932	Rpg_Ep07	script.ifb	3:Map007_02	79	0x4a72	78		dialogue	さっさと　こんなとこ離れようぜ<BR>死体になんて　触ると<BR>また　ろくなことに…	Let's hurry up and get away from here. Touch a dead body and you're just asking for more...	text
 I21933	Rpg_Ep07	script.ifb	3:Map007_02	80	0x4ac2	12		dialogue	ポチっとな！	And... click!	text
 I21934	Rpg_Ep07	script.ifb	3:Map007_02	81	0x4ad0	16			dokuro_emi_kaiwa		data
-I21935	Rpg_Ep07	script.ifb	3:Map007_02	82	0x4ae2	70		dialogue	ちょ…ッ!!<BR>なにが　ポチっとな！　…だよ！<BR>あんた　なにすんだよ！	H-Hey!! What do you mean, "And... click!"?! What'd you do that for?!	text
+I21935	Rpg_Ep07	script.ifb	3:Map007_02	82	0x4ae2	70		dialogue	ちょ…ッ!!<BR>なにが　ポチっとな！　…だよ！<BR>あんた　なにすんだよ！	H-Hey!! What do you mean, "And... click!"!? What'd you do that for!?	text
 I21936	Rpg_Ep07	script.ifb	3:Map007_02	83	0x4b2a	23			syujinkou_odoroki_kaiwa		data
 I21937	Rpg_Ep07	script.ifb	3:Map007_02	84	0x4b43	30		dialogue	ほ～ら<BR>いわんこっちゃない…	See? What did I tell you...?	text
 I21938	Rpg_Ep07	script.ifb	3:Map007_02	85	0x4b63	12			EVENT07_27_8		data
@@ -21976,7 +21976,7 @@ I21974	Rpg_Ep07	script.ifb	3:Map007_02	121	0x4e27	12			Object_NPC28		data
 I21975	Rpg_Ep07	script.ifb	3:Map007_02	122	0x4e35	11			OBJ_MOVE_UP		data
 I21976	Rpg_Ep07	script.ifb	3:Map007_02	123	0x4e42	15			OBJ_ANIME_FORCE		data
 I21977	Rpg_Ep07	script.ifb	3:Map007_02	124	0x4e53	8			OBJ_LOOK		data
-I21978	Rpg_Ep07	script.ifb	3:Map007_02	125	0x4e5d	30		dialogue	やべ！　誰か来た！<BR>警備員!?	Crap! Somebody's coming! A guard?!	text
+I21978	Rpg_Ep07	script.ifb	3:Map007_02	125	0x4e5d	30		dialogue	やべ！　誰か来た！<BR>警備員!?	Crap! Somebody's coming! A guard!?	text
 I21979	Rpg_Ep07	script.ifb	3:Map007_02	126	0x4e7d	22		dialogue	警備員と　戦いますか？	Fight the guard?	text
 I21980	Rpg_Ep07	script.ifb	3:Map007_02	127	0x4e95	13			EVENT07_SD3_1		data
 I21981	Rpg_Ep07	script.ifb	3:Map007_02	128	0x4ea4	8			OBJ_VEC2		data
@@ -22188,9 +22188,9 @@ I22186	Rpg_Ep07	script.ifb	6:Map007_05	94	0x7d5e	13			data/ev09.ahx		data
 I22187	Rpg_Ep07	script.ifb	6:Map007_05	95	0x7d6d	8			OBJ_HIDE		data
 I22188	Rpg_Ep07	script.ifb	6:Map007_05	96	0x7d77	71		dialogue	<SE0>ふぅ～　これで　ひとまず<BR>この世界の主人公は<BR>無事なわけだよな	Phew... So this world's hero is safe for now, right?	text
 I22189	Rpg_Ep07	script.ifb	6:Map007_05	97	0x7dc0	45		dialogue	<SE0>でも　悪魔との契約って<BR>なんのことだ？	But what's all this about a contract with a demon?	text
-I22190	Rpg_Ep07	script.ifb	6:Map007_05	98	0x7def	89		dialogue	<SE0>…あ～ッ！　いや　ちがうか！<BR>この世界の　主人公のピンチは<BR>まだ　続いてるのか！	...Ahh! No, wait! This world's hero is still in deep trouble, isn't he?!	text
+I22190	Rpg_Ep07	script.ifb	6:Map007_05	98	0x7def	89		dialogue	<SE0>…あ～ッ！　いや　ちがうか！<BR>この世界の　主人公のピンチは<BR>まだ　続いてるのか！	...Ahh! No, wait! This world's hero is still in deep trouble, isn't he!?	text
 I22191	Rpg_Ep07	script.ifb	6:Map007_05	99	0x7e4a	23			syujinkou_odoroki_kaiwa		data
-I22192	Rpg_Ep07	script.ifb	6:Map007_05	100	0x7e63	51		dialogue	<SE0>ややこしいなぁ　もう！<BR>…で　どうなるんだ!?	Argh, this is so confusing! ...So what happens now?!	text
+I22192	Rpg_Ep07	script.ifb	6:Map007_05	100	0x7e63	51		dialogue	<SE0>ややこしいなぁ　もう！<BR>…で　どうなるんだ!?	Argh, this is so confusing! ...So what happens now!?	text
 I22193	Rpg_Ep07	script.ifb	6:Map007_05	101	0x7e98	22			syujinkou_komari_kaiwa		data
 I22194	Rpg_Ep07	script.ifb	6:Map007_05	102	0x7eb0	7			stopBGM		data
 I22195	Rpg_Ep07	script.ifb	6:Map007_05	103	0x7eb9	19			openCharZukan_Force		data
@@ -22287,8 +22287,8 @@ I22285	Rpg_Ep07	script.ifb	7:Map007_06	78	0x93ff	12			Object_NPC28		data
 I22286	Rpg_Ep07	script.ifb	7:Map007_06	79	0x940d	11			OBJ_MOVE_UP		data
 I22287	Rpg_Ep07	script.ifb	7:Map007_06	80	0x941a	15			OBJ_ANIME_FORCE		data
 I22288	Rpg_Ep07	script.ifb	7:Map007_06	81	0x942b	7			OBJ_VEC		data
-I22289	Rpg_Ep07	script.ifb	7:Map007_06	82	0x9434	30		dialogue	うわ！　誰か来た！<BR>警備員!?	Whoa! Somebody's coming! A guard?!	text
-I22290	Rpg_Ep07	script.ifb	7:Map007_06	83	0x9454	74		dialogue	勝手に　忍び込んだのが<BR>バレたら　まずいんじゃないの？<BR>どうするのよ!?	Won't we be in trouble if they find out we snuck in here? What are you gonna do?!	text
+I22289	Rpg_Ep07	script.ifb	7:Map007_06	82	0x9434	30		dialogue	うわ！　誰か来た！<BR>警備員!?	Whoa! Somebody's coming! A guard!?	text
+I22290	Rpg_Ep07	script.ifb	7:Map007_06	83	0x9454	74		dialogue	勝手に　忍び込んだのが<BR>バレたら　まずいんじゃないの？<BR>どうするのよ!?	Won't we be in trouble if they find out we snuck in here? What are you gonna do!?	text
 I22291	Rpg_Ep07	script.ifb	7:Map007_06	84	0x94a0	18			taiga_sinken_kaiwa		data
 I22292	Rpg_Ep07	script.ifb	7:Map007_06	85	0x94b4	58		dialogue	でも　警備員なら　パスワードを<BR>知ってるかもしれないよ？	But a guard might know the password, you know?	text
 I22293	Rpg_Ep07	script.ifb	7:Map007_06	86	0x94f0	22		dialogue	警備員と　戦いますか？	Fight the guard?	text
@@ -22316,7 +22316,7 @@ I22314	Rpg_Ep07	script.ifb	7:Map007_06	107	0x9738	16		dialogue	ベリアル・�
 I22315	Rpg_Ep07	script.ifb	7:Map007_06	108	0x974a	14		dialogue	ベリアルドール	Belialdoll	text
 I22316	Rpg_Ep07	script.ifb	7:Map007_06	109	0x975a	9			m_aniMdl0		data
 I22317	Rpg_Ep07	script.ifb	7:Map007_06	110	0x9765	8			OBJ_LOOK		data
-I22318	Rpg_Ep07	script.ifb	7:Map007_06	111	0x976f	30		dialogue	やべ！　誰か来た！<BR>警備員!?	Crap! Somebody's coming! A guard?!	text
+I22318	Rpg_Ep07	script.ifb	7:Map007_06	111	0x976f	30		dialogue	やべ！　誰か来た！<BR>警備員!?	Crap! Somebody's coming! A guard!?	text
 I22319	Rpg_Ep07	script.ifb	7:Map007_06	112	0x978f	13			EVENT07_SD3_1		data
 I22320	Rpg_Ep07	script.ifb	7:Map007_06	113	0x979e	42		dialogue	かなり強かったけど<BR>なんとか　勝てたな！	That was one tough guard, but we managed to win!	text
 I22321	Rpg_Ep07	script.ifb	7:Map007_06	114	0x97ca	56		dialogue	「ベリアル・ドール」と　書かれた<BR>メモを　手に入れた！	You got a note that reads "Belial Doll"!	text
@@ -22504,7 +22504,7 @@ I22502	Rpg_Ep08	script.ifb	3:Map000_04	106	0x161d	13			data/ev05.ahx		data
 I22503	Rpg_Ep08	script.ifb	3:Map000_04	107	0x162c	6			playSE		data
 I22504	Rpg_Ep08	script.ifb	3:Map000_04	108	0x1634	15			OBJ_PUT_EMOTION		data
 I22505	Rpg_Ep08	script.ifb	3:Map000_04	109	0x1645	9			CHAR_TALK		data
-I22506	Rpg_Ep08	script.ifb	3:Map000_04	110	0x1650	76		dialogue	ああ～　ジャマしたくもあり<BR>したくもなし！<BR>いったい　どうすればぁぁぁ！	Argh! Part of me wants to get in the way, and part of me doesn't! What am I supposed to dooo?!	text
+I22506	Rpg_Ep08	script.ifb	3:Map000_04	110	0x1650	76		dialogue	ああ～　ジャマしたくもあり<BR>したくもなし！<BR>いったい　どうすればぁぁぁ！	Argh! Part of me wants to get in the way, and part of me doesn't! What am I supposed to dooo!?	text
 I22507	Rpg_Ep08	script.ifb	3:Map000_04	111	0x169e	9			waitFrame		data
 I22508	Rpg_Ep08	script.ifb	3:Map000_04	112	0x16a9	9			WAIT_TIME		data
 I22509	Rpg_Ep08	script.ifb	3:Map000_04	113	0x16b4	8			OBJ_HIDE		data
@@ -22531,17 +22531,17 @@ I22529	Rpg_Ep08	script.ifb	3:Map000_04	133	0x1971	49		dialogue	<SE0>…で　オ
 I22530	Rpg_Ep08	script.ifb	3:Map000_04	134	0x19a4	22			syujinkou_sinken_kaiwa		data
 I22531	Rpg_Ep08	script.ifb	3:Map000_04	135	0x19bc	19			data/vo_kiz_094.ahx		data
 I22532	Rpg_Ep08	script.ifb	3:Map000_04	136	0x19d1	37		dialogue	<SE0>んとねぇ…<BR>ごにょごにょごにょ	Well, you see... Psst, psst, psst...	text
-I22533	Rpg_Ep08	script.ifb	3:Map000_04	137	0x19f8	65		dialogue	<SE0>…なにぃ！<BR>シャ…　シャナの……？<BR>マジで………………？	...Whaaat?! Sh-Shana's...? Seriously...?	text
+I22533	Rpg_Ep08	script.ifb	3:Map000_04	137	0x19f8	65		dialogue	<SE0>…なにぃ！<BR>シャ…　シャナの……？<BR>マジで………………？	...Whaaat!? Sh-Shana's...? Seriously...?	text
 I22534	Rpg_Ep08	script.ifb	3:Map000_04	138	0x1a3b	23			syujinkou_odoroki_kaiwa		data
 I22535	Rpg_Ep08	script.ifb	3:Map000_04	139	0x1a54	19			data/vo_sya_103.ahx		data
-I22536	Rpg_Ep08	script.ifb	3:Map000_04	140	0x1a69	35		dialogue	<SE0>…………<BR>なに　見てるのよ！	... What are you looking at?!	text
+I22536	Rpg_Ep08	script.ifb	3:Map000_04	140	0x1a69	35		dialogue	<SE0>…………<BR>なに　見てるのよ！	... What are you looking at!?	text
 I22537	Rpg_Ep08	script.ifb	3:Map000_04	141	0x1a8e	43		dialogue	<SE0>そんなの　ぜってぇ<BR>ジャマしてやる！	No way! I am SO getting in the way of that!	text
 I22538	Rpg_Ep08	script.ifb	3:Map000_04	142	0x1abb	19			data/vo_kiz_095.ahx		data
 I22539	Rpg_Ep08	script.ifb	3:Map000_04	143	0x1ad0	81		dialogue	<SE0>だから　違うって！<BR>ジャマしちゃ　ダメなの！<BR>うまくいくようにしなきゃ！	I told you, that's wrong! You can't get in the way! You have to make sure it goes well!	text
-I22540	Rpg_Ep08	script.ifb	3:Map000_04	144	0x1b23	79		dialogue	<SE0>うまくいくって<BR>そんな　うらやましぃ…<BR>いや！　そんなハレンチなこと！	Goes well?! I'm so jeal-- No! I mean, something that shameless?!	text
-I22541	Rpg_Ep08	script.ifb	3:Map000_04	145	0x1b74	95		dialogue	<SE0>オレ　今回は　絶夢の味方！<BR>…アレ!?　違うか!?　ジャマしたら<BR>オレも　見られないのか!?	This time, I'm on Zetsumu's side! ...Huh?! Wait! If I get in the way, I don't get to see it either?!	text
+I22540	Rpg_Ep08	script.ifb	3:Map000_04	144	0x1b23	79		dialogue	<SE0>うまくいくって<BR>そんな　うらやましぃ…<BR>いや！　そんなハレンチなこと！	Goes well!? I'm so jeal-- No! I mean, something that shameless!?	text
+I22541	Rpg_Ep08	script.ifb	3:Map000_04	145	0x1b74	95		dialogue	<SE0>オレ　今回は　絶夢の味方！<BR>…アレ!?　違うか!?　ジャマしたら<BR>オレも　見られないのか!?	This time, I'm on Zetsumu's side! ...Huh!? Wait! If I get in the way, I don't get to see it either!?	text
 I22542	Rpg_Ep08	script.ifb	3:Map000_04	146	0x1bd5	23			syujinkou_tukkomi_kaiwa		data
-I22543	Rpg_Ep08	script.ifb	3:Map000_04	147	0x1bee	97		dialogue	<SE0>あ～　うまくいくのも　くやしいし！<BR>見られないのも　くやしいし！<BR>いったい　どうすれば！	Argh! I'll hate it if it goes well! I'll hate it if I can't see it! What am I supposed to do?!	text
+I22543	Rpg_Ep08	script.ifb	3:Map000_04	147	0x1bee	97		dialogue	<SE0>あ～　うまくいくのも　くやしいし！<BR>見られないのも　くやしいし！<BR>いったい　どうすれば！	Argh! I'll hate it if it goes well! I'll hate it if I can't see it! What am I supposed to do!?	text
 I22544	Rpg_Ep08	script.ifb	3:Map000_04	148	0x1c51	19			data/vo_kin_045.ahx		data
 I22545	Rpg_Ep08	script.ifb	3:Map000_04	149	0x1c66	107		dialogue	<SE0>？？？　いったい　どうしたんです？<BR>シャナさんの世界では　なにか<BR>特別なことでも　起こるんですか？	??? What's the matter? Does something special happen in Shana-san's world?	text
 I22546	Rpg_Ep08	script.ifb	3:Map000_04	150	0x1cd3	19			data/vo_kiz_096.ahx		data
@@ -22568,7 +22568,7 @@ I22566	Rpg_Ep08	script.ifb	3:Map000_04	170	0x1f76	79		dialogue	<SE0>ねえ　シ
 I22567	Rpg_Ep08	script.ifb	3:Map000_04	171	0x1fc7	19			data/vo_kin_046.ahx		data
 I22568	Rpg_Ep08	script.ifb	3:Map000_04	172	0x1fdc	55		dialogue	<SE0>では　ボクらの役目も<BR>おしまいということですか？	Then does that mean our job is over as well?	text
 I22569	Rpg_Ep08	script.ifb	3:Map000_04	173	0x2015	19			data/vo_dok_020.ahx		data
-I22570	Rpg_Ep08	script.ifb	3:Map000_04	174	0x202a	39		dialogue	<SE0>じゃあ　自分の世界に<BR>帰れるの!?	So we get to go home to our own worlds?!	text
+I22570	Rpg_Ep08	script.ifb	3:Map000_04	174	0x202a	39		dialogue	<SE0>じゃあ　自分の世界に<BR>帰れるの!?	So we get to go home to our own worlds!?	text
 I22571	Rpg_Ep08	script.ifb	3:Map000_04	175	0x2053	18			dokuro_warai_kaiwa		data
 I22572	Rpg_Ep08	script.ifb	3:Map000_04	176	0x2067	19			data/vo_sya_121.ahx		data
 I22573	Rpg_Ep08	script.ifb	3:Map000_04	177	0x207c	85		dialogue	<SE0>…………絶夢との戦いは<BR>そんなに　簡単な話じゃない<BR>本当の戦いは　これからよ	...The fight with Zetsumu isn't that simple. The real battle starts now.	text
@@ -23171,7 +23171,7 @@ I23169	Rpg_Ep08	script.ifb	14:Map008_10	81	0x83d1	17			m_GD_ReserveEvent		data
 I23170	Rpg_Ep08	script.ifb	14:Map008_10	82	0x83e4	12			mapPosBackup		data
 I23171	Rpg_Ep08	script.ifb	14:Map008_10	83	0x83f2	7			TAIRETU		data
 I23172	Rpg_Ep08	script.ifb	14:Map008_10	84	0x83fb	20			EVENT_MARIANNE_PUT_B		data
-I23173	Rpg_Ep08	script.ifb	14:Map008_10	85	0x8411	34		dialogue	待ちぶせなんて<BR>卑怯じゃないの！	An ambush?! That's playing dirty!	text
+I23173	Rpg_Ep08	script.ifb	14:Map008_10	85	0x8411	34		dialogue	待ちぶせなんて<BR>卑怯じゃないの！	An ambush!? That's playing dirty!	text
 I23174	Rpg_Ep08	script.ifb	14:Map008_10	86	0x8435	13			ZAKO_2_BATTLE		data
 I23175	Rpg_Ep08	script.ifb	14:Map008_10	87	0x8444	20			EVENT_MARIANNE_PUT_C		data
 I23176	Rpg_Ep08	script.ifb	14:Map008_10	88	0x845a	26		dialogue	このために　逃げてたのね…	So this is why she was running...	text
@@ -23239,7 +23239,7 @@ I23237	Rpg_Ep08	script.ifb	14:Map008_10	149	0x8a50	22			syujinkou_komari_kaiwa		
 I23238	Rpg_Ep08	script.ifb	14:Map008_10	150	0x8a68	19			data/vo_sya_107.ahx		data
 I23239	Rpg_Ep08	script.ifb	14:Map008_10	151	0x8a7d	63		dialogue	<SE0>うるさい　うるさい　うるさい！<BR>ほら　さっさと行くわよ！	Shut up! Shut up! Shut up! Come on, let's get going!	text
 I23240	Rpg_Ep08	script.ifb	14:Map008_10	152	0x8abe	21			syana_tereikari_kaiwa		data
-I23241	Rpg_Ep08	script.ifb	14:Map008_10	153	0x8ad5	85		dialogue	<SE0>よ～し！　こうなったら<BR>絶対に続きを　見てやるぜ！<BR>絶夢のヤツら　どこだぁ！	All right! Now I'm definitely gonna see the rest of this! Where are you, Zetsumu's goons?!	text
+I23241	Rpg_Ep08	script.ifb	14:Map008_10	153	0x8ad5	85		dialogue	<SE0>よ～し！　こうなったら<BR>絶対に続きを　見てやるぜ！<BR>絶夢のヤツら　どこだぁ！	All right! Now I'm definitely gonna see the rest of this! Where are you, Zetsumu's goons!?	text
 I23242	Rpg_Ep08	script.ifb	15:Map008_11	0	0xa409	16			Common_Map008_11		data
 I23243	Rpg_Ep08	script.ifb	15:Map008_11	1	0xa41b	3			RPG		data
 I23244	Rpg_Ep08	script.ifb	15:Map008_11	2	0xa420	3			ELE		data

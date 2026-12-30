@@ -1,0 +1,142 @@
+# picture	frames	rect	erase	style	text	box
+Main_Zukan_book2/nekosisu.iba	0	53,0,25,32	#ffffff
+Main_Zukan_book2/nekosisu.iba	0	61,32,17,43	#ffffff
+Main_Zukan_book2/nekosisu.iba	0	44,0,9,32	ink:#fcb40c+#e49c0c+#fccc84+#e4840c+#fce49c:1:55
+Main_Zukan_book2/nekosisu.iba	0	52,32,9,44	ink:#fcb40c+#e49c0c+#e4840c+#0c0c0c+#3c0c0c+#fce49c:1:40
+Main_Zukan_book2/nekosisu.iba	0	36,31,25,10	ink:#b4b4b4+#9c9c9c+#cccccc+#848484+#e4e4e4:1:22
+Main_Zukan_book2/nekosisu.iba	0	56,101,22,10	#ffffff
+Main_Zukan_book2/nekosisu.iba	0	46,3,32,50	keep	cover 18 #f79c00 #300000:1	Cat\nSis
+Main_Zukan_book2/nekosisu.iba	0	2,87,76,14	keep	covertiny 5 #212121 #ffffff:1	TSUKASA FUSHIMI\nHIRO KANZAKI
+Main_Zukan_book2/nekosisu.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/no-buraddo.iba	0	56,2,18,53	ink:#fcfcfc+#b49c9c+#0c0c0c+#cccccc+#846c6c:1:40
+Main_Zukan_book2/no-buraddo.iba	0	45,21,19,11	ink:#9c0c24+#b40c24+#cc0c24+#84243c+#9c243c:1:35
+Main_Zukan_book2/no-buraddo.iba	0	57,31,6,23	ink:#9c0c24+#b43c54+#cc8484+#b45454:1:35
+Main_Zukan_book2/no-buraddo.iba	0	55,56,18,7	ink:#0c0c0c+#242424:1:40
+Main_Zukan_book2/no-buraddo.iba	0	2,101,20,10	rows
+Main_Zukan_book2/no-buraddo.iba	0	63,2,15,62	keep	coverdown 14 #ffffff #101010:1	No Blood
+Main_Zukan_book2/no-buraddo.iba	0	52,3,11,82	keep	coverdown 10 #ff3848 #101010:1	Attack of the Twintails!
+Main_Zukan_book2/no-buraddo.iba	0	2,87,76,14	keep	covertiny 5 #ffffff #101010:1	FUMIAKI FUSE\nTAKANOBU AIDA
+Main_Zukan_book2/no-buraddo.iba	0	2,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/odawara.iba	0	61,0,17,58	#ffffff
+Main_Zukan_book2/odawara.iba	0	52,0,9,56	ink:#e4cccc+#e4ccb4+#e49c6c+#fce4b4+#fce4cc+#fccc24+#e4b49c+#e4e4e4:1:28
+Main_Zukan_book2/odawara.iba	0	64,58,14,14	#ffffff
+Main_Zukan_book2/odawara.iba	0	0,0,13,42	#ffffff
+Main_Zukan_book2/odawara.iba	0	6,105,17,6	rows
+Main_Zukan_book2/odawara.iba	0	53,2,25,68	keep	coverdown 12 #e86410 #ffffff:1	Raising Hiyori\nKoharubara
+Main_Zukan_book2/odawara.iba	0	2,87,76,14	keep	covertiny 5 #602860 #ffffff:1	YUSAKU IGARASHI\nAOI NISHIMATA
+Main_Zukan_book2/odawara.iba	0	2,103,54,8	keep	covertiny 5 #602860 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/pararaba.iba	0	7,2,18,68	ink:#fcfcfc+#e4fcfc+#e4e4e4+#cce4e4+#b4cce4+#9cb4cc:1:22
+Main_Zukan_book2/pararaba.iba	0	69,3,7,50	ink:#fcfcfc+#cccce4+#9c9cb4+#849cb4+#b4cce4:1:32
+Main_Zukan_book2/pararaba.iba	0	3,102,22,9	ink:#e40c0c+#e49c6c+#3c3c3c+#6c6c6c+#9c9c9c:1:40
+Main_Zukan_book2/pararaba.iba	0	3,3,24,72	keep	coverdown 13 #ffffff #1c5484:1	Para-Lova\n-Parallel lovers-
+Main_Zukan_book2/pararaba.iba	0	20,88,58,14	keep	covertiny 5 #ffffff #1c3c5c:1	TOKA SHIZUKI\nHAGU KOSHIJIMA
+Main_Zukan_book2/pararaba.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #1c3c5c:1	DENGEKI BUNKO
+Main_Zukan_book2/pikusi-wa-kusu.iba	0	2,6,23,13	ink:#b49c84+#848484+#b4543c+#9c846c+#b46c54+#846c6c+#b48484+#e4b49c:1:32
+Main_Zukan_book2/pikusi-wa-kusu.iba	0	15,51,60,27	ink:#e40c0c+#e43c24+#e48454+#e49c6c+#e49c84+#fccc9c:1:40
+Main_Zukan_book2/pikusi-wa-kusu.iba	0	2,103,17,8	ink:#e45424+#e49c24+#e4b43c+#b48454:1:40
+Main_Zukan_book2/pikusi-wa-kusu.iba	0	14,50,62,28	keep	cover 17 #f04818 #ffffff:1	Pixie\nWorks
+Main_Zukan_book2/pikusi-wa-kusu.iba	0	1,5,62,14	keep	covertiny 5 #ffffff #183c6c:1	DAISUKE MINAI\nVERNIER 600
+Main_Zukan_book2/pikusi-wa-kusu.iba	0	2,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/pureibu.iba	0	2,41,75,32	ink:#e43c84+#e45484+#e46c84+#f0703c+#fc9c3c+#fcb43c+#545454+#6c6c6c+#848484+#b4b4b4+#e4849c+#e49c9c:1:30
+Main_Zukan_book2/pureibu.iba	0	4,10,23,17	ink:#545454+#6c6c6c+#848484+#9c9c9c+#b4b4b4+#cccccc:1:30
+Main_Zukan_book2/pureibu.iba	0	57,103,18,8	#fcd80c
+Main_Zukan_book2/pureibu.iba	0	3,42,72,30	keep	cover 18 #e8307c #ffffff:1	Plaaave!
+Main_Zukan_book2/pureibu.iba	0	2,87,76,14	keep	covertiny 5 #ffffff #383838:1	HYOSUKE TAKATO\nPURINPURIN
+Main_Zukan_book2/pureibu.iba	0	23,103,54,8	keep	covertiny 5 #383838 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/pusyukenonamida.iba	0	66,4,11,62	#ffffff
+Main_Zukan_book2/pusyukenonamida.iba	0	63,6,4,18	ink:#6cb4e4+#9ccce4+#b4cce4+#cce4e4:1:40
+Main_Zukan_book2/pusyukenonamida.iba	0	63,40,4,27	ink:#6cb4e4+#9ccce4+#b4cce4+#cce4e4:1:40
+Main_Zukan_book2/pusyukenonamida.iba	0	3,50,11,19	#ffffff
+Main_Zukan_book2/pusyukenonamida.iba	0	28,101,19,9	#ffffff
+Main_Zukan_book2/pusyukenonamida.iba	0	62,3,16,72	keep	coverdown 13 #3c88c8 #ffffff:1	Tears of Psyche
+Main_Zukan_book2/pusyukenonamida.iba	0	2,84,76,14	keep	covertiny 5 #6c5c9c #ffffff:1	JIN SHIBAMURA\nNARI
+Main_Zukan_book2/pusyukenonamida.iba	0	12,103,54,8	keep	covertiny 5 #383838 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/rabutyu-.iba	0	0,0,22,15	#ffffff
+Main_Zukan_book2/rabutyu-.iba	0	22,0,16,15	ink:#9c9cb4+#e49c3c+#e48424+#84b454+#cc6c84+#9c6c9c+#0c9ccc+#fccc24+#b4849c+#ccb4cc:1:35
+Main_Zukan_book2/rabutyu-.iba	0	2,14,22,7	ink:#9c9cb4+#b4b4b4+#848484+#cccce4+#e49c3c+#9c6c9c:1:30
+Main_Zukan_book2/rabutyu-.iba	0	54,19,23,13	ink:#9c9cb4+#8484b4+#b4b4cc+#b4b4b4+#ccb4cc+#9c9ccc+#6c6c9c:1:30
+Main_Zukan_book2/rabutyu-.iba	0	60,103,16,8	ink:#3c3c3c+#6c6c6c+#9c9c9c+#e43c3c+#e48454:1:40
+Main_Zukan_book2/rabutyu-.iba	0	1,1,52,16	keep	cover 14 #e84880 #ffffff:1	Love Chu!
+Main_Zukan_book2/rabutyu-.iba	0	1,17,50,14	keep	covertiny 5 #6c4c9c #ffffff:1	-I'M A LADY\nTEACHER!?-
+Main_Zukan_book2/rabutyu-.iba	0	24,88,54,14	keep	covertiny 5 #6c4c9c #ffffff:1	MEGURU KAZAMI\nERI NATSUME
+Main_Zukan_book2/rabutyu-.iba	0	23,103,54,8	keep	covertiny 5 #383838 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/radikarupurinnsesu.iba	0	3,39,45,34	ink:#cc84b4+#e49cb4+#e4b4cc+#cc9cb4+#0c9ccc+#fc9c54+#fccc24+#9ccc84+#cc6c9c+#e43c84+#fc846c+#e4e484+#84cccc+#54b4b4+#b4cccc+#249cb4:1:36
+Main_Zukan_book2/radikarupurinnsesu.iba	0	3,17,28,10	ink:#e4849c+#e49c9c+#e49cb4+#e46c84:1:36
+Main_Zukan_book2/radikarupurinnsesu.iba	0	2,103,18,8	ink:#3c3c3c+#6c6c6c+#9c9c9c+#e43c6c+#e48454:1:40
+Main_Zukan_book2/radikarupurinnsesu.iba	0	25,55,3,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	26,54,1,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	25,56,3,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	26,55,1,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	24,57,5,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	25,56,3,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	20,58,13,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	21,57,11,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	22,59,9,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	23,58,7,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	23,60,7,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	24,59,5,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	22,61,9,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	23,60,7,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	22,62,4,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	23,61,2,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	27,62,4,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	28,61,2,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	21,63,4,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	22,62,2,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	28,63,4,1	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	29,62,2,3	#ffffff
+Main_Zukan_book2/radikarupurinnsesu.iba	0	26,55,1,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	26,56,1,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	25,57,3,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	21,58,11,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	23,59,7,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	24,60,5,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	23,61,7,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	23,62,2,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	28,62,2,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	22,63,2,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	29,63,2,1	#f09000
+Main_Zukan_book2/radikarupurinnsesu.iba	0	1,42,50,14	keep	cover 14 #e8408c #ffffff:1	Radical
+Main_Zukan_book2/radikarupurinnsesu.iba	0	1,65,54,14	keep	cover 14 #e8408c #ffffff:1	Princess!
+Main_Zukan_book2/radikarupurinnsesu.iba	0	2,15,60,14	keep	covertiny 5 #c02858 #ffffff:1	TSUKASA SUO\nAKAHITO
+Main_Zukan_book2/radikarupurinnsesu.iba	0	2,103,54,8	keep	covertiny 5 #383838 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/rannsakasuteki.iba	0	2,51,75,13	ink:#fcccb4+#e4b49c+#fce4cc+#fcfcfc+#fccccc+#e4b484+#fce4e4+#e49c84+#e49c6c+#e4846c+#e4240c:1:20
+Main_Zukan_book2/rannsakasuteki.iba	0	57,33,20,11	flat
+Main_Zukan_book2/rannsakasuteki.iba	0	30,103,18,7	ink:#3c3c3c+#6c6c6c+#9c9c9c+#e43c3c+#e48454:1:40
+Main_Zukan_book2/rannsakasuteki.iba	0	1,46,77,26	keep	cover 13 #e8603c #ffffff:1	The Lovely\nAisaka Syndrome
+Main_Zukan_book2/rannsakasuteki.iba	0	19,86,59,14	keep	covertiny 5 #383838 #ffffff:1	HAZUKI MINASE\nSAKANA TOJO
+Main_Zukan_book2/rannsakasuteki.iba	0	12,103,54,8	keep	covertiny 5 #383838 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/rapunntueru.iba	0	55,3,21,71	rows
+Main_Zukan_book2/rapunntueru.iba	0	2,4,6,40	ink:#b49ccc+#9c84b4+#cc9ccc+#b484b4:1:26
+Main_Zukan_book2/rapunntueru.iba	0	59,103,18,7	ink:#e43c24+#e46c54+#6c546c+#846c84+#9c849c:1:36
+Main_Zukan_book2/rapunntueru.iba	0	59,2,17,74	keep	coverdown 13 #7c5494 #ffffff:1	Rapunzel's Wings
+Main_Zukan_book2/rapunntueru.iba	0	2,87,76,14	keep	covertiny 5 #7c5494 #ffffff:1	SHINJIRO DOBASHI\nRYO UEDA
+Main_Zukan_book2/rapunntueru.iba	0	23,103,54,8	keep	covertiny 5 #383838 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/renngokuhimme.iba	0	8,53,13,18	ink:#0c0c0c+#242424+#3c3c3c+#545454+#6c6c6c+#848484:1:30
+Main_Zukan_book2/renngokuhimme.iba	0	59,53,12,18	ink:#0c0c0c+#242424+#3c3c3c+#545454+#6c6c6c+#848484:1:30
+Main_Zukan_book2/renngokuhimme.iba	0	20,53,39,18	ink:#fcfcfc+#e4e4fc+#cccce4+#6c3c84+#84549c+#9c84b4:1:28
+Main_Zukan_book2/renngokuhimme.iba	0	28,6,22,11	ink:#0c0c0c+#242424+#3c2454+#543c6c+#6c548c:1:36
+Main_Zukan_book2/renngokuhimme.iba	0	28,101,19,9	ink:#e41824+#fc3c24+#cc243c+#848484+#6c6c6c+#9c9c9c+#545454:1:44
+Main_Zukan_book2/renngokuhimme.iba	0	5,50,68,32	keep	cover 14 #3c1c54 #ffffff:1	The Purgatory\nPrincess
+Main_Zukan_book2/renngokuhimme.iba	0	10,6,58,14	keep	covertiny 5 #ffffff #240c3c:1	YU FUJIWARA\nKAYA8
+Main_Zukan_book2/renngokuhimme.iba	0	12,103,54,8	keep	covertiny 5 #ffffff #240c3c:1	DENGEKI BUNKO
+Main_Zukan_book2/renntarufuruu-nn.iba	0	3,48,47,25	ink:#f0f0d8+#c8cce4+#5494b4+#84b4cc+#a8cc3c+#e4e4cc:1:34
+Main_Zukan_book2/renntarufuruu-nn.iba	0	2,103,17,8	ink:#cc8484+#9c6c6c+#3c243c+#543c54+#6c546c:1:34
+Main_Zukan_book2/renntarufuruu-nn.iba	0	2,45,60,28	keep	cover 13 #f4f4dc #1c5c84:1	Rental Full\nMoon
+Main_Zukan_book2/renntarufuruu-nn.iba	0	1,74,72,14	keep	covertiny 5 #b4d83c #180c24:1	LESSON 1: LOVE IS\nMEANT TO BE READ
+Main_Zukan_book2/renntarufuruu-nn.iba	0	2,89,76,13	keep	covertiny 5 #ffffff #180c24:1	KAZUAKI SENA\nSHUNGO SUMAKI
+Main_Zukan_book2/renntarufuruu-nn.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #180c24:1	DENGEKI BUNKO
+Main_Zukan_book3/rinngu-rinnku.iba	0	43,6,9,29	ink:#e46cac+#e49ccc+#cc54a0+#f0b4d8:1:44
+Main_Zukan_book3/rinngu-rinnku.iba	0	49,2,29,76	ink:#24a43c+#0c8424+#9ccc24+#b4d814+#fce40c+#fcb40c+#e484b4+#fcb4d8+#cc3c84+#9c2460+#b4246c+#843c6c+#e4b4cc+#cc84b4:1:40
+Main_Zukan_book3/rinngu-rinnku.iba	0	2,103,17,8	ink:#e46c84+#e49c6c+#3c243c+#6c546c+#9c849c:1:40
+Main_Zukan_book3/rinngu-rinnku.iba	0	45,2,32,76	keep	coverdown 17 #209c38 #ffffff:1	Ring &\nLink!
+Main_Zukan_book3/rinngu-rinnku.iba	0	2,89,76,13	keep	covertiny 5 #c83c80 #ffffff:1	AKITO MIZUSAWA\nSATOSHI KIBA
+Main_Zukan_book3/rinngu-rinnku.iba	0	2,103,54,8	keep	covertiny 5 #383838 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book3/risounokanojo.iba	0	0,0,35,30	#ffffff
+Main_Zukan_book3/risounokanojo.iba	0	0,30,35,27	ink:#e40c0c+#f0240c+#f0543c+#f0846c+#fcb49c+#fccccc+#fce4e4:1:40
+Main_Zukan_book3/risounokanojo.iba	0	0,56,25,9	ink:#fcb49c+#fccccc+#f0846c+#fce4cc:1:34
+Main_Zukan_book3/risounokanojo.iba	0	3,101,17,9	#ffffff
+Main_Zukan_book3/risounokanojo.iba	0	1,2,50,46	keep	coverslim 12 #e01810 #ffffff:1	How to Make\nYour Ideal\nGirlfriend
+Main_Zukan_book3/risounokanojo.iba	0	1,48,68,14	keep	covertiny 5 #ffffff #e01810:1	DRAFT ONE TURNED\nOUT TO BE A DUD
+Main_Zukan_book3/risounokanojo.iba	0	2,87,76,14	keep	covertiny 5 #3c244c #ffffff:1	TORU TAKAMURA\nSUBARU AKINO
+Main_Zukan_book3/risounokanojo.iba	0	2,103,54,8	keep	covertiny 5 #383838 #ffffff:1	DENGEKI BUNKO

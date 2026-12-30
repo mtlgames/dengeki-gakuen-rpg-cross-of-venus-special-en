@@ -1,0 +1,191 @@
+# picture	frames	rect	erase	style	text	box
+Main_Zukan_book2/parasitemoon.iba	0	0,47,78,13	ink:#e99382+#e9c1b2+#d3746c:1:20
+Main_Zukan_book2/parasitemoon.iba	0	3,65,72,10	ink:#e68474+#a39696+#e2b7ad+#c37f79+#bbb1b1+#d3a095:1:25
+Main_Zukan_book2/parasitemoon.iba	0	55,86,22,10	ink:#e7e7e7+#ef8473+#c6cece+#e78c7b+#deada5+#6b5a6b+#312939:1:24
+Main_Zukan_book2/parasitemoon.iba	0	64,88,13,7	ink:#9c2129+#ad4a42+#390818+#6b5a6b+#312939+#dec6bd:1:30
+Main_Zukan_book2/parasitemoon.iba	0	4,59,72,6	#000010
+Main_Zukan_book2/parasitemoon.iba	0	1,44,76,15	keep	cover 13 #ef8c6b #004273:1	Parasite Moon	1,44,76,15
+Main_Zukan_book2/parasitemoon.iba	0	1,66,76,12	keep	coverslim 10 #ffffff #081031:1	The Weathercock's Nest	1,66,76,12
+Main_Zukan_book2/parasitemoon.iba	0	4,58,72,8	keep	covertiny 5 #ffffff -	MASAKAGE HAGIYA	4,58,72,8
+Main_Zukan_book2/parasitemoon.iba	0	23,86,54,8	keep	covertiny 5 #ffffff #361323:1	DENGEKI BUNKO	23,86,54,8
+Main_Zukan_book2/pianosonata.iba	0	0,50,77,15	ink:#dfb3b6+#ebd3de+#e8bfc9:2:20
+Main_Zukan_book2/pianosonata.iba	0	60,45,16,7	ink:#bac7de+#dec6de+#84c6e7+#c8bfd6+#9cd6ef+#ced6e7:1:12
+Main_Zukan_book2/pianosonata.iba	0	3,101,18,10	cols
+Main_Zukan_book2/pianosonata.iba	0	0,56,24,14	ink:#7badce+#84c6e7+#9cd6ef:1:22
+Main_Zukan_book2/pianosonata.iba	0	1,49,76,30	keep	cover 14 #fff7ef #292942:1	Goodbye\nPiano Sonata	1,49,76,30
+Main_Zukan_book2/pianosonata.iba	0	24,82,52,8	keep	covertiny 5 #ffffff #292942:1	HIKARU SUGII	24,82,52,8
+Main_Zukan_book2/pianosonata.iba	0	38,91,38,8	keep	covertiny 5 #ffffff #292942:1	RYO UEDA	38,91,38,8
+Main_Zukan_book2/pianosonata.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #292942:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book2/rakkiityansu.iba	0	0,0,63,23	#ffffff
+Main_Zukan_book2/rakkiityansu.iba	0	0,23,36,9	#ffffff
+Main_Zukan_book2/rakkiityansu.iba	0	36,23,22,11	ink:#e48d80+#fce7d0+#e3bfc1:1:40
+Main_Zukan_book2/rakkiityansu.iba	0	0,32,17,11	#ffffff
+Main_Zukan_book2/rakkiityansu.iba	0	17,32,10,6	ink:#ec7f85+#f4cfcf+#f1a0a6:1:30
+Main_Zukan_book2/rakkiityansu.iba	0	3,104,18,7	ink:#6b6587+#603c70:1:30
+Main_Zukan_book2/rakkiityansu.iba	0	1,1,60,31	keep	cover 15 #ffad42 #6b2952:1	Lucky\nChance!	1,1,60,31
+Main_Zukan_book2/rakkiityansu.iba	0	1,31,30,14	keep	covertiny 5 #e74263 #ffffff:1	MAMIZU\nARISAWA	1,31,30,14
+Main_Zukan_book2/rakkiityansu.iba	0	1,46,42,8	keep	covertiny 5 #e74263 #ffffff:1	QP:FLAPPER	1,46,42,8
+Main_Zukan_book2/rakkiityansu.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #6b2952:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book2/rakuinno.iba	0	50,3,24,71	ink:#e5ac0a+#c27d1a+#d8a43c:1:35
+Main_Zukan_book2/rakuinno.iba	0	3,4,10,21	#b5d6ef
+Main_Zukan_book2/rakuinno.iba	0	58,104,18,7	ink:#544950+#e74242+#7d757c+#b9885a:1:35
+Main_Zukan_book2/rakuinno.iba	0	43,3,35,44	keep	cover 13 #d6a521 #210810:1	Crest\nof the\nBrand	43,3,35,44
+Main_Zukan_book2/rakuinno.iba	0	43,58,35,42	keep	covertiny 5 #ffefd6 #210810:1	A DRAGON\nHOWLS AT\nTHE\nTWILIGHT\nSTAR	43,58,35,42
+Main_Zukan_book2/rakuinno.iba	0	1,83,36,21	keep	covertiny 5 #ffffff #524231:1	TOMONORI\nSUGIHARA\n3	1,83,36,21
+Main_Zukan_book2/rakuinno.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #210810:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book2/redhibato.iba	0	2,2,35,37	#ffffff
+Main_Zukan_book2/redhibato.iba	0	2,39,21,27	#ffffff
+Main_Zukan_book2/redhibato.iba	0	23,34,18,15	ink:#000000+#422129+#ffef6b+#f7b56b+#ffe7d6:1:35
+Main_Zukan_book2/redhibato.iba	0	2,50,11,29	#ffffff
+Main_Zukan_book2/redhibato.iba	0	59,104,19,8	#ffffff
+Main_Zukan_book2/redhibato.iba	0	36,29,9,10	ink:#ece1e1+#ffd663+#e7b274+#fceb82:1:25
+Main_Zukan_book2/redhibato.iba	0	0,0,44,56	keep	cover 70 #000000 -	×	0,0,44,56
+Main_Zukan_book2/redhibato.iba	0	8,4,34,18	keep	cover 15 #ffef6b #94104a:1	Lady	8,4,34,18
+Main_Zukan_book2/redhibato.iba	0	2,40,36,18	keep	cover 15 #ffef6b #94104a:1	Batt!	2,40,36,18
+Main_Zukan_book2/redhibato.iba	0	1,66,34,14	keep	covertiny 5 #94104a #ffffff:1	TSUKASA\nKOUZUKI	1,66,34,14
+Main_Zukan_book2/redhibato.iba	0	1,82,24,8	keep	covertiny 5 #94104a #ffffff:1	MUNYU	1,82,24,8
+Main_Zukan_book2/redhibato.iba	0	23,103,54,8	keep	covertiny 5 #422129 #ffffff:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book2/rejinnkyasuto.iba	0	2,3,28,16	ink:#8c9b87+#1e6a49+#b4b6ac+#537d58:1:30
+Main_Zukan_book2/rejinnkyasuto.iba	0	17,43,60,32	ink:#76a67a+#fcfaf9+#089862+#abbca0+#0b6645+#538b61:1:40
+Main_Zukan_book2/rejinnkyasuto.iba	0	62,103,15,7	ink:#f1d1d1+#c6c2be+#e5b0b5:1:20
+Main_Zukan_book2/rejinnkyasuto.iba	0	15,45,62,31	keep	cover 14 #ffffff #218c4a:1	Resin Cast\nMilk	15,45,62,31
+Main_Zukan_book2/rejinnkyasuto.iba	0	1,4,54,14	keep	covertiny 5 #218c4a #ffffff:1	YU FUJIWARA\nKAYA KURAMOTO	1,4,54,14
+Main_Zukan_book2/rejinnkyasuto.iba	0	48,95,30,15	keep	covertiny 5 #ffffff #212129:1	DENGEKI\nBUNKO	48,95,30,15
+Main_Zukan_book3/resetworld.iba	0	2,31,76,14	ink:#a34c76+#9e512f+#8e3a5f:1:25
+Main_Zukan_book3/resetworld.iba	0	4,43,40,8	ink:#aa4c29+#73738c+#806267+#946b84+#6b7b63+#965b39:1:12
+Main_Zukan_book3/resetworld.iba	0	59,2,19,6	ink:#241e1d+#544646:1:25
+Main_Zukan_book3/resetworld.iba	0	5,103,20,8	ink:#d2d6da+#ad1021+#7b8c73+#943963+#848aa2+#a54229:1:16
+Main_Zukan_book3/resetworld.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #212131:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book3/resetworld.iba	0	1,28,76,16	keep	cover 14 #a54263 #fff7ef:1	Reset World	1,28,76,16
+Main_Zukan_book3/resetworld.iba	0	1,43,76,11	keep	covercond 9 #fff7ef #212131:1	A War of Our Own	1,43,76,11
+Main_Zukan_book3/resetworld.iba	0	43,1,35,22	keep	covertiny 5 #ffffff #212131:1	KAZUYUKI\nTAKAMI\nHIMEAKI	43,1,35,22
+Main_Zukan_book3/reverseend.iba	0	2,3,40,29	ink:#424d56+#0d7cb5+#569fc2:1:60
+Main_Zukan_book3/reverseend.iba	0	2,43,30,30	ink:#174a69+#52504e+#5499bb+#0a82be:1:50
+Main_Zukan_book3/reverseend.iba	0	2,34,20,9	ink:#d1a19e+#bd4a5a+#d0797d:1:25
+Main_Zukan_book3/reverseend.iba	0	60,104,18,7	ink:#ab7780+#5c5853:1:50
+Main_Zukan_book3/reverseend.iba	0	1,5,46,34	keep	cover 16 #008cc6 #ffffff:1	River's\nEnd	1,5,46,34
+Main_Zukan_book3/reverseend.iba	0	1,45,40,29	keep	covertiny 5 #214a6b #ffffff:1	TSUMUGU\nHASHIMOTO\nOTOHIKO\nTAKANO	1,45,40,29
+Main_Zukan_book3/reverseend.iba	0	23,103,54,8	keep	covertiny 5 #524a4a #ffffff:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book3/reversekiss.iba	0	3,2,20,77	#ffffff
+Main_Zukan_book3/reversekiss.iba	0	23,2,8,42	#ffffff
+Main_Zukan_book3/reversekiss.iba	0	2,104,21,8	#ffffff
+Main_Zukan_book3/reversekiss.iba	0	1,8,36,34	keep	cover 12 #e71063 #ffffff:1	Reverse\nKiss	1,8,36,34
+Main_Zukan_book3/reversekiss.iba	0	1,48,30,21	keep	covertiny 5 #6b5a63 #ffffff:1	SHINANO\nSANO\nFUZZY	1,48,30,21
+Main_Zukan_book3/reversekiss.iba	0	2,103,54,8	keep	covertiny 5 #6b5a63 #ffffff:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book3/rinkannomadousi.iba	0	1,2,19,71	ink:#a8a2b0+#78748b:1:50
+Main_Zukan_book3/rinkannomadousi.iba	0	62,46,13,25	ink:#8c848c+#a58cb5+#636384+#b5b5c6:1:35
+Main_Zukan_book3/rinkannomadousi.iba	0	2,92,11,19	#dedece
+Main_Zukan_book3/rinkannomadousi.iba	0	1,4,35,42	keep	cover 13 #fff7ef #423142:1	Mage\nof the\nRing	1,4,35,42
+Main_Zukan_book3/rinkannomadousi.iba	0	1,49,42,14	keep	covertiny 5 #fff7ef #423142:1	ARCAIN THE\nDARKTELLER	1,49,42,14
+Main_Zukan_book3/rinkannomadousi.iba	0	35,78,43,22	keep	covertiny 5 #423142 #fff7ef:1	SOICHIRO\nWATASE\nFOO MIDORI	35,78,43,22
+Main_Zukan_book3/rinkannomadousi.iba	0	2,103,54,8	keep	covertiny 5 #423142 #fff7ef:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book3/riritore.iba	0	3,4,30,53	ink:#417d64+#e6e6e9+#66a38d+#0a9d5a+#42b37f+#135a3b:1:25
+Main_Zukan_book3/riritore.iba	0	9,59,12,13	ink:#f4ecd6+#39b57b+#97c0a8+#6bbd94+#b9c5c4+#52bd8c:1:16
+Main_Zukan_book3/riritore.iba	0	58,4,16,27	ink:#5f5c5b+#7f8382+#3a3a3e:1:20
+Main_Zukan_book3/riritore.iba	0	27,101,21,9	#ffffff
+Main_Zukan_book3/riritore.iba	0	2,6,48,30	keep	cover 13 #426b6b #ffffff:1	Lillia\nand Treize	2,6,48,30
+Main_Zukan_book3/riritore.iba	0	2,39,47,29	keep	covertiny 5 #ffffff #426b6b:1	AND THE TWO\nWENT\nTRAVELING,\nPART 1	2,39,47,29
+Main_Zukan_book3/riritore.iba	0	40,72,39,29	keep	covertiny 5 #ffffff #426b6b:1	KEIICHI\nSIGSAWA\nKOUHAKU\nKUROBOSHI	40,72,39,29
+Main_Zukan_book3/riritore.iba	0	14,103,54,8	keep	covertiny 5 #426b6b #ffffff:1	DENGEKI BUNKO	14,103,54,8
+Main_Zukan_book3/romionosainan.iba	0	35,2,42,36	ink:#d42357+#dfd9e0+#f7cfbe+#d64972+#c60031+#dacbd3:1:20
+Main_Zukan_book3/romionosainan.iba	0	59,6,18,8	ink:#705f70+#473f4a:1:25
+Main_Zukan_book3/romionosainan.iba	0	3,104,20,8	ink:#887586+#f7ebe5+#c60031+#d6426b+#a6919e+#985a6f:1:20
+Main_Zukan_book3/romionosainan.iba	0	26,4,52,32	keep	covercond 14 #d62152 #fff7f7:1	Romeo's\nMisfortune	26,4,52,32
+Main_Zukan_book3/romionosainan.iba	0	32,79,46,22	keep	covertiny 5 #fff7f7 #211021:1	REI RAIRAKU\nTSUITACHI\nSAKUYA	32,79,46,22
+Main_Zukan_book3/romionosainan.iba	0	2,103,54,8	keep	covertiny 5 #fff7f7 #211021:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book3/ruka.iba	0	1,13,19,62	cols
+Main_Zukan_book3/ruka.iba	0	57,104,21,7	ink:#e73939+#595157+#ebafa5+#89828a+#77696f+#d28c84:1:25
+Main_Zukan_book3/ruka.iba	0	1,8,31,19	keep	cover 15 #ffffff #312129:1	Luca	1,8,31,19
+Main_Zukan_book3/ruka.iba	0	1,30,42,22	keep	covertiny 5 #312129 #ffffff:1	-PRISONERS\nOF\nPARADISE-	1,30,42,22
+Main_Zukan_book3/ruka.iba	0	1,56,34,29	keep	covertiny 5 #312129 #ffffff:1	HIROTAKA\nNANAE\nHIROSHI\nMISHIMA	1,56,34,29
+Main_Zukan_book3/ruka.iba	0	23,103,54,8	keep	covertiny 5 #312129 #ffffff:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book3/sakuradake.iba	0	0,0,17,69	#ffffff
+Main_Zukan_book3/sakuradake.iba	0	17,0,5,20	#ffffff
+Main_Zukan_book3/sakuradake.iba	0	0,69,9,6	#ffffff
+Main_Zukan_book3/sakuradake.iba	0	8,40,10,36	ink:#ef8974+#ef4e2d+#d3cdcb+#ef6950+#f5cbc1+#f1a69a:1:20
+Main_Zukan_book3/sakuradake.iba	0	68,1,10,43	#ffffff
+Main_Zukan_book3/sakuradake.iba	0	54,103,22,8	#ffffff
+Main_Zukan_book3/sakuradake.iba	0	1,2,44,56	keep	cover 13 #f75239 #ffffff:1	The\nSakurada\nFamily\nSecret	1,2,44,56
+Main_Zukan_book3/sakuradake.iba	0	1,61,43,22	keep	covertiny 5 #212110 #ffffff:1	~DAD IS A\nLOWLY\nHENCHMAN~	1,61,43,22
+Main_Zukan_book3/sakuradake.iba	0	40,80,38,22	keep	covertiny 5 #212110 #ffffff:1	KUJURO\nKASHIWABA\nRYOCHIMO	40,80,38,22
+Main_Zukan_book3/sakuradake.iba	0	23,103,54,8	keep	covertiny 5 #212110 #ffffff:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book3/sanjusangendo.iba	0	1,3,19,22	#ffffff
+Main_Zukan_book3/sanjusangendo.iba	0	1,22,77,52	ink:#4a4a94+#73738c+#94b5c6:1:35
+Main_Zukan_book3/sanjusangendo.iba	0	57,104,20,8	ink:#615963+#e64759:1:60
+Main_Zukan_book3/sanjusangendo.iba	0	56,25,22,10	ink:#d6ce73:1:30
+Main_Zukan_book3/sanjusangendo.iba	0	1,6,36,15	keep	cover 13 #ef4252 #ffffff:1	Private!	1,6,36,15
+Main_Zukan_book3/sanjusangendo.iba	0	1,40,77,32	keep	cover 14 #4a4a94 #ffffff:1	Sanjusangendo\nAcademy	1,40,77,32
+Main_Zukan_book3/sanjusangendo.iba	0	1,84,56,15	keep	covertiny 5 #212142 #ffffff:1	KEI SATO\nMANEKI KAMIYA	1,84,56,15
+Main_Zukan_book3/sanjusangendo.iba	0	23,103,54,8	keep	covertiny 5 #212142 #ffffff:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book3/sekaiheiwa.iba	0	3,3,8,8	#bd525a
+Main_Zukan_book3/sekaiheiwa.iba	0	12,3,8,8	#909052
+Main_Zukan_book3/sekaiheiwa.iba	0	21,3,8,8	#b54a52
+Main_Zukan_book3/sekaiheiwa.iba	0	30,3,8,8	#949c63
+Main_Zukan_book3/sekaiheiwa.iba	0	39,5,6,6	#de5a52
+Main_Zukan_book3/sekaiheiwa.iba	0	3,12,8,8	#8c9c52
+Main_Zukan_book3/sekaiheiwa.iba	0	12,12,8,8	#ce5252
+Main_Zukan_book3/sekaiheiwa.iba	0	21,12,8,8	#ce5252
+Main_Zukan_book3/sekaiheiwa.iba	0	30,12,8,8	#de635a
+Main_Zukan_book3/sekaiheiwa.iba	0	3,21,8,8	#bd2131
+Main_Zukan_book3/sekaiheiwa.iba	0	12,21,8,8	#bd2131
+Main_Zukan_book3/sekaiheiwa.iba	0	21,21,8,8	#9cb55a
+Main_Zukan_book3/sekaiheiwa.iba	0	2,103,21,9	#842139
+Main_Zukan_book3/sekaiheiwa.iba	0	44,62,33,12	ink:#8c6b52+#a5846b+#7b7b42+#ce9c42+#efce10+#d6846b+#bd9c8c+#ad734a+#e79c7b:1:22
+Main_Zukan_book3/sekaiheiwa.iba	0	1,2,57,42	keep	cover 13 #ffffff #732131:1	World Peace\nAfter\nFamily Time	1,2,57,42
+Main_Zukan_book3/sekaiheiwa.iba	0	1,87,70,15	keep	covertiny 5 #ffffff #313131:1	KAZUYA HASHIMOTO\nKOBAN SAMEDA	1,87,70,15
+Main_Zukan_book3/sekaiheiwa.iba	0	2,103,54,8	keep	covertiny 5 #ffffff #313131:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book3/senpaitoboku.iba	0	28,0,50,12	#ffffff
+Main_Zukan_book3/senpaitoboku.iba	0	38,12,40,15	#ffffff
+Main_Zukan_book3/senpaitoboku.iba	0	55,27,22,31	ink:#d66352+#ef947b+#944a42+#bd4a39+#ce635a:1:26
+Main_Zukan_book3/senpaitoboku.iba	0	1,35,9,17	#ffffff
+Main_Zukan_book3/senpaitoboku.iba	0	1,52,5,23	#ffffff
+Main_Zukan_book3/senpaitoboku.iba	0	6,48,3,14	#ffffff
+Main_Zukan_book3/senpaitoboku.iba	0	58,103,20,9	#ffffff
+Main_Zukan_book3/senpaitoboku.iba	0	28,1,50,30	keep	cover 14 #d66342 #ffffff:1	My Senpai\nand I	28,1,50,30
+Main_Zukan_book3/senpaitoboku.iba	0	42,73,36,29	keep	covertiny 5 #313131 #ffffff:1	MASASHI\nOKITA\nKOYORI\nKUSANAGI	42,73,36,29
+Main_Zukan_book3/senpaitoboku.iba	0	23,103,54,8	keep	covertiny 5 #313131 #ffffff:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book3/seriousrage.iba	0	0,0,27,25	#ffffff
+Main_Zukan_book3/seriousrage.iba	0	2,25,23,5	#ffffff
+Main_Zukan_book3/seriousrage.iba	0	2,30,8,8	#ffffff
+Main_Zukan_book3/seriousrage.iba	0	27,2,32,23	ink:#bf2b2e+#e0d7d7+#5f2024+#dc908a+#82292c+#dbc0b0:1:30
+Main_Zukan_book3/seriousrage.iba	0	10,31,17,4	ink:#6c6164+#b5adad+#7c7475:0:16
+Main_Zukan_book3/seriousrage.iba	0	55,102,20,9	ink:#9f9699+#d1c8c8+#c03131+#757073:1:35
+Main_Zukan_book3/seriousrage.iba	0	1,3,44,34	keep	cover 15 #c62929 #ffffff:1	Serious\nRage	1,3,44,34
+Main_Zukan_book3/seriousrage.iba	0	1,77,42,23	keep	covertiny 5 #ffffff #080808:1	TOSHIYUKI\nSHIRAKAWA\nYASUYUKI	1,77,42,23
+Main_Zukan_book3/seriousrage.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #080808:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book3/shift.iba	0	0,51,45,19	ink:#c87563+#821e0b+#d4a909+#a82011+#ae6618+#9b5a43:1:35
+Main_Zukan_book3/shift.iba	0	2,68,42,7	ink:#e4dbcf+#90867b+#f6b0a6+#de8263:1:30
+Main_Zukan_book3/shift.iba	0	53,4,23,11	ink:#e4655d+#e93129+#f1d0c4+#b25757:1:40
+Main_Zukan_book3/shift.iba	0	3,103,20,8	#ffffff
+Main_Zukan_book3/shift.iba	0	1,50,44,22	keep	cover 19 #8c2108 #ffffff:1	Shift	1,50,44,22
+Main_Zukan_book3/shift.iba	0	1,73,48,22	keep	covertiny 5 #212942 #ffffff:1	-THE WORLD\nAWAITS\nCOMPLETION-	1,73,48,22
+Main_Zukan_book3/shift.iba	0	39,2,39,22	keep	covertiny 5 #8c2108 #ffffff:1	HISAMITSU\nUEO\nSTS	39,2,39,22
+Main_Zukan_book3/shift.iba	0	2,103,54,8	keep	covertiny 5 #212942 #ffffff:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book3/sigofumi.iba	0	3,6,19,62	rows
+Main_Zukan_book3/sigofumi.iba	0	60,26,12,42	rows
+Main_Zukan_book3/sigofumi.iba	0	47,100,20,9	ink:#54525e+#e7525a+#737b9c+#d69463+#736f73+#343145:1:20
+Main_Zukan_book3/sigofumi.iba	0	1,1,76,15	keep	cover 15 #394263 #f7f7f7:1	Shigofumi	1,1,76,15
+Main_Zukan_book3/sigofumi.iba	0	1,23,33,22	keep	covertiny 5 #394263 #f7f7f7:1	~STORIES\nOF LAST\nLETTER~	1,23,33,22
+Main_Zukan_book3/sigofumi.iba	0	1,52,31,22	keep	covertiny 5 #394263 #f7f7f7:1	RYO\nAMAMIYA\nPOKO	1,52,31,22
+Main_Zukan_book3/sigofumi.iba	0	23,103,54,8	keep	covertiny 5 #394263 #f7f7f7:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book3/sinfortune.iba	0	2,2,74,29	ink:#c62121+#a52121+#d64221+#efb58c+#d6844a+#c66342:1:50
+Main_Zukan_book3/sinfortune.iba	0	66,42,12,30	ink:#524a5a+#94849c+#a59cad+#101010+#735a73:1:26
+Main_Zukan_book3/sinfortune.iba	0	2,102,21,9	#f7f7f7
+Main_Zukan_book3/sinfortune.iba	0	1,2,76,30	keep	cover 14 #c62121 #ffffff:1	New Fortune\nQuest	1,2,76,30
+Main_Zukan_book3/sinfortune.iba	0	1,72,76,15	keep	covertiny 5 #ffffff #423142:1	THE TOWN WHERE THE\nWHITE DRAGON CAME	1,72,76,15
+Main_Zukan_book3/sinfortune.iba	0	14,88,64,14	keep	covertiny 5 #423142 #ffffff:1	MISHIO FUKAZAWA\nNATSUMI MUKAI	14,88,64,14
+Main_Zukan_book3/sinfortune.iba	0	2,103,54,8	keep	covertiny 5 #423142 #ffffff:1	DENGEKI BUNKO	2,103,54,8
+Main_Zukan_book3/sinigami.iba	0	7,3,19,56	ink:#8b6662+#a79690:1:30
+Main_Zukan_book3/sinigami.iba	0	2,28,6,43	ink:#ddd4d0+#b5b1ad+#c7bbb7:1:25
+Main_Zukan_book3/sinigami.iba	0	66,3,12,29	ink:#a58cb5+#774e98+#938a8a+#aea19c+#8c6fa8+#bda5c6:1:20
+Main_Zukan_book3/sinigami.iba	0	55,101,21,9	#52525a
+Main_Zukan_book3/sinigami.iba	0	1,2,62,24	keep	cover 12 #8c5252 #ffffff:1	Ballad of a\nShinigami.	1,2,62,24
+Main_Zukan_book3/sinigami.iba	0	1,55,36,22	keep	covertiny 5 #423142 #ffffff:1	K-SKE\nHASEGAWA\nNANAKUSA	1,55,36,22
+Main_Zukan_book3/sinigami.iba	0	23,103,54,8	keep	covertiny 5 #ffffff #423142:1	DENGEKI BUNKO	23,103,54,8
+Main_Zukan_book3/sionomati.iba	0	2,4,17,66	rows
+Main_Zukan_book3/sionomati.iba	0	68,40,9,25	ink:#a59cad+#50505a+#7f7683:1:25
+Main_Zukan_book3/sionomati.iba	0	2,102,20,9	rows
+Main_Zukan_book3/sionomati.iba	0	1,6,42,36	keep	cover 16 #73738c #ffffff:1	City of\nSalt	1,6,42,36
+Main_Zukan_book3/sionomati.iba	0	1,43,42,15	keep	covertiny 5 #524a63 #ffffff:1	WISH ON MY\nPRECIOUS	1,43,42,15
+Main_Zukan_book3/sionomati.iba	0	1,63,30,22	keep	covertiny 5 #524a63 #ffffff:1	HIRO\nARIKAWA\nSHOJI	1,63,30,22
+Main_Zukan_book3/sionomati.iba	0	2,103,54,8	keep	covertiny 5 #524a63 #ffffff:1	DENGEKI BUNKO	2,103,54,8

@@ -1,0 +1,24 @@
+# picture	frames	rect	erase	style	text	box
+Rpg_Map_Map009|Rpg_Map_Map014/map09_40_tx36.ebp	0	24,7,9,38	ink:#e7d629+#ffff42+#b59418+#c6ad10+#39104a+#5a2163:1:55
+Rpg_Map_Map009|Rpg_Map_Map014/map09_40_tx36.ebp	0	34,23,28,9	ink:#9c9cb5+#b5b5c6+#848494:0:22
+Rpg_Map_Map009|Rpg_Map_Map014/map09_40_tx36.ebp	0	25,7,7,39	keep	posters_down 5 #f7e739 #5a1021:1	TORADORA!
+Rpg_Map_Map009|Rpg_Map_Map014/map09_40_tx36.ebp	0	33,22,29,19	keep	posters_tiny	SPICE\nAND\nWOLF
+Rpg_Map_Map014/map14_02_tx64.ebp	0	14,27,40,10	ink:#b5b5ce+#cecede+#9494ad+#e7e7ef:0:22
+Rpg_Map_Map014/map14_02_tx64.ebp	0	25,36,12,4	ink:#8c8c8c+#b5b5b5+#6b6b6b:0:30
+Rpg_Map_Map014/map14_02_tx64.ebp	0	41,60,13,4	cols
+Rpg_Map_Map014/map14_02_tx64.ebp	0	11,27,42,14	keep	posters_tiny	SPICE AND\nWOLF
+Rpg_Map_Map014/map14_02_tx66.ebp	0	14,0,41,15	#dff4fb
+Rpg_Map_Map014/map14_02_tx66.ebp	0	12,1,40,14	keep	posters_tiny 5 #a5525a #ffffff:1	SUMMER\nGIRLS
+Rpg_Map_Map014/map14_02_tx67.ebp	0	8,1,47,62	ink:#d69c4a+#efad5a+#b57b39+#8c5a29+#4a3929+#212121+#848484+#adadad+#ffffff:1:38
+Rpg_Map_Map014/map14_02_tx67.ebp	0	6,3,52,18	keep	posters_big 17 #efa54a #42291a:1	CAT
+Rpg_Map_Map014/map14_02_tx67.ebp	0	6,21,52,18	keep	posters_big 17 #efa54a #42291a:1	BUS
+Rpg_Map_Map014/map14_02_tx67.ebp	0	6,39,52,18	keep	posters_big 17 #efa54a #42291a:1	STOP
+Rpg_Map_Map014/map14_02_tx68.ebp	0	14,7,11,12	#c62952
+Rpg_Map_Map014/map14_02_tx68.ebp	0	45,2,4,32	ink:#b51039+#d6527b+#9c2142:1:45
+Rpg_Map_Map014/map14_02_tx68.ebp	0	45,44,5,12	ink:#b51039+#d6527b+#9c2142:1:45
+Rpg_Map_Map014/map14_02_tx68.ebp	0	13,5,14,14	keep	posters_tiny 5 #ffffff -	LO\nVE
+Rpg_Map_Map014/map14_02_tx69.ebp	0	2,7,14,62	#fffbff
+Rpg_Map_Map014/map14_02_tx69.ebp	0	16,18,5,40	ink:#4a1029+#ef6ba5+#ff94c6+#7b2142+#c65a84+#d6b594:1:45
+Rpg_Map_Map014/map14_02_tx69.ebp	0	53,43,11,20	#fffbff
+Rpg_Map_Map014/map14_02_tx69.ebp	0	2,8,18,60	keep	posters_side 10 #ff7bb5 #521029:1	Bunny &\nBear
+Rpg_Map_Map014/map14_02_tx69.ebp	0	53,42,11,21	keep	posters_down 5 #4263d6 #ffffff:1	NEW!

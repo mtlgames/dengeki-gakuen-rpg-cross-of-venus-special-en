@@ -1,0 +1,176 @@
+# picture	frames	rect	erase	style	text	box
+Main_Zukan_book/kaminakisekai.iba	0	25,41,29,30	#f7f7f7
+Main_Zukan_book/kaminakisekai.iba	0	56,103,21,7	ink:#c2c9d4+#b13f3a+#606f8f:1:50
+Main_Zukan_book/kaminakisekai.iba	0	24,40,31,32	keep	coverslim 9 #6b3118 -	Heroes\nof a\nGodless\nWorld
+Main_Zukan_book/kaminakisekai.iba	0	23,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/kamisamanomemo.iba	0	1,48,76,12	ink:#afc47f+#829064+#d3e0a5+#75ae93:1:40
+Main_Zukan_book2/kamisamanomemo.iba	0	77,48,1,12	rows
+Main_Zukan_book2/kamisamanomemo.iba	0	0,48,1,12	tile:1,48,1,12
+Main_Zukan_book2/kamisamanomemo.iba	0	27,60,24,9	#212121
+Main_Zukan_book2/kamisamanomemo.iba	0	59,103,18,7	ink:#b4bfde+#8e93b2:1:25
+Main_Zukan_book2/kamisamanomemo.iba	0	1,44,77,27	keep	cover 14 #f7f7b5 #181818:1	Heaven's\nMemo Pad
+Main_Zukan_book2/kamisamanomemo.iba	0	10,72,58,14	keep	covertiny	HIKARU SUGII\nMEL KISHIDA
+Main_Zukan_book2/kamisamanomemo.iba	0	23,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/kamisureina.iba	0	2,2,74,74	ink:#948c8c+#846b6b+#736363:1:35
+Main_Zukan_book2/kamisureina.iba	0	38,3,39,26	ink:#63524a+#846b6b+#524242+#4a4242:1:25
+Main_Zukan_book2/kamisureina.iba	0	3,103,19,8	ink:#948c8c+#8c2931+#846b6b:1:60
+Main_Zukan_book2/kamisureina.iba	0	2,8,62,46	keep	cover 13 #c6b5b5 #292121:1	Reina\nKamisu\nIs Here
+Main_Zukan_book2/kamisureina.iba	0	2,58,50,7	keep	covertiny 5 #c6b5b5 #292121:1	EIJI MIKAGE
+Main_Zukan_book2/kamisureina.iba	0	2,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/kanasimichimaira.iba	0	0,0,1,103	#ffffff
+Main_Zukan_book2/kanasimichimaira.iba	0	1,0,26,103	ink:#e7e7d6:1:25
+Main_Zukan_book2/kanasimichimaira.iba	0	27,62,8,38	ink:#dbcec9+#edebe8+#f7e7d6+#dbdada:1:12
+Main_Zukan_book2/kanasimichimaira.iba	0	6,3,13,68	#ffffff
+Main_Zukan_book2/kanasimichimaira.iba	0	69,3,9,31	#ffffff
+Main_Zukan_book2/kanasimichimaira.iba	0	3,103,20,8	#ffffff
+Main_Zukan_book2/kanasimichimaira.iba	0	2,3,25,74	keep	coverdown 13 #212121 #ffffff:1	Chimera of\nSorrow
+Main_Zukan_book2/kanasimichimaira.iba	0	66,2,12,54	keep	coverdown 10 #212121 #ffffff:1	Rei Rairaku
+Main_Zukan_book2/kanasimichimaira.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/kanojohaq.iba	0	2,6,30,11	#ffffff
+Main_Zukan_book2/kanojohaq.iba	0	16,61,47,12	ink:#890017+#f1f0f0+#de6f83+#d10532+#af535f+#db3a5e:0:35
+Main_Zukan_book2/kanojohaq.iba	0	3,103,18,8	#211818
+Main_Zukan_book2/kanojohaq.iba	0	4,60,70,14	keep	cover 12 #ce0029 #ffffff:1	She Is Q (Queen)
+Main_Zukan_book2/kanojohaq.iba	0	1,5,34,14	keep	covertiny 5 #212121 #ffffff:1	CHIKASHI\nYOSHIDA
+Main_Zukan_book2/kanojohaq.iba	0	2,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/kiiri.iba	0	2,1,18,56	rows
+Main_Zukan_book2/kiiri.iba	0	2,61,34,14	ink:#edbfb0+#f3e2c7:1:25
+Main_Zukan_book2/kiiri.iba	0	4,103,19,8	ink:#634145+#ce7b63+#462b33+#895750+#a5736b+#bd846b:1:16
+Main_Zukan_book2/kiiri.iba	0	2,1,40,19	keep	cover 16 #ffe7b5 #4a2931:1	Kieli
+Main_Zukan_book2/kiiri.iba	0	1,20,46,32	keep	coverslim 10 #ffe7b5 #4a2931:1	The Dead\nSleep in the\nWilderness
+Main_Zukan_book2/kiiri.iba	0	1,61,64,14	keep	covertiny 5 #ffe7b5 #4a2931:1	YUKAKO KABEI\nSHUNSUKE TAGAMI
+Main_Zukan_book2/kiiri.iba	0	2,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/kikaijikakeno.iba	0	1,3,27,70	ink:#4e4e63+#aaafb9+#b25541+#7c7f89+#664131+#2d2728:1:40
+Main_Zukan_book2/kikaijikakeno.iba	0	50,60,26,13	ink:#96a7be+#42425a+#6c7486+#929195+#778a9f+#a8bad1:1:20
+Main_Zukan_book2/kikaijikakeno.iba	0	58,103,19,8	ink:#8293a9+#d63f37+#4b4d61:1:40
+Main_Zukan_book2/kikaijikakeno.iba	0	3,3,26,72	keep	coverdown 13 #42424a #ffffff:1	The Clockwork\nSnake Handler
+Main_Zukan_book2/kikaijikakeno.iba	0	20,61,57,14	keep	covertiny 5 #42424a #ffffff:1	KOUHEI KADONO\nKOUJI OGATA
+Main_Zukan_book2/kikaijikakeno.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/kikoutosi.iba	0	19,2,59,23	#080808
+Main_Zukan_book2/kikoutosi.iba	0	32,24,30,4	#000000
+Main_Zukan_book2/kikoutosi.iba	0	1,29,10,29	#100808
+Main_Zukan_book2/kikoutosi.iba	0	2,58,9,24	ink:#f7f7ef+#c6b5ad+#8c8c84:1:35
+Main_Zukan_book2/kikoutosi.iba	0	56,103,21,7	ink:#736f63+#e24435+#b09d71+#37403e:1:30
+Main_Zukan_book2/kikoutosi.iba	0	24,2,50,7	keep	covertiny 5 #f73129 #100808:1	CITY SERIES
+Main_Zukan_book2/kikoutosi.iba	0	14,9,64,20	keep	covercond 10 #f7f7ef #100808:1	Panzer City Berlin:\nPanzerpolis 1937
+Main_Zukan_book2/kikoutosi.iba	0	14,87,63,14	keep	covertiny 5 #f7f7ef #100808:1	MINORU KAWAKAMI\nSATOYASU (TENKY)
+Main_Zukan_book2/kikoutosi.iba	0	23,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/kiminotameno.iba	0	60,2,17,70	ink:#789575+#476c58:2:40
+Main_Zukan_book2/kiminotameno.iba	0	77,2,1,70	rows
+Main_Zukan_book2/kiminotameno.iba	0	4,103,19,8	ink:#968b74+#d8382f+#6d6b64+#aba98e:1:35
+Main_Zukan_book2/kiminotameno.iba	0	61,2,16,70	keep	coverdown 13 #425242 #ffffef:1	A Story for You
+Main_Zukan_book2/kiminotameno.iba	0	1,66,42,21	keep	covertiny 5 #425242 #ffffef:1	MAREHITO\nMIZUKAGAMI\nSUMIHEI
+Main_Zukan_book2/kiminotameno.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/kimitoaruku.iba	0	3,3,16,77	ink:#cd7d69+#c02d21+#d8b199+#c05547:1:30
+Main_Zukan_book2/kimitoaruku.iba	0	7,103,16,8	#fff7d6
+Main_Zukan_book2/kimitoaruku.iba	0	1,2,25,80	keep	coverdown 12 #943131 #ffffff:1	Walking the Sunlight\nwith You
+Main_Zukan_book2/kimitoaruku.iba	0	2,87,70,14	keep	covertiny 5 #212131 #ffffff:1	KAZUYA SHIMURA\nSATOSHI KIRISHIMA
+Main_Zukan_book2/kimitoaruku.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/kinonotai.iba	0	0,0,11,61	#ffffff
+Main_Zukan_book2/kinonotai.iba	0	58,0,20,62	#ffffff
+Main_Zukan_book2/kinonotai.iba	0	59,104,18,7	ink:#845545+#482f34+#b53a35:1:35
+Main_Zukan_book2/kinonotai.iba	0	57,1,21,74	keep	coverdown 11 #292129 #ffffff:1	Kino's Journey\nthe Beautiful World
+Main_Zukan_book2/kinonotai.iba	0	1,87,70,14	keep	covertiny 5 #292129 #ffffff:1	KEIICHI SIGSAWA\nKOUHAKU KUROBOSHI
+Main_Zukan_book2/kinonotai.iba	0	23,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/kisekinohyougen.iba	0	5,4,19,42	ink:#cecece+#d6d6d6+#adadad+#8c8c9c+#ffffef:1:35
+Main_Zukan_book2/kisekinohyougen.iba	0	9,46,15,28	ink:#4a6bad+#426394+#638cc6+#ffffef+#6b6b7b:1:25
+Main_Zukan_book2/kisekinohyougen.iba	0	60,101,17,7	ink:#212142+#181842:1:20
+Main_Zukan_book2/kisekinohyougen.iba	0	2,3,25,76	keep	coverdown 13 #ffffef #212142:1	Expression of\nMiracles
+Main_Zukan_book2/kisekinohyougen.iba	0	2,87,56,14	keep	covertiny 5 #ffffef #212142:1	MITSUTAKA YUKI\nKEI
+Main_Zukan_book2/kisekinohyougen.iba	0	23,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/koimati.iba	0	0,0,78,27	#ffffff
+Main_Zukan_book2/koimati.iba	0	1,27,76,10	ink:#ef7e55+#f7bd56+#df2321+#c15b2f+#f49961+#ef8425:1:30
+Main_Zukan_book2/koimati.iba	0	77,27,1,10	rows
+Main_Zukan_book2/koimati.iba	0	0,27,1,10	tile:1,27,1,10
+Main_Zukan_book2/koimati.iba	0	3,103,19,8	#6b5263
+Main_Zukan_book2/koimati.iba	0	1,1,77,30	keep	cover 15 #d62121 #ffffff:1	Someday,\nLove Town!
+Main_Zukan_book2/koimati.iba	0	2,87,66,14	keep	covertiny 5 #ffffff #6b4a52:1	MASASHI HASEGAWA\nSAKUSAKU
+Main_Zukan_book2/koimati.iba	0	2,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/kuronikuru.iba	0	2,2,19,7	ink:#7a707d+#181021+#433f47+#908796+#665c60+#312e3c:1:16
+Main_Zukan_book2/kuronikuru.iba	0	2,6,20,58	ink:#e8b8ac+#de1052+#b06e76+#e37179+#d23a56+#be5667:1:25
+Main_Zukan_book2/kuronikuru.iba	0	8,40,12,30	ink:#292942+#524a52+#947373:1:35
+Main_Zukan_book2/kuronikuru.iba	0	2,62,14,22	ink:#37343e+#8f8494+#080008+#6b626a:1:30
+Main_Zukan_book2/kuronikuru.iba	0	1,1,50,7	keep	covertiny 5 #292942 #ffffff:1	AHEAD SERIES
+Main_Zukan_book2/kuronikuru.iba	0	1,9,25,76	keep	coverdown 13 #ce4252 #ffffff:1	The Ending\nChronicle
+Main_Zukan_book2/kuronikuru.iba	0	1,87,66,14	keep	covertiny 5 #292942 #ffffff:1	MINORU KAWAKAMI\nSATOYASU (TENKY)
+Main_Zukan_book2/kuronikuru.iba	0	23,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/kyuketukino.iba	0	2,3,45,34	ink:#c9bcc9+#783048+#984a69+#f2f1f1+#8da5c0+#8d8f91:1:30
+Main_Zukan_book2/kyuketukino.iba	0	2,37,32,10	ink:#312942+#212129+#4a4263:1:20
+Main_Zukan_book2/kyuketukino.iba	0	61,101,16,8	ink:#9390b1+#cacad6:1:30
+Main_Zukan_book2/kyuketukino.iba	0	1,2,54,28	keep	cover 13 #ffffff #4a4263:1	A Vampire's\nWork
+Main_Zukan_book2/kyuketukino.iba	0	1,29,54,14	keep	covertiny 5 #efe7ef #4a4263:1	THE STYLE OF\nVAMPIRES
+Main_Zukan_book2/kyuketukino.iba	0	1,46,48,14	keep	covertiny 5 #ffffff #312942:1	SUZU SUZUKI\nYU KATASE
+Main_Zukan_book2/kyuketukino.iba	0	23,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/lastkiss.iba	0	39,9,11,29	#ffffff
+Main_Zukan_book2/lastkiss.iba	0	39,3,11,6	ink:#bac1d4+#8890c2+#b5cea5+#cfdddb:1:20
+Main_Zukan_book2/lastkiss.iba	0	58,103,19,8	ink:#c0cbe0+#e1202c+#a8645e+#988ba4:1:30
+Main_Zukan_book2/lastkiss.iba	0	1,87,72,14	keep	covertiny 5 #524ab5 #ffffff:1	KEI SATO\nHITSUJI TAKANASHI
+Main_Zukan_book2/lastkiss.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/lbf.iba	0	36,18,34,8	ink:#7185a0+#2d374b+#98b0c4+#4b5f80:1:25
+Main_Zukan_book2/lbf.iba	0	62,103,15,8	ink:#6e84a5+#333134+#6b7889+#aab2b8+#445476+#5c4f49:1:20
+Main_Zukan_book2/lbf.iba	0	77,103,1,8	rows
+Main_Zukan_book2/lbf.iba	0	17,17,61,14	keep	covertiny 5 #42526b #ffffff:1	MUKU MARUYAMA\nRUMI OGURI
+Main_Zukan_book2/lbf.iba	0	23,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/legion2.iba	0	3,5,25,10	#ffffff
+Main_Zukan_book2/legion2.iba	0	29,55,34,17	ink:#918585+#2f1512+#734346+#896c6d+#64635f+#474744:1:30
+Main_Zukan_book2/legion2.iba	0	61,103,16,8	ink:#434342+#e43e42+#817372:1:50
+Main_Zukan_book2/legion2.iba	0	77,103,1,8	rows
+Main_Zukan_book2/legion2.iba	0	24,55,44,13	keep	cover 13 #212121 #ffffff:1	Legion
+Main_Zukan_book2/legion2.iba	0	19,68,58,14	keep	covertiny 5 #212121 #ffffff:1	THE WORLD WE\nSHARED WITH YOU
+Main_Zukan_book2/legion2.iba	0	1,2,46,21	keep	covertiny 5 #424239 #ffffff:1	TOMONORI\nSUGIHARA\nENJI YAMATO
+Main_Zukan_book2/legion2.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/lilithni.iba	0	7,46,66,31	ink:#d7786a+#faf6f8+#e93d37+#f5c20f+#e0a67e+#f18a2c:1:40
+Main_Zukan_book2/lilithni.iba	0	63,69,10,8	ink:#ab9275+#ef2e29+#cca395+#d26a6c:1:40
+Main_Zukan_book2/lilithni.iba	0	56,4,22,11	#ffffff
+Main_Zukan_book2/lilithni.iba	0	56,103,20,8	#ffffff
+Main_Zukan_book2/lilithni.iba	0	3,46,73,29	keep	cover 15 #f76329 #ffffff:1	Leave It to\nLilith!
+Main_Zukan_book2/lilithni.iba	0	1,88,56,14	keep	covertiny 5 #101010 #ffffff:1	KAEDE ASAMIYA\nRIKO KORIE
+Main_Zukan_book2/lilithni.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/mama.iba	0	38,8,11,24	#ffffff
+Main_Zukan_book2/mama.iba	0	57,103,19,8	#ffffff
+Main_Zukan_book2/mama.iba	0	1,87,62,14	keep	covertiny 5 #f7f7f7 #080808:1	IDUKI KOUGYOKU\nKARASU
+Main_Zukan_book2/mama.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/mamorukunn.iba	0	1,2,21,57	#ffffff
+Main_Zukan_book2/mamorukunn.iba	0	20,24,9,19	#ffffff
+Main_Zukan_book2/mamorukunn.iba	0	22,40,4,17	#ffffff
+Main_Zukan_book2/mamorukunn.iba	0	29,27,3,16	ink:#f7a518+#ef7b39+#f7c67b+#efa57b:1:45
+Main_Zukan_book2/mamorukunn.iba	0	16,57,13,16	ink:#e71821+#ce5a4a+#f78473+#e7a59c:1:50
+Main_Zukan_book2/mamorukunn.iba	0	5,37,8,37	#ffffff
+Main_Zukan_book2/mamorukunn.iba	0	2,103,18,8	ink:#3c4c5a+#e6d6d8+#d63929+#ea9f6e+#aca7ad+#4c6279:1:30
+Main_Zukan_book2/mamorukunn.iba	0	1,2,28,84	keep	coverdown 13 #d62110 #ffffff:1	Goddess's Blessing\non Mamoru-kun
+Main_Zukan_book2/mamorukunn.iba	0	2,87,62,14	keep	covertiny 5 #314a63 #ffffff:1	HIROKI IWATA\nTOSHIYUKI SATO
+Main_Zukan_book2/mamorukunn.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/megusero.iba	0	63,2,14,70	ink:#456065+#eee9db+#c1cbc8+#707a7b+#55848f+#4f4a4a:1:25
+Main_Zukan_book2/megusero.iba	0	77,2,1,70	rows
+Main_Zukan_book2/megusero.iba	0	45,103,20,8	#ffffff
+Main_Zukan_book2/megusero.iba	0	1,2,76,14	keep	covertiny 5 #424242 #ffffff:1	KEIICHI SIGSAWA\nKOUHAKU KUROBOSHI
+Main_Zukan_book2/megusero.iba	0	1,69,77,34	keep	covercond 12 #424242 #ffffff:1	Meg and Seron\nSummer Vacation\nof 3305, Part 1
+Main_Zukan_book2/megusero.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/meikyuu.iba	0	40,2,37,40	ink:#c6ada5+#e7c6ad+#efd6c6+#f7efd6+#ffffff+#8c6b63+#6b2921+#a58473+#d6948c:1:25
+Main_Zukan_book2/meikyuu.iba	0	77,2,1,40	rows
+Main_Zukan_book2/meikyuu.iba	0	41,32,36,10	ink:#7a6f6f+#150d0d+#aba59a+#352121+#9c6b5e+#99908a:1:20
+Main_Zukan_book2/meikyuu.iba	0	77,32,1,10	rows
+Main_Zukan_book2/meikyuu.iba	0	3,103,18,8	#ffffff
+Main_Zukan_book2/meikyuu.iba	0	32,1,46,40	keep	cover 12 #f7efd6 #6b2921:1	Eri Kijo &\nthe Scarlet\nLabyrinth
+Main_Zukan_book2/meikyuu.iba	0	4,70,72,14	keep	covertiny 5 #f7efd6 #312929:1	EIKOKUTEI\nFANTASY CASE FILES
+Main_Zukan_book2/meikyuu.iba	0	2,87,56,14	keep	covertiny 5 #312929 #ffffff:1	TAIGA AKIZUKI\nYASUYUKI
+Main_Zukan_book2/meikyuu.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/meioutokemono.iba	0	2,0,16,4	#181010
+Main_Zukan_book2/meioutokemono.iba	0	2,3,16,34	#181010
+Main_Zukan_book2/meioutokemono.iba	0	62,4,14,32	#181010
+Main_Zukan_book2/meioutokemono.iba	0	52,28,24,50	ink:#230e0f+#fcf3f4+#f1b828+#af9c9e+#efdd6f+#d09633:1:40
+Main_Zukan_book2/meioutokemono.iba	0	8,103,16,7	ink:#bd9a91+#e9d8dd:1:20
+Main_Zukan_book2/meioutokemono.iba	0	48,2,29,77	keep	coverdown 13 #d6ced6 #210808:1	Dance of Pluto\nand the Beast
+Main_Zukan_book2/meioutokemono.iba	0	1,3,30,28	keep	covertiny 5 #d6ced6 #210808:1	KOUHEI\nKADONO\nKOUJI\nOGATA
+Main_Zukan_book2/meioutokemono.iba	0	2,103,54,8	keep	covertiny	DENGEKI BUNKO
+Main_Zukan_book2/messiahnoitiniti.iba	0	57,2,20,70	ink:#edd1d7+#cd3866+#e47187+#efa969+#b8d2ec+#e5a3ac:1:40
+Main_Zukan_book2/messiahnoitiniti.iba	0	77,2,1,70	rows
+Main_Zukan_book2/messiahnoitiniti.iba	0	3,3,6,35	#ffffff
+Main_Zukan_book2/messiahnoitiniti.iba	0	4,103,18,8	#ffffff
+Main_Zukan_book2/messiahnoitiniti.iba	0	51,2,27,78	keep	coverdown 13 #e7526b #ffffff:1	A Day with\nthe Messiah
+Main_Zukan_book2/messiahnoitiniti.iba	0	1,88,62,14	keep	covertiny 5 #42294a #ffffff:1	HIROKI IWATA\nTOSHIYUKI SATO
+Main_Zukan_book2/messiahnoitiniti.iba	0	23,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO
+Main_Zukan_book2/mewmew.iba	0	30,3,47,12	ink:#db71aa+#af7870+#ce5897:1:12
+Main_Zukan_book2/mewmew.iba	0	77,3,1,12	rows
+Main_Zukan_book2/mewmew.iba	0	3,103,19,8	ink:#e72121+#726861:1:50
+Main_Zukan_book2/mewmew.iba	0	6,2,72,14	keep	covertiny 5 #6b635a #ffffff:1	RYOHGO NARITA\nSUZUHITO YASUDA
+Main_Zukan_book2/mewmew.iba	0	2,103,54,8	keep	covertiny 5 #212121 #ffffff:1	DENGEKI BUNKO

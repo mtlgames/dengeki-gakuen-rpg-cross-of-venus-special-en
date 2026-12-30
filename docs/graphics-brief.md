@@ -53,6 +53,32 @@ Arcade (遊技場), Tutorial, Strong Attack (強攻撃), Guard (防御), Switch 
 A Button. Attributes as one-letter icons: F, L, M, N.
 Kana index tabs (あ行, か行 ..): A, Ka, Sa, Ta, Na, Ha, Ma, Ya, Ra, Wa, because the lists stay in Japanese order.
 
+## Book covers (groups covers1 to covers14)
+80x112 pictures (the last 2 columns are transparent), softly shaded with many colours. `work/gfx/<group>.txt` has one line
+per cover: picture, the ruler sheet that shows it (`work/gfx/covers<N>/grid_NN.png`, lines every 10 pixels, 5x), title,
+author and artist as `Japanese = English`. Work through one sheet of 5 covers at a time: Read the sheet, write the rows,
+compare with `sheet "name1|name2|.." --group <group> --zoom 4 --out work/gfx/<group>/a.png`, Read it, fix, go on.
+`gfx/covers1.tsv` to `covers8.tsv` are finished: read 40 lines of one and look at a sheet of it before you start.
+- Every Japanese character goes: title, small series titles, furigana, slogans, author and artist, volume numbers written
+  in kanji, the publisher's mark at the bottom (a red bolt and 電撃文庫), and big pale letters in the background.
+  English that is printed on the cover already stays, and nothing may be cut out of it.
+- Title: exactly the English given, `\n` where you break lines, big and clean, in the colours of the Japanese title, near
+  the place where it stood. Styles in `gfx/styles.tsv`: `cover` (heavy, 14), `covercond` (12), `coverslim` (narrow, 12),
+  `coverdown` (12, turned a quarter, for a title that ran down a narrow strip), `coverpix` (pixel letters 10 high),
+  `covertiny` (pixel capitals 5 high). Change size, fill and outline in the row: `cover 13 #4a4284 #ffffff:1`. Don't go
+  under 9 for the drawn fonts; smaller than that is `covertiny`. On a busy picture always use an outline of 1 in a dark
+  (or for dark letters a light) colour of the cover. A subtitle can be `covertiny`.
+- Author: `covertiny` near the old place, name in full, on one or two lines. If the artist is printed too, the same.
+  The game shows both names beside the cover, so tiny is fine; but it must be spelled as given.
+- Publisher's mark: `covertiny`, white on a dark outline (or dark on `#ffffff:1` where the ground is white), text
+  `DENGEKI BUNKO`, box 54x8 in the same corner (x 2 left, x 23 right, y 103). Erase the bolt as well.
+- Erase first, then letter: all rows that erase come before the first row with a text, or a later erase eats a letter.
+  Plain ground: `#rrggbb` or `flat`. Over the drawing: `ink:` with the letters' colours (add their outline's colours; the
+  shading is soft, so give 3 or 4 shades and a tolerance of 30 to 45), or `rows`/`cols`. Whatever the English letters
+  cover needs no perfect repair; what stays visible around them does. Never blank a face or a large part of the drawing to
+  get rid of a letter.
+- Rows without a text must still end in a non-empty column, so give only 4 columns: picture, frames, rect, erase.
+
 ## Report (your final message)
 Per group: rows done, pictures that hold no Japanese after all, rows not done and why, wordings you were unsure of, new
 terms (`JP<TAB>EN`), tool problems. Say plainly if something looks poor.

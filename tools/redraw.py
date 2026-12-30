@@ -8,8 +8,10 @@ A recipe line is tab-separated:   picture  frames  rect  erase  style  text  [bo
            colour just outside), #rrggbb, clear (transparent), tile:x,y,w,h (continue the pattern found there),
            ink:#rrggbb[+#rrggbb..][:grow[:tolerance]] (only pixels of these colours, filled from their neighbours), keep,
            blank:[pack/]file[:x1:x2] (the same rect of a sister picture, blending its columns x1..x2 where it has letters),
-           cover:pack/file:x,y,scale (card art: what the recipes changed on that book cover, words included, smaller)
-  style    a line of gfx/styles.tsv; empty with an empty text: only erase
+           cover:pack/file:x,y,scale[,bare] (card art: what the recipes changed on that book cover, smaller, with its words
+           or, `bare`, without them)
+  style    a line of gfx/styles.tsv, which size, fill, outlines and align may follow in place of its own
+           (`cover 13 #4a4284 #ffffff:1 l`, `-` for no outline); empty with an empty text: only erase
   text     English, \\n for a line break
   box      x,y,w,h to letter in, when it isn't the rect
 
@@ -21,12 +23,17 @@ letters, never smoothed: their size and x-scale mean nothing, and an outline is 
     python -X utf8 tools/redraw.py sheet REGEX --out FILE [--zoom N] [--first]     original beside English
     python -X utf8 tools/redraw.py grid PACK/FILE --out FILE [--frame N] [--zoom N]     the original with pixel rulers
 --group NAME limits check and sheet to gfx/NAME.tsv, gfx/styles_NAME.tsv and the survey rows of that group.
-gfx/survey.tsv lists every picture with Japanese in it: `picture<TAB>kept<TAB>reason`, or `picture<TAB>redraw<TAB>group`.
+gfx/survey.tsv lists every picture and video that has or could have Japanese in it, `picture<TAB>state<TAB>why`:
+  redraw    English, by the recipes of this group            video   English, by gfx/video/<this>.tsv
+  japanese  stays Japanese by this ruling of the owner (a D row of docs/decisions.md that names it)
+  none      looked at, no readable Japanese on it: what it shows            unused    the game never loads it: how we know
 """
-from collections import defaultdict
+from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 import math
+import os
 import re
 import sys
 
@@ -90,7 +97,7 @@ def recipes_of(group):
             packs, file = picture.split("/")
             rect = tuple(map(int, rect.split(",")))
             box = tuple(map(int, box.split(","))) if box else rect
-            if text and style not in styles_of(group):
+            if text and style.split(" ")[0] not in styles_of(group):
                 raise ValueError(f"{where}: no style {style!r}")
             for pack in packs.split("|"):
                 if erase.startswith("blank:") and "/" not in erase:
@@ -106,7 +113,7 @@ def rgb(text):
 
 def lettering(style, text, w, h):
     """An RGBA layer w x h with the text, and the x-scale it needed. style: a name or a line of styles()."""
-    name, size, fill, outline, align, least, leading, turn = styles()[style] if isinstance(style, str) else style
+    name, size, fill, outline, align, least, leading, turn = look(style) if isinstance(style, str) else style
     if turn % 90:  # a slant: drawn at 4x, turned about the middle of the box; as long as the box is wide along the slope
         if outline:
             raise ValueError(f"style {style}: a slant of {turn} degrees can't have outlines")
@@ -314,42 +321,73 @@ def erase(image, rect, how):
         for ink in inks.split("+"):
             mask |= np.abs(part[..., :3] - np.array(rgb(ink), float)).max(-1) <= int(near)
         for _ in range(int(grow)):
-            mask |= sum(np.roll(mask, s, a) for s in (1, -1) for a in (0, 1)) > 0
+            mask |= sum(shift(mask, dy, dx) for dy, dx in ((0, 1), (1, 0), (0, -1), (-1, 0))) > 0
         fill_in(image, mask, rect)
     else:
         raise ValueError(f"unknown erase {how!r}")
 
 
-def cover(image, rect, how):
-    """Card art: a smaller copy of a book cover. Take over what the recipes changed on `cover:pack/file:x,y,scale`, where
-    x,y is the cover's corner on the card, and letter its words again at the card's size (pixel letters are left out)."""
-    name, place = how[6:].rsplit(":", 1)
-    ox, oy, scale = map(float, place.split(","))
+ART = 3, 3, 50, 57  # where a card shows its cover: the words of the cover are moved and narrowed to stay inside
+
+
+@lru_cache(None)
+def plain_cover(name):
+    """(the cover, the cover without any words, its recipes). What the new words hide is painted out too: a cover may
+    still have old strokes there."""
     old = original(name)
     bare, ops = old.copy(), recipes_of(None)[tuple(name.split("/"))]
-    for _, _, area, erasing, *_ in ops:
+    hidden = np.zeros(old.shape[:2], bool)
+    for _, _, area, erasing, style, text, (x, y, w, h) in ops:
         erase(bare, area, erasing)
+        if text:
+            hidden[y:y+h, x:x+w] |= np.asarray(lettering(look(style, None), text, w, h)[0])[..., 3] > 0
+    wide = int((old[..., 3] > 0).any(0).sum())
+    fill_in(bare[:, :wide], hidden[:, :wide], (0, 0, wide, old.shape[0]))
+    return old[:, :wide], bare[:, :wide], ops
+
+
+def cover(image, rect, how):
+    """Card art: a smaller copy of a book cover. Take over what the recipes changed on `cover:pack/file:x,y,scale`, where
+    x,y is the cover's corner on the card, and letter its words again at the card's size (pixel letters are left out).
+    With `,bare` after the scale only the art is taken over: the card's own recipe letters it."""
+    name, place = how[6:].rsplit(":", 1)
+    *place, last = place.split(",")
+    ox, oy, scale = map(float, place if last == "bare" else [*place, last])
+    old, bare, ops = plain_cover(name)
     x, y, w, h = rect
     pad = 8
     at = tuple(v / scale + pad for v in (x - ox, y - oy, x + w - ox, y + h - oy))
     small = lambda a: np.asarray(Image.fromarray(np.pad(a.astype(np.float32), pad, "edge")).resize((w, h), Image.BOX, box=at))
-    changed = np.clip(small((np.abs(bare - old).max(-1) > 0)*1.0)*2, 0, 1)[..., None]
+    changed = np.abs(bare - old).max(-1) > 0
+    for _ in range(4):  # the card's own copy may sit a pixel off, and its strokes are blurred
+        changed = changed | (sum(shift(changed, dy, dx) for dy, dx in ((0, 1), (1, 0), (0, -1), (-1, 0))) > 0)
+    changed = np.clip(small(changed*1.0)*2, 0, 1)[..., None]
     part = image[y:y+h, x:x+w]
     part[..., :3] = part[..., :3]*(1 - changed) + np.dstack([small(bare[..., i]) for i in range(3)])*changed
     layers = Image.new("RGBA", (image.shape[1], image.shape[0]))
     for _, _, _, _, style, text, box in ops:
-        if not text:
+        if not text or last == "bare":
             continue
-        font, size, fill, outline, align, least, leading, turn = styles_of(None)[style]
+        font, size, fill, outline, align, least, leading, turn = look(style, None)
         if font in PIXELS or font == "cart" or size*scale < 6:
             continue
         rings = re.sub(r":([\d.]+)", lambda m: f":{float(m[1])*scale:.2f}", outline)
         rings = re.sub(r"@(-?\d+)/(-?\d+)", lambda m: "@" + "/".join(str(round(int(v)*scale)) for v in m.groups()), rings)
         a, b, c, d = (round(v) for v in (box[0]*scale + ox, box[1]*scale + oy, box[2]*scale, box[3]*scale))
+        c, d = min(c, ART[2]), min(d, ART[3])
+        a, b = min(max(a, ART[0]), ART[0] + ART[2] - c), min(max(b, ART[1]), ART[1] + ART[3] - d)
         layer, _ = lettering((font, size*scale, fill, rings, align, least, leading*scale, turn), text, c, d)
         layers.alpha_composite(layer, (max(a, 0), max(b, 0)), (max(-a, 0), max(-b, 0)))
     layer = np.asarray(layers).astype(float)[y:y+h, x:x+w]
     part[..., :3] += (layer[..., :3] - part[..., :3])*layer[..., 3:]/255
+
+
+def shift(a, dy, dx):
+    """a moved by a pixel or none each way; what comes in at the edge is empty (np.roll would bring in the far side)"""
+    out = np.zeros_like(a)
+    h, w = a.shape[:2]
+    out[max(dy, 0):h+min(dy, 0), max(dx, 0):w+min(dx, 0)] = a[max(-dy, 0):h-max(dy, 0), max(-dx, 0):w-max(dx, 0)]
+    return out
 
 
 def fill_in(image, mask, rect):
@@ -360,9 +398,8 @@ def fill_in(image, mask, rect):
     while todo.any():
         total, count = np.zeros(image.shape), np.zeros(image.shape[:2])
         for dy, dx in ((0, 1), (1, 0), (0, -1), (-1, 0), (1, 1), (1, -1), (-1, 1), (-1, -1)):
-            good = np.roll(~todo, (dy, dx), (0, 1))
-            weight = good * (2 if 0 in (dy, dx) else 1)
-            total += np.roll(image, (dy, dx), (0, 1)) * weight[..., None]
+            weight = shift(~todo, dy, dx) * (2 if 0 in (dy, dx) else 1)
+            total += shift(image, dy, dx) * weight[..., None]
             count += weight
         ready = todo & (count > 0)
         if not ready.any():
@@ -442,15 +479,43 @@ def originals(regex="."):
                 yield pack, file, picture, wanted[pack, file]
 
 
-def try_pack(job):
-    """(problems, pictures done, labels) of one pack's recipes; its own process."""
-    global GROUP
-    GROUP, pack = job
+def check():
+    """Every recipe and the survey. A pack's pictures are split into parts of 40, each its own job."""
+    packs = defaultdict(list)
+    for pack, file in recipes():
+        packs[pack].append(file)
+    parts = [f"^({re.escape(pack)})/({'|'.join(map(re.escape, files[i:i+40]))})$" for pack, files in packs.items()
+             for i in range(0, len(files), 40)]
     bad, done, log = [], set(), []
-    for pack, file, picture, ops in originals(f"^{re.escape(pack)}/"):
+    with ProcessPoolExecutor(min(6, os.cpu_count() or 1)) as pool:
+        for part in pool.map(check_part, [GROUP]*len(parts), parts):
+            bad += part[0]
+            done |= part[1]
+            log += part[2]
+    for where, style, scale, text in log:
+        if scale < look(style)[5]:
+            bad.append(f"{where}: {text!r} is squeezed to {scale:.2f}, {style} allows {look(style)[5]}")
+    bad += [f"{p}/{f}: no such picture" for p, f in recipes() if (p, f) not in done]
+    states, wrong = survey()
+    bad += wrong
+    print(*bad, sep="\n")
+    print(f"{len(done)} pictures redrawn, {len(log)} labels; survey: "
+          + ", ".join(f"{n} {state}" for state, n in states.items()) + f"; {len(bad)} problems")
+    return 1 if bad else 0
+
+
+def check_part(group, regex):
+    global GROUP
+    GROUP = group
+    bad, done, log = [], set(), []
+    for pack, file, picture, ops in originals(regex):
+        art = "/covers" in f"/{ops[0][0]}" or ops[0][0].startswith("covercards")
+        solid = picture.rgba(0)[..., 3] > 0 if art else None
         try:
             apply(picture, ops, log)
             picture.save()
+            if art and (holes := int((solid & (picture.rgba(0)[..., 3] == 0)).sum())):
+                bad.append(f"{pack}/{file}: {holes} pixels of the art became see-through")
         except ValueError as error:
             bad.append(str(error))
         done.add((pack, file))
@@ -459,31 +524,38 @@ def try_pack(job):
     return bad, done, log
 
 
-def check():
-    from collections import Counter
-    from concurrent.futures import ProcessPoolExecutor
-    bad, done, log = [], set(), []
-    with ProcessPoolExecutor(4) as pool:
-        for a, b, c in pool.map(try_pack, [(GROUP, pack) for pack, _ in Counter(p for p, _ in recipes()).most_common()]):
-            bad, done, log = bad + a, done | b, log + c
-    for where, style, scale, text in log:
-        if scale < styles()[style][5]:
-            bad.append(f"{where}: {text!r} is squeezed to {scale:.2f}, {style} allows {styles()[style][5]}")
-    bad += [f"{p}/{f}: no such picture" for p, f in recipes() if (p, f) not in done]
-    rows = kept = 0
+def survey():
+    """({state: rows}, problems) of gfx/survey.tsv. A reason typed into the survey never lets Japanese stay: that takes a
+    ruling of the owner, a D row of docs/decisions.md that names the picture or its pack."""
+    states, bad, seen = Counter(), [], set()
+    rulings = dict(re.findall(r"^\| (D\d+) \|(.*)$", (ROOT / "docs/decisions.md").read_text("utf8"), re.M))
+    lettered = {path.stem: {part for _, cols in tsv(path) for part in cols[0].split(",")} for path in (GFX / "video").glob("*.tsv")}
     for n, cols in tsv(GFX / "survey.tsv"):
         packs, file = cols[0].split("/")
+        state, why = (cols + ["", ""])[1:3]
         for pack in packs.split("|"):
-            if GROUP and cols[2] != GROUP:
+            if GROUP and why != GROUP:
                 continue
-            rows += 1
-            if cols[1] == "kept" and len(cols) > 2 and cols[2].strip():
-                kept += 1
-            elif (pack, file) not in recipes():
-                bad.append(f"survey.tsv:{n}: {pack}/{file} still Japanese")
-    print(*bad, sep="\n")
-    print(f"{len(done)} pictures redrawn, {len(log)} labels; survey: {rows} pictures, {kept} kept; {len(bad)} problems")
-    return 1 if bad else 0
+            states[state] += 1
+            seen.add(f"{pack}/{file}")
+            at = f"survey.tsv:{n}: {pack}/{file}"
+            if state == "redraw":
+                if (pack, file) not in recipes():
+                    bad.append(f"{at} still Japanese: gfx/{why}.tsv has no recipe")
+            elif state == "video":
+                if not lettered.get(why) or why == "warp" and file[4:-5] not in lettered[why]:
+                    bad.append(f"{at} still Japanese: gfx/video/{why}.tsv doesn't letter it")
+            elif state == "japanese":
+                if not any(name in rulings.get(why, "") for name in (pack, file)):
+                    bad.append(f"{at} still Japanese: {why or 'no'} ruling of docs/decisions.md allows it")
+            elif state not in ("none", "unused") or not why.strip():
+                bad.append(f"{at}: say redraw, video, japanese, none or unused, and the group, ruling or reason")
+    if not GROUP:
+        from build import SOURCE
+        from gfxsheet import cart_files
+        videos = {path for path in cart_files(SOURCE)[0] if path.endswith(".mods")}
+        bad += [f"survey.tsv has no row for {name}" for name in sorted(videos - seen)]
+    return states, bad
 
 
 def compare(regex, out, zoom, first):
