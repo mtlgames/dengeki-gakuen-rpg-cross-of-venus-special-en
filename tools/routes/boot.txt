@@ -1,0 +1,14 @@
+# Cold boot -> logos -> title -> menu -> New Game -> name entry (types one letter, START, Yes) -> opening
+900 -
+6 a
+200 -
+6 a
+350 -
+6 a
+40 -
+6 start
+60 -
+6 left
+30 -
+6 a
+500 -
