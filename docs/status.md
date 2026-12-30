@@ -2,23 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon, not started (phase 0 passed 2026-12-31). No build yet.
+- **Phase:** 2. Debug tool, not started (phase 1 passed 2026-12-31). No build yet.
 - **Done:**
-  - Phase 0 (setup): repo wired (hooks, `rom.sha1`, DeSmuME QA fork qa-6), `emu.py --selfcheck` ok, `tools/doctor_check.py` 10/10 PASS, in-session guard canary blocked. The boot route `tools/routes/boot.txt` (same as the base game's) goes title -> New Game -> name entry -> first dialogue.
-  - `rom/dengeki_sp.nds` is a hardlink to the original file name in `rom/`; every command uses the short name.
-- **Next:** phase 1. Start from the base game's repo, `../dengeki-gakuen-rpg-cross-of-venus-en` (docs/decisions.md D11; it had passed phase 5 on 2026-12-31 and may be further along): its `docs/re/`, `tools/pack.py`, `tools/text_formats.py`, `tools/gfx.py`. First comparison of the two dumps (whole files by SHA-1, archives not unpacked):
-
-  | | Base | Special |
-  |---|---|---|
-  | Header | `DENGEKI-RPG`, `CX9J` | `DENGEKIRPGSP`, `TPGJ` |
-  | ROM size | 128 MiB | 256 MiB |
-  | ARM9 | 759,192 B, no overlays | 517,204 B, 1 overlay |
-  | Files | 3,000 (126.6 MB) | 3,115 (204.8 MB) |
-
-  - By name: 234 files are identical, 2,764 have the same name but different bytes, 2 are only in the base game, 116 only in Special (many are `btl_ene_18_boss*.pack`).
-  - Addresses from the base game's notes don't apply: the ARM9 differs. Whether it is compressed is not checked, nor whether the `.pack`/LZSS, `.ifb`, `MOJI`, `.ebp`/`.bpg`/`.iba` formats carry over. Prove each one here.
-  - Measure how many Japanese lines match the base game's script before planning phase 6.
+  - Phase 0 (setup): repo wired (hooks, `rom.sha1`, DeSmuME QA fork qa-6), `emu.py --selfcheck` ok, `tools/doctor_check.py` 10/10 PASS, in-session guard canary blocked. Boot route `tools/routes/boot.txt` reaches first dialogue.
+  - Phase 1 (recon): full ROM, ARM9/OV0, archive, text, font, overlap, and graphics-text survey documented in `docs/re/` (`rom_map.md`, `text.md`, `graphics.md`, `README.md`):
+    - **ROM & code:** 256 MiB (`DENGEKIRPGSP` / `TPGJ`, NitroSDK 5.4, 59.27 MiB trailing pad). ARM9 is BLZ-compressed (`517,204` -> `907,384` B); **Overlay 0 (`OV0`)** is a DS Protect overlay at `0x021251a0..0x02127160`. Resident hook RAM goes in a 3rd autoload block at **`0x02127160`** (after `OV0`), updating only `OS_GetInitArenaLo` literal `0x020057f0`. `ndsrom.save` is already byte-identical.
+    - **Archives & compression:** 639/639 `.pack` files (17,285 inner files) unpack and recompress byte-for-byte with the same LZSS algorithm (ITCM `0x01ffa558`) once per-pack alignment is preserved (**341 packs @ 512 B**, **298 packs @ 32 B**, strict next boundary).
+    - **Text & fonts:** Same Shift-JIS + native 6 px ASCII engine (`NSC_Message` at `0x020a7704..0x020a7dcc`, `0x020a88f0..0x020a8968`, `newfont.bin` with 94/94 ASCII glyphs; `lcfont12.bin` and `jp.font` unused). 247 `.ifb` (9,623 non-ASCII), 671 `MOJI` (5,044 non-ASCII), 2 battle `.str` (470 rows), 18 ARM9 `.rodata` slots (`0x020d3164..0x020d32f5`, incl. duplicate `'は新しい技を習得しました'`), 6 banner slots; 0 unexpected kana hits elsewhere.
+    - **Base-game overlap:** ~89–90% of Special's non-Debug script matches `../dengeki-gakuen-rpg-cross-of-venus-en` verbatim (6,435/7,195 non-Debug `.ifb`, 3,304 text + 1,209 data / 5,044 `MOJI`, 454/470 battle `.str`, 16/16 ARM9); only ~1,222 non-Debug lines are new/changed.
+    - **Graphics & FMVs:** 11,441 `.iba`, 108 `.bpg`, 7 UI `.ebp` parse cleanly (0 errors); 1,261 3D map `.ebp` (`TEX4x4` `0x4444`) replace Base's 2D maps. Complete graphics-text survey done: 788/1,034 UI assets pixel-identical to Base, plus Special additions/changes catalogued (Special logos, 4-difficulty config `mn07_09_1..4`, Boss Select `mn31_00`, Scene Replay `mn24_02_1/2`, bottom HUD `mn09_01base2`, `Rpg_Map_MapName` duplicate `mapname09_00`/`10_00`, revamped Casino/MiniGames in `MiniGame_Sub1..3.pack` incl. `ダンプ`, 4 changed ability cards, removed Library Short Stories UI `mn21_01_05`/`mn22_bt*`/`mn26_*`). `opening.mods` upgraded to 30 fps; other 19 `.mods` byte-identical to Base.
+    - **Debug menu:** `Main_Debug.pack` has 16 classes (`DebugMenu`, `ChapterSelectStart`, `MAPSelectStart`, `BattleSelectStart`, `VoiceDebugTest`, etc.) and `System.pack::Main` still references `Main_Debug`.
+- **Next:** phase 2 (Debug tool). Port/adapt `tools/debug/warp.lua`, `tools/debug/scenes.tsv`, save cases, and the string viewer from `../dengeki-gakuen-rpg-cross-of-venus-en` to Special's RAM addresses (and check whether `Gakuen_Tanpen` / `bunsyou1..7.bin` is reachable in normal gameplay, plus inspect `opening.mods` via `VoiceDebugTest`). Run `scene_states.py regen` and pass `--sav-cases`.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - non-blocking: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`) is not checked, since this ran unattended; scripted input works.
-- **Machine load:** other projects' jobs can starve the emulator, which runs at idle priority (`docs/skill-gotchas.md`). `tools/doctor_check.py` therefore smokes through `tools/smoke_run.py`, which is `emu.py` with the emulator at normal priority. Tested on two cores shared with six busy processes: normal passed in 37 s, idle got 4 s of CPU and timed out at 65 s. Use it only for a single short gate run; everything else stays on `emu.py`.
+  - non-blocking: Dengeki Bunko light novel cover art thumbnails (`Main_Zukan_book{,2,3}.pack`, 258 covers) and Core/Unit card cover art (`Main_Zukan_card{2,3}.pack`, 114 cards) — default is to keep original Japanese book cover artwork.
+  - non-blocking: `.mods` FMVs (18 `warp*.mods` have baked-in Japanese keyword phrases; `opening.mods` has brief battle UI clips; no spoken dialogue) — default is to keep original `.mods` files (re-encoding requires a proprietary Mobiclip encoder).
+- **Machine load:** other projects' jobs can starve the emulator, which runs at idle priority (`docs/skill-gotchas.md`). `tools/doctor_check.py` therefore smokes through `tools/smoke_run.py` at normal priority. Use it only for a single short gate run; everything else stays on `emu.py`.

@@ -1,15 +1,16 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem (ROM map/archives/compression, text engine/fonts/pointers, graphics/FMVs). Every finding is
+marked with its verification level:
 
-- **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **verified** — proven by ARM9/ITCM disassembly, full-ROM parse/decompression/recompression with 0 errors, decoded
+  known strings, pixel-exact asset rendering, or visual contact-sheet + OCR inspection.
+- **guess** — inferred from patterns or not yet booted/tested in-game; promote to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the clean Japanese dump (`DENGEKIRPGSP` / `TPGJ`, SHA-1 in `rom.sha1`) unless noted otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [rom_map.md](rom_map.md) | Prior work, NDS header, BLZ ARM9, Overlay 0, autoload & free hook RAM, NitroFS diff vs Base, `.pack` (32/512 B alignment) & LZSS, `Main_Debug.pack` | verified |
+| [text.md](text.md) | Text containers (`.ifb`, `MOJI`, `.str`, ARM9 `.rodata`, DS banner), encoding, control codes, `newfont.bin` & `NSC_Message`, novel reader (`font15`/`font8`), name entry, Base-script overlap | verified |
+| [graphics.md](graphics.md) | `.ebp` (UI & 3D `TEX4x4`), `.bpg` (`BPG1`), `.iba` (`NSC_IBAPlayer`), complete Special graphics-text survey, duplicate assets, `.mods` FMVs | verified |
