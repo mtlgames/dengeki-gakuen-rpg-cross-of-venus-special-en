@@ -58,13 +58,13 @@ Main_Menu_Sub/mn07_b06.iba	0	3,2,42,15	#181000	pill	Easy	2,1,44,16
 Main_Menu_Sub/mn07_b07.iba	0	3,2,42,15	#181000	pill	Hard	2,1,44,16
 Main_Menu_Sub/mn07_b08.iba	0	6,2,68,15	#181000	pill	Default	4,1,72,16
 Main_Menu_Sub/mn07_b09.iba	0	6,2,68,15	#181000	pill	Custom	4,1,72,16
-Main_Menu|Main_System/ac01_name.iba	0	0,1,64,14	#181000	config_name	Misao Minakami	0,0,64,16
-Main_Menu|Main_System/bd01_name.iba	0	0,1,64,14	#181000	config_name	Dokuro	0,0,64,16
-Main_Menu|Main_System/id01_name.iba	0	0,1,64,14	#181000	config_name	Index	0,0,64,16
-Main_Menu|Main_System/id09_name.iba	0	0,1,64,14	#181000	config_name	Mikoto Misaka	0,0,64,16
-Main_Menu|Main_System/is01_name.iba	0	0,1,64,14	#181000	config_name	Kana Iriya	0,0,64,16
-Main_Menu|Main_System/kt01_name.iba	0	0,1,64,14	#181000	config_name	Kino	0,0,64,16
-Main_Menu|Main_System/nh01_name.iba	0	0,1,64,14	#181000	config_name	Haruka Nogizaka	0,0,64,16
-Main_Menu/or01_name.iba	0	0,1,64,14	#181000	config_name	Dengeki	0,0,64,16
-Main_Menu|Main_System/ss01_name.iba	0	0,1,64,14	#181000	config_name	Shana	0,0,64,16
-Main_Menu|Main_System/td01_name.iba	0	0,1,64,14	#181000	config_name	Taiga Aisaka	0,0,64,16
+Main_Menu|Main_System/ac01_name.iba	0	0,1,64,14	#181000	config_name	Misao Minakami	3,0,58,16
+Main_Menu|Main_System/bd01_name.iba	0	0,1,64,14	#181000	config_name	Dokuro	3,0,58,16
+Main_Menu|Main_System/id01_name.iba	0	0,1,64,14	#181000	config_name	Index	3,0,58,16
+Main_Menu|Main_System/id09_name.iba	0	0,1,64,14	#181000	config_name	Mikoto Misaka	3,0,58,16
+Main_Menu|Main_System/is01_name.iba	0	0,1,64,14	#181000	config_name	Kana Iriya	3,0,58,16
+Main_Menu|Main_System/kt01_name.iba	0	0,1,64,14	#181000	config_name	Kino	3,0,58,16
+Main_Menu|Main_System/nh01_name.iba	0	0,1,64,14	#181000	config_name	Haruka Nogizaka	3,0,58,16
+Main_Menu/or01_name.iba	0	0,1,64,14	#181000	config_name	Dengeki	3,0,58,16
+Main_Menu|Main_System/ss01_name.iba	0	0,1,64,14	#181000	config_name	Shana	3,0,58,16
+Main_Menu|Main_System/td01_name.iba	0	0,1,64,14	#181000	config_name	Taiga Aisaka	3,0,58,16

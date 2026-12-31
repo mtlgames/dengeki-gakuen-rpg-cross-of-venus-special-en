@@ -1068,7 +1068,7 @@ M01066	Main_Zukan	CH_01.bin		4	0x9d	6	0x18		NODATA		data
 M01067	Main_Zukan	CH_01.bin		5	0xa4	6	0x1c		NODATA		data
 M01068	Main_Zukan	CH_02.bin		0	0x20	14	0x8	character	春日井　キズナ	Kizuna Kasugai	text
 M01069	Main_Zukan	CH_02.bin		1	0x2f	10	0xc	series	オリジナル	Original	text
-M01070	Main_Zukan	CH_02.bin		2	0x3a	112	0x10	profile	電撃学園に通う高校２<BR>年生。主人公の幼なじ<BR>み。図書委員長を務め<BR>るほどの読書好き。<BR>電撃文庫のファン。	Second-year at Dengeki Gakuen. The hero's childhood friend. Library committee head, bookworm and Dengeki Bunko fan.	text
+M01070	Main_Zukan	CH_02.bin		2	0x3a	112	0x10	profile	電撃学園に通う高校２<BR>年生。主人公の幼なじ<BR>み。図書委員長を務め<BR>るほどの読書好き。<BR>電撃文庫のファン。	2nd-year at Dengeki Gakuen. The hero's childhood friend. Library committee head, bookworm and Dengeki Bunko fan.	text
 M01071	Main_Zukan	CH_02.bin		3	0xab	12	0x14		or03_zkn.iba		data
 M01072	Main_Zukan	CH_02.bin		4	0xb8	10	0x18		SCH_02.bin		data
 M01073	Main_Zukan	CH_02.bin		5	0xc3	6	0x1c		NODATA		data

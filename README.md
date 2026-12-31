@@ -34,6 +34,7 @@ Apply the patch to (or build from) a clean Japanese dump of **Dengeki Gakuen RPG
 - **Known issues:**
   - Ten encyclopedia book covers (`gyaruge-`, `earieru`, `sizunosanntokono`, `rinngu-rinnku`, `twuittiseru`, `kurenaihakurenai`, `nekomimito-sann`, `natuki`, `egcombat`, `mizutama`) show flat-colour repairs beside the English title where Japanese lettering overlapped background art.
   - Three tiny convention posters on the Chapter 14 3D map (`Rpg_Map_Map014`) had illegible original lettering and carry fitting English titles (`SUMMER GIRLS`, `Bunny & Bear`, `LOVE`).
+  - Hand-drawn manga sound-effect art (`ゴロゴロピ～♪`) painted over Sabato's uniform in the Chapter 5 event CG illustration is left intact to avoid damaging the artwork.
   - The unreachable developer menu (`Main_Debug.pack`) and unused short-story pages removed from Special are left in Japanese.
   - Honorifics (`-san`, `-kun`, `-chan`, `-sama`, `-sensei`) are kept with Western name order, encyclopedia tabs retain the game's `A, Ka, Sa, Ta, Na, Ha, Ma, Ya, Ra, Wa` data order, the fourth difficulty is named *Dengeki*, and Chapter 6's title intentionally reads *Something-or-Other Tiger* to avoid spoiling its floor puzzle.
 

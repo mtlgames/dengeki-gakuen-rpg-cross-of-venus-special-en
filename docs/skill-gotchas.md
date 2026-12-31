@@ -26,3 +26,4 @@ Rough edges met while running the `translate-retro-game` skill on this project, 
 
 - **`references/translation.md` §Story pass** A reviewer reading one chapter at a time reports a rule broken in many places (a villain gendered before the reveal) a few lines per round, so the rounds repeat. After the first such finding, search every chapter for the pattern and fix all of them before the next run.
 - **`references/emulator-qa.md` §Debug tool** A warp script that queues its own presses didn't reach its scene when `emu.py --route` was given too (the run stayed on the title). Load the scene's savestate with `--state-in` and play the route from there.
+- **`assets/release.py`** `release.py --version X.Y` refuses to overwrite existing files in `release/` without `--force`, so a `docs/status.json` phase-9 `check` that a harness re-runs after the zip exists must include `--force`.

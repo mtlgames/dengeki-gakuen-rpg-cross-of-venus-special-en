@@ -5,5 +5,5 @@ config_gold	FiraSansCondensed-Bold.ttf	13	#b89038	-	c	0.75	12	0
 config_dim	FiraSansCondensed-Bold.ttf	13	#705830	-	c	0.8	12	0
 config_lines	FiraSansCondensed-Bold.ttf	11	#ffffff	-	l	0.73	12	0
 config_body	FiraSansCondensed-Bold.ttf	11	#ffffff	-	c	0.7	11	0
-config_name	FiraSansCondensed-Bold.ttf	13	#ffffff	-	c	0.68	12	0
+config_name	FiraSansCondensed-Bold.ttf	12	#ffffff	-	c	0.58	12	0
 config_btn	FiraSansCondensed-Bold.ttf	14	#ffffff-#c8c8c8	#222222@1/1	c	0.72	13	0
