@@ -73,8 +73,8 @@ def banner(data, edits):
     return out
 
 
-def member(data, edits, full):
-    kind = edits[0][0]["id"][0]
+def member(data, edits, full, patched):
+    kind = edits[0][0]["id"][0] if edits else "I"
     if kind == "I":
         items = fmt.read_ifb(data)
         for row, value in edits:
@@ -84,7 +84,8 @@ def member(data, edits, full):
                 raise ValueError(row["id"])
             cls.strings[int(row["slot"])] = value
         for cls in items if full else ():
-            keyboard.patch_class(cls)
+            if keyboard.patch_class(cls):
+                patched.append(cls.name.decode("cp932"))
         return fmt.write_ifb(items)
     if kind == "M":
         items = fmt.read_moji(data)
@@ -110,16 +111,17 @@ def archive(job):
                 entries[j] = name, redraw(name, block, recipes.pop(name))
         if recipes:
             raise ValueError(f"missing pictures {list(recipes)}")
+    patched = []
     for j, (name, block) in enumerate(entries):
         if name in changes:
-            entries[j] = name, member(block, changes.pop(name), full)
+            entries[j] = name, member(block, changes.pop(name), full, patched)
         elif full and name == "mojitrans.bin":
             entries[j] = name, fmt.write_moji([keyboard.table()])
     if changes:
         raise ValueError(f"missing members {list(changes)}")
     out = pack_archive(entries, alignment)
     compare(f"pack {i}", entries, unpack_archive(out))
-    return i, out
+    return i, out, patched
 
 
 def insert(values, full=False):
@@ -142,6 +144,8 @@ def insert(values, full=False):
     arm = bytearray(codeCompression.decompress(rom.arm9))
     if full:
         keyboard.patch_arm(arm)
+        for key in keyboard.MEMBERS:
+            groups.setdefault(key, [])
     jobs = defaultdict(dict)
     for (stem, name), changes in groups.items():
         if stem:
@@ -171,7 +175,11 @@ def insert(values, full=False):
                 art[rom.filenames.idOf(f"data/{stem}.pack")][name] = ops
     tasks = sorted(((i, bytes(rom.files[i]), jobs.get(i, {}), art.get(i, {}), full) for i in {*jobs, *art}),
                    key=lambda x: -len(x[1]))
+    patched = []
     with ProcessPoolExecutor(4) as pool:
-        for i, data in pool.map(archive, tasks):
+        for i, data, names in pool.map(archive, tasks):
             rom.files[i] = data
+            patched += names
+    if full and sorted(patched) != sorted(keyboard.SCRIPTS):
+        raise ValueError(f"script classes patched {sorted(patched)}, not {sorted(keyboard.SCRIPTS)}")
     return ndsrom.save(rom, original)

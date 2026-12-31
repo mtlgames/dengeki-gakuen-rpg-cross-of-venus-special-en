@@ -18,7 +18,7 @@ The game has two on-screen keyboards: the name entry (`Main_Menu` class `Menu_Na
 ## English build
 - Letters are one byte (half width). Page 1 is ABC order, page 2 QWERTY; both have all letters. `< > % \` are left out:
   the message box reads them as codes.
-- Names: 8 letters, 10 px apart on the entry screen, 8 px on the plate.
+- Names: 8 letters, 10 px apart on the entry screen, 7 px on the 64×16 plate (centred at columns 4..59, clearing the 3-pixel panel frame).
 - Passwords: 13 letters. `transMoji8` writes the first letter of each word as a capital and the rest small, so any case
   matches. The map scripts compare with `Meioutei`, `Asura Machina`/`Asuramachina`, `Belial Doll`/`Belialdoll`.
 - Saves: codes 6-8 plus one go into the three spare bytes of word 2. Zero there means a save from the Japanese game:

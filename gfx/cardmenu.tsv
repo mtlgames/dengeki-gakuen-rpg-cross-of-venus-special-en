@@ -48,7 +48,7 @@ CardMenu/mn12_02d2.iba	0	132,1,88,14	flat	label	Ability Card	132,1,88,14
 CardMenu/mn12_02d2.iba	0	139,42,30,14	flat	label	Grow	134,42,40,14
 CardMenu/mn12_01.iba	*	2,2,42,17	rows	cardmenu_btn	List	3,3,42,16
 CardMenu/mn12_02.iba	*	2,2,42,17	rows	cardmenu_btn	Create	3,3,42,16
-CardMenu/mn12_03.iba	*	2,2,42,17	rows	cardmenu_btn	Grow	3,3,42,16
+CardMenu/mn12_03.iba	*	2,2,42,17	rows	cardmenu_btn	Grow	11,3,26,16
 CardMenu/mn12_04.iba	*	2,2,42,17	rows	cardmenu_btn	Deck	3,3,42,16
 CardMenu/mn12_02_01.iba	0	14,4,36,16	flat	label	Create	8,4,48,16
 CardMenu/mn12_03_02.iba	0	14,4,36,16	flat	label	Grow	8,4,48,16

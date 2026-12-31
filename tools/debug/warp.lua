@@ -256,6 +256,14 @@ local function set_gd_str(fields, name, str)
   return true
 end
 
+local function set_pl_pos(fields, x, z, v)
+  set_gd_int(fields, "m_GD_positionX", x)
+  set_gd_int(fields, "m_GD_positionZ", z)
+  set_gd_int(fields, "m_GD_positionV", v or 0)
+  set_gd_int(fields, "m_GD_mapID_old", 0xFFFFFFFF)
+  set_gd_int(fields, "m_GD_areaID_old", 0xFFFFFFFF)
+end
+
 local function setup_boss_rush(fields)
   unlock_all(fields)
   set_gd_int(fields, "m_GD_chapterID", 0)
@@ -383,6 +391,7 @@ local SCENES = {
   library        = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(1, 2) end },
   bookshelf      = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(1, 2); wait(120); tap("down", 1, 16); tap("a", 1, 40) end },
   tutorials      = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(1, 2); wait(120); tap("a", 1, 60); tap("down", 1, 16); tap("a", 1, 90); tap("a", 1, 40) end },
+  tutorials_dir  = { boot = "Gakuen_Tutorial", setup = unlock_all },
   shop_item      = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(3, 0) end },
   shop_card      = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(3, 1) end },
   casino         = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(2, 4) end },
@@ -392,6 +401,7 @@ local SCENES = {
   minigame_4     = { boot = "MiniGame_004", setup = unlock_all },
   boss_rush      = { boot = "Walk", setup = setup_boss_rush, queue = function() wait(220); tap("a", 2, 45) end },
   travel         = { boot = "Walk", setup = setup_travel, queue = function() wait(230); tap("a", 2, 60) end },
+  movie_viewer   = { boot = "DebugMenu", queue = function() queue_debug_pick(1, 1) end },
 
   -- === All 4 Zukan screens (unlocked + opening an entry; zukan_char also shows Scene Replay) ===
   zukan_book     = { boot = "DebugMenu", setup = unlock_all, queue = function() queue_debug_pick(1, 2); wait(120); tap("down", 2, 16); tap("a", 1, 60); tap("a", 1, 100); tap("a", 1, 60); tap("a", 1, 50); tap("a", 1, 40) end },
@@ -407,6 +417,16 @@ local SCENES = {
   -- === Maps (3D field) ===
   map_school     = { boot = "DebugMenu", queue = function() queue_map(0, 0) end },
   map_ch01       = { boot = "DebugMenu", queue = function() queue_map(1, 0) end },
+  map_ch01_gate    = { boot = "Walk", setup = function(f) unlock_all(f); set_gd_int(f, "m_GD_chapterID", 1); set_gd_int(f, "m_GD_mapID", 1); set_gd_int(f, "m_GD_areaID", 0); set_pl_pos(f, 700, 460, 0) end },
+  map_ch05_plates  = { boot = "Walk", setup = function(f) unlock_all(f); set_gd_int(f, "m_GD_chapterID", 5); set_gd_int(f, "m_GD_mapID", 5); set_gd_int(f, "m_GD_areaID", 7); set_pl_pos(f, 1160, 440, 0) end },
+  map_ch06_floor   = { boot = "Walk", setup = function(f) unlock_all(f); set_gd_int(f, "m_GD_chapterID", 6); set_gd_int(f, "m_GD_mapID", 6); set_gd_int(f, "m_GD_areaID", 1); set_pl_pos(f, 860, 740, 0) end },
+  map_ch07_pw      = { boot = "Walk", setup = function(f) unlock_all(f); set_gd_int(f, "m_GD_chapterID", 7); set_gd_int(f, "m_GD_mapID", 7); set_gd_int(f, "m_GD_areaID", 1); set_gd_flag_bit(f, 700); set_gd_flag_bit(f, 750); set_gd_flag_bit(f, 753); set_gd_str(f, "m_GD_ReserveEvent", "PASSWORD") end },
+  map_ch09_fest    = { boot = "Walk", setup = function(f) unlock_all(f); set_gd_int(f, "m_GD_chapterID", 9); set_gd_int(f, "m_GD_mapID", 9); set_gd_int(f, "m_GD_areaID", 10); set_pl_pos(f, 550, 1100, 0) end },
+  map_ch09_posters = { boot = "Walk", setup = function(f) unlock_all(f); set_gd_int(f, "m_GD_chapterID", 9); set_gd_int(f, "m_GD_mapID", 9); set_gd_int(f, "m_GD_areaID", 40); set_pl_pos(f, 1570, 1200, 0) end },
+  map_ch14_comiket = { boot = "Walk", setup = function(f) unlock_all(f); set_gd_int(f, "m_GD_chapterID", 14); set_gd_int(f, "m_GD_mapID", 14); set_gd_int(f, "m_GD_areaID", 3); set_pl_pos(f, 700, 700, 0) end },
+  errand_horo      = { boot = "Walk", setup = function(f) set_gd_int(f, "m_GD_chapterID", 0); set_gd_int(f, "m_GD_mapID", 0); set_gd_int(f, "m_GD_areaID", 2); set_gd_int(f, "m_GD_ClearChapter", 6); set_gd_flag_bit(f, 2046); set_gd_str(f, "m_GD_ReserveEvent", "KAIWA_HORO") end },
+  errand_firo      = { boot = "Walk", setup = function(f) set_gd_int(f, "m_GD_chapterID", 0); set_gd_int(f, "m_GD_mapID", 0); set_gd_int(f, "m_GD_areaID", 8); set_gd_int(f, "m_GD_ClearChapter", 10); set_gd_str(f, "m_GD_ReserveEvent", "KAIWA_FIRO") end },
+  errand_misaka    = { boot = "Walk", setup = function(f) set_gd_int(f, "m_GD_chapterID", 0); set_gd_int(f, "m_GD_mapID", 0); set_gd_int(f, "m_GD_areaID", 4); set_gd_int(f, "m_GD_ClearChapter", 10); set_gd_str(f, "m_GD_ReserveEvent", "KAIWA_MISAKA") end },
 
   -- === All 16 Main Chapters + 3 S-Chapters ===
   ch01           = { boot = "DebugMenu", queue = function() queue_chapter(0, 0) end },
@@ -523,6 +543,16 @@ L.on_frame(function(n)
       if sc.setup then sc.setup(fields) end
       if PARTY then
         set_gd_int(fields, "m_GD_Party_Member", 0x7ff)
+      end
+      if PLAYER then
+        local aid = gd_int(fields, "m_GD_PlayerNameCode")
+        local aptr = hptr(ADDR_ARR_TABLE + aid * 4)
+        local alen = u32(ADDR_ARR_LEN + aid * 4)
+        if aptr == 0 or alen < #PLAYER then error("warp.lua: no name array (len=" .. tostring(alen) .. ")") end
+        for i, code in ipairs(PLAYER) do
+          w32(aptr + (i - 1) * 8, 0)
+          w32(aptr + (i - 1) * 8 + 4, code)
+        end
       end
       local ok, err = set_scene_stack(fields, sc.boot, sc.ev or sc.boot, sc.ev_int)
       if not ok then error("warp.lua: set_scene_stack(" .. sc.boot .. ") failed: " .. tostring(err)) end

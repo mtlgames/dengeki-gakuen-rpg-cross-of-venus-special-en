@@ -84,10 +84,14 @@ def max_lines(box, jp=""):
     return height
 
 
+def narrow_limit(box):
+    return narrow.SPEAKER_CAP if box == "speaker" else cap(box, 0)
+
+
 def narrowed(box, text):
     """A name too wide for its list in the normal letters, but not in the narrow ones of tools/narrow.py."""
-    return (box in narrow.NAMES and HARD not in text and cells(text) > cap(box, 0)
-            and narrow.fitted(text, 6*cap(box, 0)) is not None)
+    return (box in narrow.NAMES and HARD not in text and cells(text) > narrow_limit(box)
+            and narrow.fitted(text, 6*narrow_limit(box)) is not None)
 
 
 def wrap(box, text):
@@ -105,8 +109,8 @@ def wrap(box, text):
             else:
                 cur = trial
         lines.append(cur)
-        # an orphaned last word pulls its neighbour down
-        if cells(cur) < 6 and " " not in cur and len(lines) > first + 1 and lines[-2].count(" ") > 1:
+        # any single-word last line pulls its neighbour down when it fits
+        if " " not in cur and len(lines) > first + 1 and lines[-2].count(" ") > 1:
             head, _, word = lines[-2].rpartition(" ")
             if head.strip() and cells(word + " " + cur) <= cap(box, len(lines) - 1):
                 lines[-2:] = [head, word + " " + cur]
@@ -139,7 +143,7 @@ def encode(row, text, box=None):
         return "\n".join(lines).encode("ascii")
     out = re.match(r"(?:<SE[01]>)?", row["jp"])[0].encode()
     if narrowed(box, text):
-        return out + narrow.encode(text, 6*cap(box, 0))
+        return out + narrow.encode(text, 6*narrow_limit(box))
     body = "<BR>".join(lines)
     at = 0
     for m in CODE.finditer(body):

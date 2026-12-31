@@ -79,11 +79,15 @@ local function load_strings()
     for line in f:lines() do
       line = line:gsub("\r$", "")
       if line ~= "" and line:sub(1, 1) ~= "#" then
-        local id, hex = line:match("^([^\t]+)\t(%x+)$")
+        local id, hid, hex = line:match("^([^\t]+)\t(%x+)\t(%x+)$")
+        if not id then
+          id, hex = line:match("^([^\t]+)\t(%x+)$")
+          hid = id
+        end
         if id and hex then
           idx = idx + 1
           if (not FROM or idx >= FROM) and (not TO or idx <= TO) then
-            list[#list + 1] = { id = id, bytes = from_hex(hex) }
+            list[#list + 1] = { id = id, hid = hid, bytes = from_hex(hex) }
           end
         end
       end
@@ -237,7 +241,7 @@ L.on_exec(PC_CHANGE_MSG, function()
   if not sid then return end
   w32(r5 + 4, sid)   -- swap string argument
   w32(r5 + 12, 0)    -- instant draw speed (no_wait = 1)
-  L.log("TEXT " .. item.id)
+  L.log("TEXT " .. (item.hid or item.id))
   pending_shot = { idx = cur_idx, id = item.id }
   shot_wait = hold_frames
   advancing = false
@@ -247,21 +251,36 @@ end)
 
 L.on_frame(function(n)
   if finished then return end
-  if not state_saved and current_sys_is_talk() and L.save_state then
-    L.save_state("msgview_loop.dst")
-    state_saved = true
-    L.log("MSGVIEW_LOOP_STATE frame " .. n)
-  end
   if pending_shot then
     shot_wait = shot_wait - 1
     if shot_wait <= 0 then
-      local safe = pending_shot.id:gsub("[^%w_%-]", "_")
-      L.shot(string.format("m%04d_%s.png", pending_shot.idx, safe))
+      if not NO_SHOTS then
+        local safe = pending_shot.id:gsub("[^%w_%-]", "_")
+        L.shot(string.format("m%04d_%s.png", pending_shot.idx, safe))
+      end
+      local was_first = (pending_shot.idx == 1)
       pending_shot = nil
       if cur_idx > #items then
         finished = true
         L.log("MSGVIEW_DONE count=" .. #items .. " frame " .. n)
         L.stop()
+      elseif was_first and not state_saved and L.save_state then
+        -- Save right when box #1 is waiting for A -> pressing A draws box #2 in ~5 frames!
+        L.save_state("msgview_loop.dst")
+        state_saved = true
+        L.log("MSGVIEW_LOOP_STATE frame " .. n)
+        L.press("a", 3)
+        L.press("-", 6)
+        advancing = true
+        idle_after_advance = 0
+      elseif state_saved and FAST_LOOP and L.load_state then
+        -- Rewind straight back to box #1 ready-for-A -> ~10 frames per string instead of 130!
+        scratch_id = nil
+        L.load_state("msgview_loop.dst")
+        L.press("a", 3)
+        L.press("-", 6)
+        advancing = true
+        idle_after_advance = 0
       else
         L.press("a", 4)
         L.press("-", 12)
@@ -271,16 +290,19 @@ L.on_frame(function(n)
     end
   elseif advancing then
     idle_after_advance = idle_after_advance + 1
-    if idle_after_advance % 20 == 0 then
-      L.press("a", 4)
-      L.press("-", 10)
+    if idle_after_advance % 12 == 0 then
+      L.press("a", 3)
+      L.press("-", 6)
     end
-    if idle_after_advance >= 90 and state_saved and L.load_state then
+    if idle_after_advance >= 60 and state_saved and L.load_state then
       L.log("MSGVIEW_REWIND at idx=" .. cur_idx .. " frame " .. n)
       scratch_id = nil
       advancing = false
       idle_after_advance = 0
       L.load_state("msgview_loop.dst")
+      L.press("a", 3)
+      L.press("-", 6)
+      advancing = true
     end
   end
 end)

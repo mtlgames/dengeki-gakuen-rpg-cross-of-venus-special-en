@@ -10449,7 +10449,7 @@ I10447	Main_Menu	script.ifb	14:Menu_SaveLoad	70	0x9a3c	11			getKeyState		data
 I10448	Main_Menu	script.ifb	14:Menu_SaveLoad	71	0x9a49	9			se_cancel		data
 I10449	Main_Menu	script.ifb	14:Menu_SaveLoad	72	0x9a54	9			se_accept		data
 I10450	Main_Menu	script.ifb	14:Menu_SaveLoad	73	0x9a5f	12			Menu_Warning		data
-I10451	Main_Menu	script.ifb	14:Menu_SaveLoad	74	0x9a6d	8		Menu_SaveLoad	スロット	Slot	text
+I10451	Main_Menu	script.ifb	14:Menu_SaveLoad	74	0x9a6d	8		Menu_SaveLoad	スロット	Slot 	text
 I10452	Main_Menu	script.ifb	14:Menu_SaveLoad	75	0x9a77	18		Menu_SaveLoad	をロードしますか？	: load this data?	text
 I10453	Main_Menu	script.ifb	14:Menu_SaveLoad	76	0x9a8b	8			loadData		data
 I10454	Main_Menu	script.ifb	14:Menu_SaveLoad	77	0x9a95	19			load data return = 		data
@@ -13314,7 +13314,7 @@ I13312	MiniGame	script.ifb	11:MiniGame_004	85	0x86ce	5			m_api		data
 I13313	MiniGame	script.ifb	11:MiniGame_004	86	0x86d5	11			getKeyState		data
 I13314	MiniGame	script.ifb	11:MiniGame_004	87	0x86e2	13			data/sy01.adx		data
 I13315	MiniGame	script.ifb	11:MiniGame_004	88	0x86f1	7			_playSE		data
-I13316	MiniGame	script.ifb	11:MiniGame_004	89	0x86fa	9		MiniGame_004	コインを 	Bet	text
+I13316	MiniGame	script.ifb	11:MiniGame_004	89	0x86fa	9		MiniGame_004	コインを 	Bet 	text
 I13317	MiniGame	script.ifb	11:MiniGame_004	90	0x8705	15		MiniGame_004	 枚賭けますか？	 coins?	text
 I13318	MiniGame	script.ifb	11:MiniGame_004	91	0x8716	14			yes_no_message		data
 I13319	MiniGame	script.ifb	11:MiniGame_004	92	0x8726	13			data/sy03.adx		data
@@ -44539,7 +44539,7 @@ I44537	System	script.ifb	0:Base	215	0x793	10		speaker	チャパティ	Chapati	te
 I44538	System	script.ifb	0:Base	216	0x79f	4		speaker	ヤン	Yan	text
 I44539	System	script.ifb	0:Base	217	0x7a5	4		speaker	天功	Tenko	text
 I44540	System	script.ifb	0:Base	218	0x7ab	10		speaker	キーヨ星人	Alien Kiyo	text
-I44541	System	script.ifb	0:Base	219	0x7b7	12		speaker	すたぁ◆天功	Star◆Tenkou	text
+I44541	System	script.ifb	0:Base	219	0x7b7	12		speaker	すたぁ◆天功	Star◆Tenko	text
 I44542	System	script.ifb	0:Base	220	0x7c5	12		speaker	ＭＡＳＡＫＯ	MASAKO	text
 I44543	System	script.ifb	0:Base	221	0x7d3	16		speaker	よしおストライプ	Yoshio Stripe	text
 I44544	System	script.ifb	0:Base	222	0x7e5	4		speaker	学生	Student	text

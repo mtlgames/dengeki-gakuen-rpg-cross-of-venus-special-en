@@ -34,13 +34,13 @@ Main_Menu/map_menu.iba	0	6,157,82,26	#181000	config_lines	Move Character\nSelect
 Main_Menu/map_menu.iba	0	107,143,140,12	#dead31	header	B Button
 Main_Menu/map_menu.iba	0	107,157,140,26	#181000	config_lines	Cancel\n(Hold + D-Pad) Dash	109,158,137,25
 Main_Menu_Sub/mn06_00.iba	0	17,5,74,15	rows	title	Controls	16,4,74,18
-Main_Menu_Sub/mn06_00.iba	0	42,52,70,14	#181000	config_gold	Attack/Strong Attack	23,52,104,14
+Main_Menu_Sub/mn06_00.iba	0	42,52,70,14	#181000	config_gold	Attack / Strong	28,52,94,14
 Main_Menu_Sub/mn06_00.iba	0	56,76,40,14	#181000	config_gold	Special Moves	23,76,104,14
 Main_Menu_Sub/mn06_00.iba	0	62,100,28,14	#181000	config_gold	Guard	23,100,104,14
 Main_Menu_Sub/mn06_00.iba	0	44,124,64,14	#181000	config_gold	Switch Characters	23,124,104,14
 Main_Menu_Sub/mn06_00.iba	0	30,150,93,13	#181000	config_gold	Reset to Default	23,150,104,14
 Main_Menu_Sub/mn06_00.iba	0	156,150,52,13	#181000	config_gold	Done	136,150,96,14
-Main_Menu_Sub/mn06_01.iba	*	18,2,68,19	rows	config_btn	Attack/Strong Attack	4,2,96,19
+Main_Menu_Sub/mn06_01.iba	*	18,2,68,19	rows	config_btn	Attack / Strong	17,2,70,19
 Main_Menu_Sub/mn06_02.iba	*	32,2,40,19	rows	config_btn	Special Moves	12,2,80,19
 Main_Menu_Sub/mn06_03.iba	*	38,2,30,19	rows	config_btn	Guard	12,2,80,19
 Main_Menu_Sub/mn06_04.iba	*	20,2,64,19	rows	config_btn	Switch Characters	10,2,84,19

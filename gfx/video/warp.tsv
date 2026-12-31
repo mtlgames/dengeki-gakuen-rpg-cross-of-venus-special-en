@@ -31,7 +31,7 @@
 05	phrase	3	27	24	An angel\nfrom the future
 05	phrase	27	51	25	The magic bat\nExcalibolg
 05	phrase	51	75	20	Angels' Council for\nGuarding the Divine Realm\nLulutie
-05	scroll	73	104	84	Pipirupirupirupipirupi~♪
+05	scroll	73	102	72	Pipirupirupirupipirupi~♪
 06	title			fira 54 #fff03c-#ffd018 #d8280c:3	Toradora!
 06	phrase	3	23	22	Official height: 145 cm\nTemper: ferocious
 06	phrase	20	39	22	Big appetite\nRough-edged maiden in love
@@ -82,19 +82,19 @@
 15	phrase	37	58	24	The Crimson Lord\nFriagne the Hunter
 15	phrase	56	75	22	The Treasure Tool\nthat kills Flame Haze
 15	final	72	104	38	Trigger Happy
-17_bk	title			bold 56 #d02030-#900818	BACCANO!
+17_bk	title			bold 40 #d02030-#900818	BACCANO!
 17_bk	title			fira 20 #ff8c3c-#e0501c #6a1c0c:1.2	1931 Express
 17_bk	title			fira 16 #a02818	The Grand Punk Railroad
 17_bk	phrase	3	21	23	Prohibition-era America\nNY
 17_bk	phrase	18	37	23	A ruckus erupts\n(Baccano)
 17_bk	phrase	35	54	25	The Martillo Family
 17_bk	phrase	52	70	25	Its young member\nFiro
-17_bk	phrase	68	86	25	Homunculus\nEnnis
+17_bk	phrase	68	86	20	Homunculus\nEnnis
 17_bk	final	84	104	28	Alchemists\nA Demon Summoned\nThe Liquor of Immortality
 17_ik	title			fira 50 #f08c98-#d85068 #5a141e:2.6	Inukami!
-17_ik	phrase	3	21	24	Heir to a line of\ninugami tamers, but...
+17_ik	phrase	3	21	18	Heir to a line\nof inukami tamers,\nbut...
 17_ik	phrase	20	39	25	The family failure\nKeita Kawahira
-17_ik	phrase	37	58	25	A beautiful\ninugami, but...
+17_ik	phrase	37	58	25	A beautiful\ninukami, but...
 17_ik	phrase	56	75	24	The clan's greatest\nproblem child\nYoko
 17_ik	final	72	104	28	The Night of the Pact\nThat Binds Master\nand Servant
 17_ok	title			bold 40 #2c2c2c-#0c0c0c	Spice and Wolf
@@ -103,4 +103,4 @@
 17_ok	phrase	20	39	24	Harvest god of the wheat\nHolo the Wisewolf
 17_ok	phrase	37	58	24	A traveling merchant\ndreaming of his own shop
 17_ok	phrase	56	75	27	Kraft Lawrence
-17_ok	final	72	104	28	Harvest Festival Night,\nWhen Their Journey\nBegins
+17_ok	final	72	104	20	Harvest Festival\nNight, When Their\nJourney Begins

@@ -26,7 +26,7 @@ STORY = ROOT / "work/qa/story"
 MANIFEST, VERDICTS, REPORTS = STORY / "manifest.tsv", STORY / "verdicts", STORY / "reports"
 DECLINED = ROOT / "docs/story-declined.md"  # suggestions turned down, with the reason
 POLISH = ROOT / "docs/polish.md"
-AGENT = "antigravity:gemini-4-neon-high"  # docs/decisions.md D12
+AGENT = "claude:claude-sonnet-5-6"  # docs/decisions.md D13
 PY = [sys.executable, "-X", "utf8"]
 BLOCK = re.compile(r"^#+ Fixes\s*\n+```\w*\n(.*?)^```", re.S | re.M)
 

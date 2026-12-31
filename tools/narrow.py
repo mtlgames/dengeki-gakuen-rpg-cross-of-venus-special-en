@@ -10,7 +10,8 @@ from functools import lru_cache
 from pathlib import Path
 import sys
 
-NAMES = {"CardList", "shop-name", "books", "battle-name", "battle-Item"}  # boxes that may use it, one line each
+NAMES = {"CardList", "shop-name", "books", "battle-name", "battle-Item", "speaker"}  # boxes that may use it, one line each
+SPEAKER_CAP = 14  # event cutscenes (e.g. Baccano!) have an 84 px interior nameplate
 ROWS = 12
 # Letters that don't survive losing the middle columns of the 5-pixel game letter. Rows from the top, 12 at most.
 DRAWN = {
@@ -109,8 +110,9 @@ def codes():
     for row in rows():
         used.update(row["jp"], row["en"])
         box = group(row) if row["kind"] != "data" else None
-        if box in NAMES and cells(row["en"]) > cap(box, 0):
-            wanted.update(dict.fromkeys(fitted(row["en"], 6*cap(box, 0)) or ()))
+        limit = SPEAKER_CAP if box == "speaker" else (cap(box, 0) if box in NAMES else 0)
+        if box in NAMES and cells(row["en"]) > limit:
+            wanted.update(dict.fromkeys(fitted(row["en"], 6*limit) or ()))
     free = (bytes((a, b)) for a in (*range(0x99, 0xA0), *range(0xE0, 0xEA)) for b in (*range(0x40, 0x7F), *range(0x80, 0xFD)))
     free = [code for code in free if code.decode("cp932", "replace") not in used and 0x5C not in code]
     if len(wanted) > len(free):
@@ -138,8 +140,9 @@ def main(argv):
     names = {}
     for row in rows():
         box = group(row) if row["kind"] != "data" else None
-        if box in NAMES and cells(row["en"]) > cap(box, 0):
-            names[box, row["en"]] = cap(box, 0) * 6
+        limit = SPEAKER_CAP if box == "speaker" else (cap(box, 0) if box in NAMES else 0)
+        if box in NAMES and cells(row["en"]) > limit:
+            names[box, row["en"]] = limit * 6
     image = Image.new("RGB", (640, 40*len(names) + 10), "#203050")
     pen = ImageDraw.Draw(image)
     for n, ((box, text), width) in enumerate(sorted(names.items())):

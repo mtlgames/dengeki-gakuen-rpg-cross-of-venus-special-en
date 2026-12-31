@@ -118,6 +118,14 @@ def unpack_slot(buf: bytes | bytearray, slot_num: int) -> tuple[bytearray, list[
     rtc, = struct.unpack_from("<Q", raw, 0x18)
     f1, f2, f3, f4 = struct.unpack_from("<IIII", raw, 0x20)
     words = list(struct.unpack_from("<400I", raw, HEADER_SIZE))
+    if f2 >> 8:
+        name_codes = [
+            f1 & 0xFF, (f1 >> 8) & 0xFF, (f1 >> 16) & 0xFF, (f1 >> 24) & 0xFF,
+            f2 & 0xFF,
+            ((f2 >> 8) & 0xFF) - 1, ((f2 >> 16) & 0xFF) - 1, ((f2 >> 24) & 0xFF) - 1,
+        ]
+    else:
+        name_codes = [f1 & 0xFF, (f1 >> 8) & 0xFF, (f1 >> 16) & 0xFF, (f1 >> 24) & 0xFF, f2 & 0xFF]
     info = {
         "slot": slot_num,
         "magic": magic,
@@ -125,7 +133,7 @@ def unpack_slot(buf: bytes | bytearray, slot_num: int) -> tuple[bytearray, list[
         "payload_crc": payload_crc,
         "header_crc": header_crc,
         "rtc": rtc,
-        "name_codes": [f1 & 0xFF, (f1 >> 8) & 0xFF, (f1 >> 16) & 0xFF, (f1 >> 24) & 0xFF, f2 & 0xFF],
+        "name_codes": name_codes,
         "level": f3 & 0x7F,
         "chapter": (f3 >> 7) & 0x1F,
         "map_id": (f3 >> 12) & 0x1F,
@@ -147,6 +155,8 @@ def repack_slot(raw: bytearray, words: list[int], info: dict) -> bytearray:
     nc = info["name_codes"]
     f1 = (nc[0] & 0xFF) | ((nc[1] & 0xFF) << 8) | ((nc[2] & 0xFF) << 16) | ((nc[3] & 0xFF) << 24)
     f2 = nc[4] & 0xFF
+    if len(nc) >= 8:
+        f2 |= (((nc[5] + 1) & 0xFF) << 8) | (((nc[6] + 1) & 0xFF) << 16) | (((nc[7] + 1) & 0xFF) << 24)
     f3 = (
         (info["level"] & 0x7F)
         | ((info["chapter"] & 0x1F) << 7)
@@ -255,9 +265,19 @@ def cmd_edit(args: argparse.Namespace) -> int:
         write_bits(words, BIT_GAME_LEVEL, 2, args.difficulty)
     if args.party_all:
         write_bits(words, BIT_PARTY_MEMBER, 12, 0xFFF)
-    if args.name_codes:
+    if args.name is not None:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        import keyboard
+        if len(args.name) > keyboard.NAME:
+            sys.exit(f"Name {args.name!r} exceeds {keyboard.NAME} characters")
+        padded = args.name.ljust(keyboard.NAME)
+        info["name_codes"] = [keyboard.BLANK if c == " " else keyboard.LETTERS.index(c) for c in padded]
+    elif args.name_codes:
         codes = [int(x, 0) for x in args.name_codes.split(",")]
-        codes = (codes + [0] * 5)[:5]
+        if len(codes) > 5:
+            codes = (codes + [22] * 8)[:8]
+        else:
+            codes = (codes + [0] * 5)[:5]
         info["name_codes"] = codes
     if args.unlock_all:
         for i in range(W_KITYOU, W_BOOK_ZUKAN + 1):
@@ -269,10 +289,17 @@ def cmd_edit(args: argparse.Namespace) -> int:
         for bit in (496, 2045, 2046, 2047, 2102, 2103, 2104, 2105, 2106,
                     2117, 2118, 2119, 2120, 2121, 2122, 2123, 2124, 2186):
             words[bit >> 5] |= 1 << (bit & 31)
-    if args.cards_all:
-        for i in range(100):
+    if args.card_ids or args.cards_all:
+        cids = [int(x, 0) for x in args.card_ids.split(",")] if args.card_ids else []
+        if args.cards_all:
+            seen = set(cids)
+            for cid in range(1, 101):
+                if cid not in seen and len(cids) < 150:
+                    cids.append(cid)
+                    seen.add(cid)
+        for i, cid in enumerate(cids[:150]):
             base = BIT_CARDS + i * CARD_STRIDE
-            write_bits(words, base + 0, 9, i + 1)   # cardID
+            write_bits(words, base + 0, 9, cid)     # cardID
             write_bits(words, base + 9, 6, 10)      # levelUpPoint
             write_bits(words, base + 15, 3, 1)      # zokusei1
             write_bits(words, base + 18, 3, 2)      # zokusei2
@@ -311,8 +338,10 @@ def main(argv: list[str] | None = None) -> int:
     p_ed.add_argument("--clear-game", type=int, choices=(0, 1))
     p_ed.add_argument("--difficulty", type=int, choices=(0, 1, 2, 3))
     p_ed.add_argument("--party-all", action="store_true")
-    p_ed.add_argument("--name-codes", help="Up to 5 comma-separated mojitrans indices")
+    p_ed.add_argument("--name", help="English player name (1..8 ASCII letters, encoded for the English build)")
+    p_ed.add_argument("--name-codes", help="Up to 8 comma-separated mojitrans indices")
     p_ed.add_argument("--unlock-all", action="store_true")
+    p_ed.add_argument("--card-ids", help="Comma-separated card IDs to place at the start of the card inventory")
     p_ed.add_argument("--cards-all", action="store_true")
 
     args = ap.parse_args(argv)

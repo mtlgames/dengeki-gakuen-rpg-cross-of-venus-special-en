@@ -161,6 +161,8 @@ SCRIPTS = {
     "PersonParamSub": {"PersonParamSub": plate(0x119, 0x12D)},
     "GameData": {"GameData": game_data},
 }
+# The pack members that hold those classes. The build rewrites each one, with or without text rows in it.
+MEMBERS = tuple((stem, "script.ifb") for stem in ("Main_Menu", "Main_System", "Main_Walk", "System"))
 
 
 def patch_class(cls):
@@ -223,8 +225,59 @@ CAPITALS = """
 store:
     mov r7, r1
 """
+# writeSyujinkou's per-letter loop (0x02085B3C..0x02085BE4, 42 instructions): 7 pixels wide per letter so eight
+# letters span 56 pixels centred inside the 64x16 plate (columns 4..59, clearing the 3-pixel panel frame).
+# On entry: r0 = index (0..r4-1), r1 = ptr to moji handle ptr, r3 = code (0..209), r4 = length,
+# r5 = start_px = (64 - 7*r4) >> 1, r8 = /21 magic (0x30c30c31), [sp, #0x12c] = plate_base + 0x40.
+PLATE_LOOP = """
+    smull r2, fp, r8, r3
+    mov fp, fp, asr #2
+    mov sb, #21
+    mul r7, fp, sb
+    sub sb, r3, r7
+    add sb, sb, sb, lsl #1
+    mov r7, #12
+    mul r3, fp, r7
+    ldr r1, [r1]
+    cmp r1, #0
+    ldrne r6, [r1]
+    moveq r6, #0
+    add r6, r6, #0x4c
+    add r6, r6, sb, lsl #1
+    mov r1, #7
+    mla r7, r0, r1, r5
+    ldr r10, [sp, #0x12c]
+    mov r2, #0
+row:
+    add r8, r3, r2
+    add r8, r6, r8, lsl #7
+    add r9, r10, r2, lsl #5
+    mov r1, #0
+px:
+    ldrb fp, [r8, r1, lsr #1]
+    tst r1, #1
+    movne fp, fp, lsr #4
+    ands fp, fp, #0xf
+    moveq fp, #1
+    add ip, r7, r1
+    ldrb lr, [r9, ip, lsr #1]
+    tst ip, #1
+    biceq lr, lr, #0x0f
+    orreq lr, lr, fp
+    bicne lr, lr, #0xf0
+    orrne lr, lr, fp, lsl #4
+    strb lr, [r9, ip, lsr #1]
+    add r1, r1, #1
+    cmp r1, #7
+    blt px
+    add r2, r2, #1
+    cmp r2, #12
+    blt row
+    mov r0, r0
+"""
+PLATE = (0x02085B3C, 0x02085BE4, 0xE0CB2398, PLATE_LOOP)
 # (address, original word, new instruction). The first three raise the argument counts the natives are registered with;
-# the rest is writeSyujinkou: 8 letters of 8 pixels instead of 5 of 12, counted by the byte.
+# the rest is writeSyujinkou: 8 letters of 7 pixels instead of 5 of 12, counted by the byte.
 WORDS = [
     (0x0207E1A8, 0xE3A03005, "mov r3, #8"),
     (0x0207E2AC, 0xE1A03001, "mov r3, #13"),
@@ -234,9 +287,16 @@ WORDS = [
     (0x02085AE0, 0xE1A040C0, "mov r4, r0"),
     (0x02085AE4, 0xE3540005, "cmp r4, #8"),
     (0x02085AE8, 0xC3A04005, "movgt r4, #8"),
-    (0x02085AEC, 0xE3A0000C, "mov r0, #8"),
-    (0x02085B6C, 0xE3A01006, "mov r1, #4"),
-    (0x02085BD0, 0xE35A0006, "cmp r10, #4"),
+    (0x02085AEC, 0xE3A0000C, "mov r0, #7"),
+    (0x02085AF8, 0xE1A000C1, "asr r5, r1, #1"),
+    (0x02085AFC, 0xE0810F20, "add r1, r2, #0x40"),
+    (0x02085B00, 0xE1A00140, "str r1, [sp, #0x12c]"),
+    (0x02085B04, 0xE2801040, "mov r0, r0"),
+    (0x02085B14, 0xE0825001, "mov r0, r0"),
+    (0x02085B28, 0xE28D2F4B, "mov r0, r0"),
+    (0x02085B2C, 0xE7823100, "mov r0, r0"),
+    (0x02085B30, 0xE28D2F4B, "mov r0, r0"),
+    (0x02085B34, 0xE7923100, "mov r0, r0"),
 ]
 BASE = 0x02000000
 POOL = 0x02081B20  # a literal both loops load into r6: the string pool's address
@@ -255,6 +315,11 @@ def patch_arm(arm):
         if unpack_from("<I", arm, at - BASE)[0] != old:
             raise ValueError(f"{at:#x} is {unpack_from('<I', arm, at - BASE)[0]:#x}")
         arm[at-BASE:at-BASE+4] = asm(new, at)
+    start, end, old, loop = PLATE
+    code = asm(loop, start)
+    if unpack_from("<I", arm, start - BASE)[0] != old or len(code) != end - start:
+        raise ValueError(f"name plate loop moved from {start:#x}, or size {len(code)} != {end - start}")
+    arm[start-BASE:end-BASE] = code
     if unpack_from("<I", arm, POOL - BASE)[0] != 0x020DFBC4:
         raise ValueError("string pool literal moved")
     for start, end, old, parts in LOOPS:
