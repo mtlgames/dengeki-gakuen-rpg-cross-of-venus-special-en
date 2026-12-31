@@ -15,5 +15,5 @@ A00013		arm9.bin	result	1	0xd3274	24	0x2072220	battle-result	は新しい技を�
 A00014		arm9.bin	result	2	0xd3290	22	0x2072224	battle-result	がレベルアップしました	 leveled up!	text
 A00015		arm9.bin	result	3	0xd32a8	24	0x2072228	battle-result	は新しい技を習得しました	 learned a new move!	text
 A00016		arm9.bin	result	4	0xd32c4	6	0x207222c		%s<br>		data
-A00017		arm9.bin	result	5	0xd32cc	16	0x2072230	battle-result	を手に入れました	obtained!	text
+A00017		arm9.bin	result	5	0xd32cc	16	0x2072230	battle-result	を手に入れました	 obtained!	text
 A00018		arm9.bin	result	6	0xd32e0	22	0x2072234	battle-result	何も入手しませんでした	You found nothing.	text

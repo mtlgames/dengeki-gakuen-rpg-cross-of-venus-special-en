@@ -37,7 +37,7 @@ Main_Menu/mn13_base2.iba	0	194,9,32,15	flat	pill	Fighters	184,8,52,16
 Main_Menu/mn13_base2.iba	0	20,37,90,13	#181000	mainmenu_goldleft	Helpers	22,35,90,15
 Main_Menu/mn14_base.iba	0	30,4,48,18	rows	title	Special Moves	15,4,78,18
 Main_Menu/mn14_base.iba	0	84,65,24,12	#dead31	header	Move Name	60,64,72,14
-Main_Menu/mn14_base.iba	0	193,65,31,12	#dead31	mainmenu_goldsmall	EP Cost	193,64,31,14
+Main_Menu/mn14_base.iba	0	193,65,31,12	#dead31	mainmenu_goldsmall	EP Cost	195,64,28,14
 Main_Menu/mn15_base.iba	0	17,5,74,15	rows	title	Status	16,4,74,18
 Main_Menu/mn15_base.iba	0	156,43,34,17	#dead31	mainmenu_goldsmall	Attribute	156,43,34,17
 Main_Menu/mn15_base.iba	0	17,114,36,13	#dead31	mainmenu_stat	Attack	18,114,33,13
@@ -46,8 +46,8 @@ Main_Menu/mn15_base.iba	0	17,146,36,13	#dead31	mainmenu_stat	Stamina	18,146,33,1
 Main_Menu/mn15_base.iba	0	17,162,36,13	#dead31	mainmenu_stat	Spirit	18,162,33,13
 Main_Menu/mn15_base2.iba	0	2,34,35,13	#dead31	header	Spirit	1,33,36,15
 Main_Menu/mn15_base2.iba	0	2,50,35,13	#dead31	header	Forte	1,49,36,15
-Main_System/mn09_01base.iba	0	33,153,31,15	flat	labelleft	Money	33,153,40,15
-Main_System/mn09_01base.iba	0	114,153,13,15	flat	labelleft	yen	113,153,20,15
+Main_System/mn09_01base.iba	0	33,153,31,15	flat	labelleft	Money	31,153,29,15
+Main_System/mn09_01base.iba	0	114,153,13,15	flat	labelleft	yen	115,153,19,15
 Main_System/mn09_01base.iba	0	152,153,34,15	flat	labelleft	Coins	153,153,40,15
 Main_System/mn09_01base.iba	0	227,153,12,15	flat		
 Main_System/mn09_01base.iba	0	80,169,36,15	flat	labelleft	Play Time	80,169,44,15

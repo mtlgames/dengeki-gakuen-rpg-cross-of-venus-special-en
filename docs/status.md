@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, not started (phase 6 passed 2026-12-31, reworked the same day after its review). In `build/dengeki_sp_en.nds` the script, name entry, menus, signs, book covers, cards, map posters, opening movie and word-tunnel videos are English.
+- **Phase:** 8. QA in the emulator, not started (phase 7 passed 2026-12-31). In `build/dengeki_sp_en.nds` the script, name entry, menus, signs, book covers, cards, map posters, opening movie and word-tunnel videos are English.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, DeSmuME QA fork qa-6), `emu.py --selfcheck` ok, `tools/doctor_check.py` 10/10 PASS, in-session guard canary blocked. Boot route `tools/routes/boot.txt` reaches first dialogue.
   - Phase 1 (recon): full ROM, ARM9/OV0, archive, text, font, overlap, and graphics-text survey documented in `docs/re/` (`rom_map.md`, `text.md`, `graphics.md`, `README.md`):
@@ -29,8 +29,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Seen in the game after the rework: the opening movie from start to end (it plays in the chapter 1 prologue), one cover in the book encyclopedia and one card in the card encyclopedia.
     - Keyboard: names of 8 letters, passwords of 13, ported to Special's code (`tools/keyboard.py`, [re/keyboard.md](re/keyboard.md)). In the game a name past the old 5-letter limit was typed, and a 4-letter one was confirmed and started the story.
     - `python -X utf8 tools/build.py` makes the English ROM in about 30 s (the first build also draws the 19 videos). It boots to the first dialogue; title, name entry, settings, casino, boss select, Scene Replay and chapter 1 were looked at once.
-- **Next:** phase 7. Set its `check` in `docs/status.json`. Suggested parts: `tools/check.py`, `tools/translation_check.py`, a `romdiff.py` run that allows only the packs, the font, `opening.mods`, the `warp*.mods`, `arm9.bin` and the file table to change, and `docs/polish.md` ticked. After that phase 8, the QA tour.
+  - Phase 7 (insert, fit, check): proof is `python -X utf8 tools/insert_check.py` (tests, translation check, build, a file-by-file comparison with the dump, `docs/polish.md`; about 2 minutes). `docs/polish.md` is fully ticked. The story pass is done by `antigravity:gemini-4-neon-high` from now on (D12); all 25 chapters read ok on today's script.
+  - All 58 warp scenes load on the English build (`work/qa/en_states/`, looked at only in part).
+- **Next:** phase 8, the QA tour: a manifest of contact sheets from cold-boot warps, verdicts by the review agent (`review_agent.py`), `inkbox.py`, stress saves, `textcover.py`; its `check` is in `docs/status.json`.
 - **To look at in phase 8** (not checked in the emulator yet):
+  - on the 3D models: both faces of the Sonohara gate plate, the chapter 5 wall plates, the chapter 6 floor (their textures were checked);
   - an 8-letter name typed, saved and reloaded, and in dialogue; the chapter 7 passwords typed at their doors (Special's keyboard code is a port; saving, loading and the password screen have not been tried);
   - the lettering inside the 3D maps (`gfx/signs.tsv`), above all the chapter 5 plates and the chapter 6 floor puzzle;
   - the three errands, the Editorial Office boss rush, a full round of Dump, all four difficulty cells lit;

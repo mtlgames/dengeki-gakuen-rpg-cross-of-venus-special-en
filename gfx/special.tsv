@@ -3,8 +3,8 @@ Main_Menu/title.iba	0	150,138,68,5	#000000
 Main_Menu/title.iba	0	83,78,101,14	keep	special_logo	DENGEKI GAKUEN RPG	80,78,106,14
 Main_Menu/title.iba	0	0,168,256,22	#000000	special_copyplain	(c)2009-2011 Dengeki Gakuen RPG Project\nASCII MEDIA WORKS Inc.	0,169,256,22
 Main_Menu/title_bg.iba	0	83,95,100,14	cols			
-Main_Menu/title_bg.iba	0	178,156,45,9	cols			178,156,45,9
-Main_Menu/title_bg.iba	0	155,156,23,9	tile:130,156,23,9			
+Main_Menu/title_bg.iba	0	215,156,8,9	cols			215,156,8,9
+Main_Menu/title_bg.iba	0	155,156,60,9	tile:95,156,60,9			155,156,60,9
 Main_Menu/title_bg.iba	0	83,96,100,13	keep	special_logoplain	DENGEKI GAKUEN RPG	81,96,104,13
 Main_Menu/title_bg.iba	0	42,166,175,12	ink:#ffffff+#000000+#909090:1:70	special_copy	(c)2009-2011 Dengeki Gakuen RPG Project	26,166,206,13
 Main_Menu/title_logo.iba	0	82,20,104,11	clear			
@@ -52,8 +52,8 @@ btl_help/sou_ef28.bpg	0	41,3,12,74	#c6a500			41,3,12,74
 btl_help/sou_ef28.bpg	0	42,3,11,74	#dece73	special_card	Cross Shield	43,4,11,72
 Main_Zukan_card1/sou_ef28.iba	0	41,3,12,74	#c6a500			41,3,12,74
 Main_Zukan_card1/sou_ef28.iba	0	42,3,11,74	#dece73	special_card	Cross Shield	43,4,11,72
-Main_System/mn09_01base2.iba	0	32,153,32,15	flat	special_money	Money	33,153,40,15
-Main_System/mn09_01base2.iba	0	114,153,13,15	flat	special_money	yen	113,153,20,15
+Main_System/mn09_01base2.iba	0	32,153,32,15	flat	special_money	Money	31,153,29,15
+Main_System/mn09_01base2.iba	0	114,153,13,15	flat	special_money	yen	115,153,19,15
 Main_System/mn09_01base2.iba	0	152,153,34,15	flat	special_money	Coins	153,153,40,15
 Main_System/mn09_01base2.iba	0	227,153,17,15	flat			227,153,17,15
 Main_System/mn09_01base2.iba	0	80,169,40,15	flat	special_money	Play Time	80,169,60,15

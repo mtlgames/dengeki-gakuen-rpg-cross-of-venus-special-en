@@ -13,10 +13,11 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D5 | 2026-12-31 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version. Owner's standing answer. |
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. |
 | D7 | 2026-12-31 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
-| D8 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | `codex` through the skill's `review_agent.py` (harness setting; it wins over any other entry here). |
+| D8 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | `codex` through the skill's `review_agent.py`. Replaced by D12. |
 | D9 | 2026-12-31 | Publishing | - | No GitHub release and no change to the repo's visibility: the run ends at a built and verified release zip. |
 | D10 | 2026-12-31 | Phase handoff | local checkpoint or push | The harness asks for a commit and push to main at each phase boundary. D9 remains in force. |
 | D11 | 2026-12-31 | Relation to the base game's repo | start over, reuse | Agent's default (not asked): reuse formats, tools, glossary and matching lines from `../dengeki-gakuen-rpg-cross-of-venus-en`, so both games read the same. Read-only: a separate run owns that repo. |
+| D12 | 2026-12-31 | Review agent from phase 7 on | - | `antigravity:gemini-4-neon-high` through `review_agent.py` (harness setting; it wins over any other entry here). |
 
 ## Defaults chosen while translating
 

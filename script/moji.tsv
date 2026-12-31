@@ -1300,7 +1300,7 @@ M01298	Main_Zukan	CH_40.bin		4	0xb8	10	0x18		SCH_40.bin		data
 M01299	Main_Zukan	CH_40.bin		5	0xc3	6	0x1c		NODATA		data
 M01300	Main_Zukan	CH_41.bin		0	0x20	10	0x8	character	夏目　智春	Tomoharu Natsume	text
 M01301	Main_Zukan	CH_41.bin		1	0x2b	14	0xc	series	アスラクライン	Asura Cryin'	text
-M01302	Main_Zukan	CH_41.bin		2	0x3a	113	0x10	profile	ごく平凡な15歳。3年<BR>前に飛行機事故に巻き<BR>込まれてから幼なじみ<BR>の水無神操緒を幽霊の<BR>ように連れている。	Ordinary 15-year-old. Since a plane crash 3 years ago, his friend Misao Minakami has followed him like a ghost.	text
+M01302	Main_Zukan	CH_41.bin		2	0x3a	113	0x10	profile	ごく平凡な15歳。3年<BR>前に飛行機事故に巻き<BR>込まれてから幼なじみ<BR>の水無神操緒を幽霊の<BR>ように連れている。	Ordinary boy, 15. His childhood friend Misao Minakami has trailed him like a ghost since a plane crash 3 years ago.	text
 M01303	Main_Zukan	CH_41.bin		3	0xac	12	0x14		ac02_zkn.iba		data
 M01304	Main_Zukan	CH_41.bin		4	0xb9	10	0x18		SCH_41.bin		data
 M01305	Main_Zukan	CH_41.bin		5	0xc4	6	0x1c		NODATA		data
@@ -1769,7 +1769,7 @@ M01767	Main_Zukan_book	BK_019.bin		4	0xd8	8	0x18		mama.iba		data
 M01768	Main_Zukan_book	BK_020.bin		0	0x1c	30	0x8	book-title	Mew Mew！<BR>Crazy Cat's Night	Mew Mew!\nCrazy Cat's Night	text
 M01769	Main_Zukan_book	BK_020.bin		1	0x3b	8	0xc	author	成田良悟	Ryohgo Narita	text
 M01770	Main_Zukan_book	BK_020.bin		2	0x44	14	0x10	illustrator	ヤスダスズヒト	Suzuhito Yasuda	text
-M01771	Main_Zukan_book	BK_020.bin		3	0x53	164	0x14	synopsis	無法都市と化した人工島。<BR>そこに住む少女・潤はまるで“猫”だっ<BR>た。可愛らしくて、しなやかで、気まぐ<BR>れで――そして全てを切り裂く“爪”を<BR>持っていて――。	An artificial island turned lawless city. Jun, a girl who lives there, was just like a "cat". Cute, lithe, capricious-- and armed with "claws" that slice through everything--	text
+M01771	Main_Zukan_book	BK_020.bin		3	0x53	164	0x14	synopsis	無法都市と化した人工島。<BR>そこに住む少女・潤はまるで“猫”だっ<BR>た。可愛らしくて、しなやかで、気まぐ<BR>れで――そして全てを切り裂く“爪”を<BR>持っていて――。	An artificial island turned lawless city. Jun, a girl who lives there, is just like a "cat". Cute, lithe, capricious-- and armed with "claws" that slice through everything--	text
 M01772	Main_Zukan_book	BK_020.bin		4	0xf8	10	0x18		mewmew.iba		data
 M01773	Main_Zukan_book	BK_021.bin		0	0x1c	23	0x8	book-title	Missing<BR>神隠しの物語	Missing\nA Tale of Spiriting Away	text
 M01774	Main_Zukan_book	BK_021.bin		1	0x34	8	0xc	author	甲田学人	Gakuto Coda	text
@@ -1924,7 +1924,7 @@ M01922	Main_Zukan_book	BK_060.bin		4	0xeb	12	0x18		sigofumi.iba		data
 M01923	Main_Zukan_book	BK_061.bin		0	0x1c	22	0x8	book-title	司書とハサミと短い鉛筆	Librarian, Scissors, Short Pencil	text
 M01924	Main_Zukan_book	BK_061.bin		1	0x33	10	0xc	author	ゆうきりん	Rin Yuuki	text
 M01925	Main_Zukan_book	BK_061.bin		2	0x3e	16	0x10	illustrator	トモセシュンサク	Shunsaku Tomose	text
-M01926	Main_Zukan_book	BK_061.bin		3	0x4f	155	0x14	synopsis	読書嫌いの平凡な高校生・文人のもとに、<BR>≪飛び出す絵本≫が舞い降りてきた。そ<BR>こから、全裸の女の子が“本当に”飛び<BR>出してきて!?学園文学(?)コメディ！	A "pop-up book" comes fluttering down to Fumito, an ordinary high schooler who hates reading. And out of it "really" pops a naked girl!? A literary (?) school comedy!	text
+M01926	Main_Zukan_book	BK_061.bin		3	0x4f	155	0x14	synopsis	読書嫌いの平凡な高校生・文人のもとに、<BR>≪飛び出す絵本≫が舞い降りてきた。そ<BR>こから、全裸の女の子が“本当に”飛び<BR>出してきて!?学園文学(?)コメディ！	A "pop-up book" flutters down to Fumito, an ordinary high schooler who hates reading. And what actually pops out? A naked girl!? A literary (?) school comedy!	text
 M01927	Main_Zukan_book	BK_061.bin		4	0xeb	17	0x18		sisyotohasami.iba		data
 M01928	Main_Zukan_book	BK_062.bin		0	0x1c	20	0x8	book-title	しにがみのバラッド。	Ballad of a Shinigami.	text
 M01929	Main_Zukan_book	BK_062.bin		1	0x31	16	0xc	author	ハセガワケイスケ	K-Ske Hasegawa	text
@@ -2189,7 +2189,7 @@ M02187	Main_Zukan_book2	BK_124.bin		4	0xd5	14	0x18		reverseend.iba		data
 M02188	Main_Zukan_book2	BK_125.bin		0	0x1c	48	0x8	book-title	リリアとトレイズ<BR>そして二人は旅行に行った　上	Lillia and Treize\nAnd the Two Went Traveling, Part 1	text
 M02189	Main_Zukan_book2	BK_125.bin		1	0x4d	10	0xc	author	時雨沢恵一	Keiichi Sigsawa	text
 M02190	Main_Zukan_book2	BK_125.bin		2	0x58	8	0x10	illustrator	黒星紅白	Kouhaku Kuroboshi	text
-M02191	Main_Zukan_book2	BK_125.bin		3	0x61	162	0x14	synopsis	15歳のリリアは、母アリソンと二人暮ら<BR>し。夏休みに幼なじみのトレイズと旅行<BR>をすることに……。<BR>「キノの旅」の時雨沢恵一＆黒星紅白が<BR>贈る書き下ろし長編！	Lillia, 15, lives alone with her mother, Allison. Over summer vacation, she goes traveling with her childhood friend Treize... A brand-new novel by the 'Kino's Journey' duo, Keiichi Sigsawa and Kouhaku Kuroboshi!	text
+M02191	Main_Zukan_book2	BK_125.bin		3	0x61	162	0x14	synopsis	15歳のリリアは、母アリソンと二人暮ら<BR>し。夏休みに幼なじみのトレイズと旅行<BR>をすることに……。<BR>「キノの旅」の時雨沢恵一＆黒星紅白が<BR>贈る書き下ろし長編！	Lillia, 15, lives alone with her mother, Allison. Over summer vacation, she goes traveling with her childhood friend Treize... A brand-new novel by the "Kino's Journey" duo, Keiichi Sigsawa and Kouhaku Kuroboshi!	text
 M02192	Main_Zukan_book2	BK_125.bin		4	0x104	12	0x18		riritore.iba		data
 M02193	Main_Zukan_book2	BK_126.bin		0	0x1c	18	0x8	book-title	リリスにおまかせ！	Leave It to Lilith!	text
 M02194	Main_Zukan_book2	BK_126.bin		1	0x2f	7	0xc	author	麻宮 楓	Kaede Asamiya	text
@@ -2208,7 +2208,7 @@ M02206	Main_Zukan_book2	BK_130.bin		3	0x53	157	0x14	synopsis	“異海”に侵�
 M02207	Main_Zukan_book2	BK_130.bin		4	0xf1	11	0x18		legion2.iba		data
 M02208	Main_Zukan_book2	BK_131.bin		0	0x1c	20	0x8	book-title	レジンキャストミルク	Resin Cast Milk	text
 M02209	Main_Zukan_book2	BK_131.bin		1	0x31	7	0xc	author	藤原 祐	Yu Fujiwara	text
-M02210	Main_Zukan_book2	BK_131.bin		2	0x39	8	0x10	illustrator	椋本夏夜	Kaya Kuramoto	text
+M02210	Main_Zukan_book2	BK_131.bin		2	0x39	8	0x10	illustrator	椋本夏夜	Kaya Mukumoto	text
 M02211	Main_Zukan_book2	BK_131.bin		3	0x42	164	0x14	synopsis	「先輩、朝です。起きて下さい」。<BR>平凡な高校生・城島晶の枕元で、毎朝、<BR>中華鍋を無表情に叩く美少女、硝子。彼<BR>女の正体は、異世界から来た奇妙な存在<BR>で……。	"Senpai, it's morning. Please wake up." Each day, the lovely Shoko bangs a wok, blank-faced, by the bed of ordinary high schooler Akira Kijima. She's really a strange being from another world...	text
 M02212	Main_Zukan_book2	BK_131.bin		4	0xe7	17	0x18		rejinnkyasuto.iba		data
 M02213	Main_Zukan_book2	BK_132.bin		0	0x1c	14	0x8	book-title	れでぃ×ばと！	Lady×Batt!	text
@@ -2277,7 +2277,7 @@ M02275	Main_Zukan_book2	BK_146.bin		2	0x39	8	0x10	illustrator	放電映像	Hoden
 M02276	Main_Zukan_book2	BK_146.bin		3	0x42	184	0x14	synopsis	三槌家の祠に封じられていた一匹の古狐<BR>が高上透を護るため現世に舞い戻った。<BR>世にも美しい白面の妖怪・天狐空幻（て<BR>んこくうげん）である。しかし、その物<BR>腰はやけに軽そうで……。	An old fox sealed in the Mizuchi family shrine returns to this world to protect Toru Takagami. It's Tenko Kugen, a white-faced yokai of unearthly beauty. But that manner seems awfully flippant...	text
 M02277	Main_Zukan_book2	BK_146.bin		4	0xfb	14	0x18		oinarisama.iba		data
 M02278	Main_Zukan_book2	BK_147.bin		0	0x1c	12	0x8	book-title	海をみあげて	Looking Up at the Sea	text
-M02279	Main_Zukan_book2	BK_147.bin		1	0x29	10	0xc	author	日比生典成	Norishige Hibiki	text
+M02279	Main_Zukan_book2	BK_147.bin		1	0x29	10	0xc	author	日比生典成	Norishige Hibiu	text
 M02280	Main_Zukan_book2	BK_147.bin		2	0x34	10	0x10	illustrator	尾谷おさむ	Osamu Otani	text
 M02281	Main_Zukan_book2	BK_147.bin		3	0x3f	162	0x14	synopsis	まっすぐな真琴はとてもお節介焼き。<BR>最初は冷やかだった級友の洋助もいつの<BR>まにか彼女に引き込まれ……。<BR>ちょっとノスタルジックな普通の少女と<BR>少年の物語。	Straightforward Makoto is a born meddler. Her classmate Yosuke is cool toward her at first, but before he knows it he's drawn in... A slightly nostalgic story of an ordinary girl and boy.	text
 M02282	Main_Zukan_book2	BK_147.bin		4	0xe2	16	0x18		umiwomiagete.iba		data
@@ -2349,7 +2349,7 @@ M02347	Main_Zukan_book2	BK_162.bin		4	0xdc	14	0x18		mamorukunn.iba		data
 M02348	Main_Zukan_book2	BK_165.bin		0	0x1c	22	0x8	book-title	獅子の玉座　[レギウス]	The Lion's Throne [Regius]	text
 M02349	Main_Zukan_book2	BK_165.bin		1	0x33	10	0xc	author	マサト真希	Maki Masato	text
 M02350	Main_Zukan_book2	BK_165.bin		2	0x3e	7	0x10	illustrator	双羽 純	Jun Futaba	text
-M02351	Main_Zukan_book2	BK_165.bin		3	0x46	157	0x14	synopsis	海を離れた元海賊の傭兵と、国土を蹂躙<BR>された亡国の聖王女。古の英雄が遺した<BR>《王獅子の至宝》をもとめ、彼ら二人が<BR>出会うとき、運命の物語が幕を開ける！ 	A mercenary, once a pirate, who has left the sea. The holy princess of a trampled, ruined kingdom. When the two meet in search of an old hero's <<Treasure of the Lion King>>, a tale of fate begins!	text
+M02351	Main_Zukan_book2	BK_165.bin		3	0x46	157	0x14	synopsis	海を離れた元海賊の傭兵と、国土を蹂躙<BR>された亡国の聖王女。古の英雄が遺した<BR>《王獅子の至宝》をもとめ、彼ら二人が<BR>出会うとき、運命の物語が幕を開ける！ 	A mercenary, once a pirate, who has left the sea. The holy princess of a trampled, ruined kingdom. When the two meet in search of an old hero's "Treasure of the Lion King", a tale of fate begins!	text
 M02352	Main_Zukan_book2	BK_165.bin		4	0xe4	17	0x18		sisinogyokuza.iba		data
 M02353	Main_Zukan_book2	BK_166.bin		0	0x1c	22	0x8	book-title	私立！　三十三間堂学院	Private! Sanjusangendo Academy	text
 M02354	Main_Zukan_book2	BK_166.bin		1	0x33	8	0xc	author	佐藤ケイ	Kei Sato	text
@@ -2358,8 +2358,8 @@ M02356	Main_Zukan_book2	BK_166.bin		3	0x49	168	0x14	synopsis	女ばかりの高�
 M02357	Main_Zukan_book2	BK_166.bin		4	0xf2	17	0x18		sanjusangendo.iba		data
 M02358	Main_Zukan_book2	BK_168.bin		0	0x1c	40	0x8	book-title	アカイロ／ロマンス<BR>少女の鞘、少女の刃	Crimson/Romance\nGirl's Sheath, Girl's Blade	text
 M02359	Main_Zukan_book2	BK_168.bin		1	0x45	7	0xc	author	藤原 祐	Yu Fujiwara	text
-M02360	Main_Zukan_book2	BK_168.bin		2	0x4d	8	0x10	illustrator	椋本夏夜	Kaya Kuramoto	text
-M02361	Main_Zukan_book2	BK_168.bin		3	0x56	164	0x14	synopsis	夜の美術室。倒れたクラスメイト。<BR>エプロン姿のメイドが持つ烏籠から<BR>少女の声が響く。「これより喪着を<BR>執り行う」――。藤原祐×椋本夏夜、<BR>待望の新シリーズ。	The art room at night. A fallen classmate. A girl's voice rings from the birdcage an aproned maid holds. "We shall now begin the Rite of Mourning." The long-awaited new series by Yu Fujiwara x Kaya Kuramoto.	text
+M02360	Main_Zukan_book2	BK_168.bin		2	0x4d	8	0x10	illustrator	椋本夏夜	Kaya Mukumoto	text
+M02361	Main_Zukan_book2	BK_168.bin		3	0x56	164	0x14	synopsis	夜の美術室。倒れたクラスメイト。<BR>エプロン姿のメイドが持つ烏籠から<BR>少女の声が響く。「これより喪着を<BR>執り行う」――。藤原祐×椋本夏夜、<BR>待望の新シリーズ。	The art room at night. A fallen classmate. A girl's voice rings from the birdcage an aproned maid holds. "We shall now begin the Rite of Mourning." The long-awaited new series by Yu Fujiwara x Kaya Mukumoto.	text
 M02362	Main_Zukan_book2	BK_168.bin		4	0xfb	13	0x18		jisyoukei.iba		data
 M02363	Main_Zukan_book2	BK_169.bin		0	0x1c	8	0x8	book-title	七姫物語	Tale of Seven Princesses	text
 M02364	Main_Zukan_book2	BK_169.bin		1	0x25	7	0xc	author	高野 和	Wataru Takano	text
@@ -2679,12 +2679,12 @@ M02677	Main_Zukan_book3	BK_243.bin		4	0xd1	7	0x18		mib.iba		data
 M02678	Main_Zukan_book3	BK_244.bin		0	0x1c	38	0x8	book-title	アクセル・ワールド<BR>―黒雪姫の帰還―	Accel World\nKuroyukihime's Return	text
 M02679	Main_Zukan_book3	BK_244.bin		1	0x43	7	0xc	author	川原 礫	Reki Kawahara	text
 M02680	Main_Zukan_book3	BK_244.bin		2	0x4b	4	0x10	illustrator	HIMA	HIMA	ascii
-M02681	Main_Zukan_book3	BK_244.bin		3	0x50	164	0x14	synopsis	≪黒雪姫≫と呼ばれる少女との出会いが、<BR>デブでいじめられっ子の未来を変える。<BR>インターネット上でカリスマ的人気を<BR>誇る作家が、ついに電撃大賞＜大賞＞<BR>受賞！	Meeting a girl called <<Kuroyukihime>> will change the future of a fat, bullied boy. An author with a cult following online finally wins the Dengeki Novel Prize <Grand Prize>!	text
+M02681	Main_Zukan_book3	BK_244.bin		3	0x50	164	0x14	synopsis	≪黒雪姫≫と呼ばれる少女との出会いが、<BR>デブでいじめられっ子の未来を変える。<BR>インターネット上でカリスマ的人気を<BR>誇る作家が、ついに電撃大賞＜大賞＞<BR>受賞！	Meeting a girl called "Kuroyukihime" will change the future of a fat, bullied boy. An author with a cult following online finally wins the Dengeki Novel Prize's Grand Prize!	text
 M02682	Main_Zukan_book3	BK_244.bin		4	0xf5	18	0x18		akuseruwa-rudo.iba		data
 M02683	Main_Zukan_book3	BK_245.bin		0	0x1c	42	0x8	book-title	ソードアート・オンライン<BR>アインクラッド	Sword Art Online\nAincrad	text
 M02684	Main_Zukan_book3	BK_245.bin		1	0x47	7	0xc	author	川原 礫	Reki Kawahara	text
 M02685	Main_Zukan_book3	BK_245.bin		2	0x4f	4	0x10	illustrator	abec	abec	ascii
-M02686	Main_Zukan_book3	BK_245.bin		3	0x54	164	0x14	synopsis	クリアするまで脱出不可能、ゲーム<BR>オーバーは“死”を意味する。この仮想<BR>空間は、ゲームであっても遊びではない。<BR>第15回電撃大賞＜大賞＞受賞者の<BR>新シリーズ！	No escape until you clear it, and a Game Over means "death". This virtual world may be a game, but you're playing for keeps. A new series from the winner of the 15th Dengeki Novel Prize <Grand Prize>!	text
+M02686	Main_Zukan_book3	BK_245.bin		3	0x54	164	0x14	synopsis	クリアするまで脱出不可能、ゲーム<BR>オーバーは“死”を意味する。この仮想<BR>空間は、ゲームであっても遊びではない。<BR>第15回電撃大賞＜大賞＞受賞者の<BR>新シリーズ！	No escape until you clear it, and a Game Over means "death". This virtual world may be a game, but you're playing for keeps. A new series from the 15th Dengeki Novel Prize Grand Prize winner!	text
 M02687	Main_Zukan_book3	BK_245.bin		4	0xf9	13	0x18		so-doa-to.iba		data
 M02688	Main_Zukan_book3	BK_246.bin		0	0x1c	36	0x8	book-title	らぶちゅー！<BR>－ボクが女教師！？－	Love Chu!\n-I'm a Lady Teacher!?-	text
 M02689	Main_Zukan_book3	BK_246.bin		1	0x41	7	0xc	author	風見 周	Meguru Kazami	text
@@ -2803,7 +2803,7 @@ M02801	Main_Zukan_book3	BK_268.bin		3	0x3a	156	0x14	synopsis	艶女たちの色�
 M02802	Main_Zukan_book3	BK_268.bin		4	0xd7	20	0x18		kurenaihakurenai.iba		data
 M02803	Main_Zukan_book3	BK_269.bin		0	0x1c	31	0x8	book-title	幕末魔法士<BR>-Mage Revolution-	Bakumatsu Mage\n-Mage Revolution-	text
 M02804	Main_Zukan_book3	BK_269.bin		1	0x3c	10	0xc	author	田名部宗司	Soji Tanabe	text
-M02805	Main_Zukan_book3	BK_269.bin		2	0x47	8	0x10	illustrator	椋本夏夜	Kaya Kuramoto	text
+M02805	Main_Zukan_book3	BK_269.bin		2	0x47	8	0x10	illustrator	椋本夏夜	Kaya Mukumoto	text
 M02806	Main_Zukan_book3	BK_269.bin		3	0x50	152	0x14	synopsis	一冊の魔導書が秘めた無窮の闇。謎を<BR>追う魔法士・久世伊織が、激動の時代を<BR>舞台に繰り広げる幕末ファンタジー！　<BR>第16回電撃小説大賞＜大賞＞受賞作！	The infinite darkness held within a single grimoire. Iori Kuze, a mage in pursuit of its mystery, storms through a turbulent age in this Bakumatsu fantasy! Grand Prize winner, 16th Dengeki Novel Prize!	text
 M02807	Main_Zukan_book3	BK_269.bin		4	0xe9	19	0x18		bakumatumahousi.iba		data
 M02808	Main_Zukan_book3	BK_270.bin		0	0x1c	36	0x8	book-title	官能小説を書く女の子はキライですか？	Do You Hate Girls Who Write Erotica?	text
@@ -2877,7 +2877,7 @@ M02875	Main_Zukan_book3	BK_283.bin		2	0x3a	4	0x10	illustrator	七草	Nanakusa	te
 M02876	Main_Zukan_book3	BK_283.bin		3	0x3f	166	0x14	synopsis	ヒトの願いを叶えてくれる『神さま』。<BR>だったら、『神さま』の願いを叶える<BR>のは誰――？　そう思う少年の前に、<BR>機械の羽を持った『神さま』の少女は<BR>降りてきた。	"God" grants people's wishes. Then who grants the wishes of "God"--? Before a boy who wonders just that, a girl descends: a "God" with mechanical wings.	text
 M02877	Main_Zukan_book3	BK_283.bin		4	0xe6	19	0x18		tennkyuunokamui.iba		data
 M02878	Main_Zukan_book3	BK_284.bin		0	0x1c	28	0x8	book-title	ふしあわせなら手をつなごう！	If You're Unhappy, Hold Hands!	text
-M02879	Main_Zukan_book3	BK_284.bin		1	0x39	10	0xc	author	日比生典成	Norishige Hibiki	text
+M02879	Main_Zukan_book3	BK_284.bin		1	0x39	10	0xc	author	日比生典成	Norishige Hibiu	text
 M02880	Main_Zukan_book3	BK_284.bin		2	0x44	8	0x10	illustrator	田上俊介	Shunsuke Tagami	text
 M02881	Main_Zukan_book3	BK_284.bin		3	0x4d	156	0x14	synopsis	ちょっと不思議な男の子がいます。<BR>幸福の天秤が見えてしまう彼は、<BR>不幸な人を見ると放っておけません。<BR>彼が自分の幸運を分け与えると<BR>不幸な人は――。	There's a boy who's a little bit mysterious. He can see the scales of happiness, and he can't leave unhappy people alone. When he shares his own good luck with them, those unhappy people--	text
 M02882	Main_Zukan_book3	BK_284.bin		4	0xea	13	0x18		fusiawase.iba		data
@@ -2939,7 +2939,7 @@ M02937	Main_Zukan_book3	BK_295.bin		4	0xde	22	0x18		ituwarinodoragu-nn.iba		data
 M02938	Main_Zukan_book3	BK_296.bin		0	0x1c	16	0x8	book-title	藍坂素敵な症候群	The Lovely Aisaka Syndrome	text
 M02939	Main_Zukan_book3	BK_296.bin		1	0x2d	8	0xc	author	水瀬葉月	Hazuki Minase	text
 M02940	Main_Zukan_book3	BK_296.bin		2	0x36	10	0x10	illustrator	東条さかな	Sakana Tojo	text
-M02941	Main_Zukan_book3	BK_296.bin		3	0x41	152	0x14	synopsis	「しゅ、しゅじゅちゅします」私立千歳<BR>井高校医術部。そこで出会ったのは白衣<BR>を身に纏った元気な美少女だった!?　<BR>水瀬葉月が贈る学園ストーリー登場！	"I will now perform sh-shurgery." The Medical Arts Club of private Chitosei High. There he met a lively, beautiful girl in a white coat!? A school story from Hazuki Minase arrives!	text
+M02941	Main_Zukan_book3	BK_296.bin		3	0x41	152	0x14	synopsis	「しゅ、しゅじゅちゅします」私立千歳<BR>井高校医術部。そこで出会ったのは白衣<BR>を身に纏った元気な美少女だった!?　<BR>水瀬葉月が贈る学園ストーリー登場！	"I will now perform sh-shurgery." Who do you meet at private Chitosei High's Medical Arts Club? A lively, beautiful girl in a white coat!? A school story from Hazuki Minase!	text
 M02942	Main_Zukan_book3	BK_296.bin		4	0xda	18	0x18		rannsakasuteki.iba		data
 M02943	Main_Zukan_book3	BK_297.bin		0	0x1c	20	0x8	book-title	空ろの箱と零のマリア	The Empty Box and Zeroth Maria	text
 M02944	Main_Zukan_book3	BK_297.bin		1	0x31	8	0xc	author	御影瑛路	Eiji Mikage	text
@@ -11674,7 +11674,7 @@ M11672	System	hissatu.bin		37	0x4cd	64	0x9c	skill-description	着替えをのぞ
 M11673	System	hissatu.bin		38	0x50e	12	0xa0	skill-name	夜仮面様召喚	Summon Night Mask	text
 M11674	System	hissatu.bin		39	0x51b	34	0xa4	skill-description	夜仮面が乱入して敵を一掃する必殺技	Night Mask bursts in and sweeps the enemies away.	text
 M11675	System	hissatu.bin		40	0x53e	8	0xa8	skill-name	ふんぬ！	Hnngh!	text
-M11676	System	hissatu.bin		41	0x547	46	0xac	skill-description	前方の敵を木刀で素早く連続で<BR>斬り払う必殺技	Mows down the enemies ahead with a quick wooden sword.	text
+M11676	System	hissatu.bin		41	0x547	46	0xac	skill-description	前方の敵を木刀で素早く連続で<BR>斬り払う必殺技	Rains down wooden sword blows on foes in her path.	text
 M11677	System	hissatu.bin		42	0x576	8	0xb0	skill-name	邪魔よ！	Out of My Way!	text
 M11678	System	hissatu.bin		43	0x57f	60	0xb4	skill-description	鋭い目つきの威嚇だけで敵を<BR>攻撃する必殺技　追加効果：麻痺	Attacks enemies with just a menacing glare. May cause: Paralysis	text
 M11679	System	hissatu.bin		44	0x5bc	22	0xb8	skill-name	むかつくんじゃあぁっ！	You Piss Me Off!	text
