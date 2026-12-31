@@ -8,12 +8,12 @@ scene-title	px	26	work/qa/marker/states/zukan_char.png	1 M01488 x54..210 in the 
 dialogue	self	36	work/qa/marker/boot/final.png	3 I00532 x17..233. Cap row three at 34 before the arrow at x228.
 map	none	38	work/qa/marker/states/menu_item.png	1 I32787 x20..248 on the red location strip.
 choice	none	12	work/qa/marker/travel/final.png	1 I14796 x92..164 centred inside the destination panel.
-speaker	none	18	work/qa/marker/boot/final.png	1 I44445 x16..124 in the nameplate.
+speaker	px	18	work/qa/marker/boot/final.png	1 I44445 x16..124 in the nameplate. Narrow letters cap event plates at 14.
 debug	px	33	work/qa/marker/states/debug_menu.png	1 I03640 x50..248 for selection rows. The header starts at x4.
 cursor	none	2	work/qa/marker/states/debug_menu.png	1 75 x30..42 before the debug selection.
 fighter	none	14	work/qa/marker/levelup.png	1 A00007 x13..97 before the result suffix.
-battle-name	none	26	work/qa/marker/attack.png	1 B00269 x50..206 in the attack banner.
-battle-Item	none	30	work/qa/marker/loot.png	1 B00217 x13..193 above the result suffix. Also 31 bytes before NUL.
+battle-name	px	26	work/qa/marker/attack.png	1 B00269 x50..206 in the attack banner. Narrow letters fit longer names.
+battle-Item	px	30	work/qa/marker/loot.png	1 B00217 x13..193 above the result suffix. Also 31 bytes before NUL; narrow letters fit longer names.
 battle-result	px	20	work/qa/marker/levelup.png	1 A00012 x97..217 after 14 for a name. Item results use a second line.
 drop	none	16	work/qa/marker/loot.png	1 A00017 Second row after item and <br>. Combined limit 50 bytes.
 default	none	8	work/qa/marker/player.png	1 I46075 Eight cells for the fallback player name in a joined result.
