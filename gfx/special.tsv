@@ -56,7 +56,7 @@ Main_System/mn09_01base2.iba	0	32,153,32,15	flat	special_money	Money	31,153,29,1
 Main_System/mn09_01base2.iba	0	114,153,13,15	flat	special_money	yen	115,153,19,15
 Main_System/mn09_01base2.iba	0	152,153,34,15	flat	special_money	Coins	153,153,40,15
 Main_System/mn09_01base2.iba	0	227,153,17,15	flat			227,153,17,15
-Main_System/mn09_01base2.iba	0	80,169,40,15	flat	special_money	Play Time	80,169,60,15
+Main_System/mn09_01base2.iba	0	80,169,40,15	flat	special_money	Play Time	80,169,44,15
 Main_Zukan/mn24_02_1.iba	0	32,7,66,12	#bdb5ad	special_scene	Scene Replay	33,6,120,13
 Main_Zukan/mn24_02_1.iba	0	52,70,64,15	#bdb5ad	special_scene	Scene Number	46,71,78,13
 Main_Zukan/mn24_02_1.iba	0	79,155,28,12	#bdb5ad	special_sceneb	Play	72,155,42,13

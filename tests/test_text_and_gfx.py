@@ -54,6 +54,20 @@ def test_mirrored_tiles_are_stored_once():
     assert pic.new_size == 32  # one 4bpp tile
 
 
+def test_status_bar_labels_stay_put_between_screens():
+    """L/R swaps these pictures in the field: a label in another place on one of them visibly jumps."""
+    boxes = {}
+    for path in (Path(__file__).resolve().parents[1] / "gfx").glob("*.tsv"):
+        for line in path.read_text("utf-8").splitlines():
+            row = line.split("\t")
+            if row[0].startswith("Main_System/mn09_0") and len(row) == 7 and row[5] in ("Money", "yen", "Coins", "Play Time"):
+                boxes.setdefault(row[0], {})[row[5]] = row[6]
+    assert len(boxes) == 3
+    first = boxes["Main_System/mn09_01base.iba"]
+    assert len(first) == 4
+    assert all(labels == first for labels in boxes.values()), boxes
+
+
 def test_set_rgba_keeps_untouched_pixels():
     frame = np.arange(64, dtype=np.uint8).reshape(8, 8) % 16
     pic = iba([frame.copy()])

@@ -303,6 +303,12 @@ def build_jobs(is_en: bool) -> list[dict]:
         extra="140 -;60 down;30 -;60 left;30 -;60 up;30 -;60 right;30 -",
         shots=[280, 460, 660, 860], cols=2)
 
+    # Bottom screen: R swaps STATUS / MAP and Fighters / Helpers; the labels must not move (the school hub has no swap)
+    add("hud_swap", scene="map_ch01_gate", frames=700,
+        vars_=["NOENC=1"],
+        extra="140 -;6 r;120 -;6 r;120 -",
+        shots=[280, 480, 680], cols=1, sheet_crop="0,192,256,192", sheet_zoom=2)
+
     # 3D Chapter 5 wall plates (EX, C, A, LI, BO, L, G)
     add("map_ch05_plates", scene="map_ch05_plates", frames=900,
         vars_=["NOENC=1"],

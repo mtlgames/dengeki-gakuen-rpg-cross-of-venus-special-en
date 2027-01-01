@@ -2,6 +2,11 @@
 
 Tick `- [x] (fixed in <build>)` once re-checked from the cited state.
 
+## 2027-01-01 owner report - first v1.0 build, never published (ec081596)
+Re-check: `python -X utf8 tools/qa_tour.py --scenes hud_swap --out work/qa/hud/tour`.
+
+- [x] (fixed in cdd80116) graphics - bottom screen, R swaps Fighters / Helpers and STATUS / MAP - "Money" and "yen" jump between the two: the phase 7 move covered `mn09_01base` and `mn09_01base2` but not `mn09_02base` (`gfx/mainmenu.tsv`). "Play Time" on `mn09_01base2` was also wider than on the other two (`gfx/special.tsv`). All three now use the same boxes, held by a test in `tests/test_text_and_gfx.py`.
+
 ## 2027-01-01 playtest - dengeki_sp_en.nds sha1 9e717c5c506d
 Evidence: `work/playtest/pt_boot-bugs/NNNN.png|.sheetK.png|.<state>`, presses in `log.tsv`.
 

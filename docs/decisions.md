@@ -14,11 +14,12 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. |
 | D7 | 2026-12-31 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
 | D8 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | `codex` through the skill's `review_agent.py`. Replaced by D12. |
-| D9 | 2026-12-31 | Publishing | - | No GitHub release and no change to the repo's visibility: the run ends at a built and verified release zip. |
+| D9 | 2026-12-31 | Publishing | - | No GitHub release and no change to the repo's visibility: the run ends at a built and verified release zip. Lifted by D14. |
 | D10 | 2026-12-31 | Phase handoff | local checkpoint or push | The harness asks for a commit and push to main at each phase boundary. D9 remains in force. |
 | D11 | 2026-12-31 | Relation to the base game's repo | start over, reuse | Agent's default (not asked): reuse formats, tools, glossary and matching lines from `../dengeki-gakuen-rpg-cross-of-venus-en`, so both games read the same. Read-only: a separate run owns that repo. |
 | D12 | 2026-12-31 | Review agent from phase 7 on | - | `antigravity:gemini-4-neon-high` through `review_agent.py` (harness setting; replaced by D13). |
 | D13 | 2026-12-31 | Review agent from phase 8 on | - | `claude:claude-sonnet-5-6` through `review_agent.py` (harness setting; wins over earlier entries). |
+| D14 | 2027-01-01 | Publishing v1.0 | package as v1.1 after a re-tour | The owner asked to release the status bar fix as v1.0, skip the visual re-tour (waived in `qa_gate.py` for build cdd80116 only), publish and clean up. Published like the sibling repos: public repo, GitHub release. |
 
 ## Defaults chosen while translating
 
